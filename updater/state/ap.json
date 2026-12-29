@@ -84,163 +84,183 @@
     },
     "marriages-faq-190b04fa1f.md": {
       "sha": "6ed00361397dc71ca06b668adae2f16cb90badb23bbb5dc66710c12deeb3e742",
-      "status": "uploading",
-      "file_id": "01MB1FPTZ0N1HYGX5QMCVBG0CN",
+      "status": "ready",
+      "file_id": "01MB1XJ7M6P56RD0GFVDHRFAGK",
       "old": [],
       "upload_name": "marriages-faq-190b04fa1f.md",
-      "query": "Marriages FAQ"
+      "query": "Marriages FAQ",
+      "sweep": false
     },
     "meeseva-citizen-charter-b62bbdacf1.md": {
       "sha": "710a99820376162a3c5776bcebad32f025bab65499481f919a91e4ac706b4666",
-      "status": "uploading",
-      "file_id": "01MB1FPWBTTBQ919G4JMGANE0Y",
+      "status": "ready",
+      "file_id": "01MB1XJCXN1M6PQM3DFSJEJW6Q",
       "old": [],
       "upload_name": "meeseva-citizen-charter-b62bbdacf1.md",
-      "query": "Meeseva Citizen Charter"
+      "query": "Meeseva Citizen Charter",
+      "sweep": false
     },
     "notaries-fees-1cadb85afe.md": {
       "sha": "a72b2ffbe017f3b77920e22c900ae1eb9f1ead40558249554fbe523756118cb6",
-      "status": "uploading",
-      "file_id": "01MB1FPY0C03ZFZAMZDSAZVKFM",
+      "status": "ready",
+      "file_id": "01MB1XMKKDXK07541YNF1ZVCZV",
       "old": [],
       "upload_name": "notaries-fees-1cadb85afe.md",
-      "query": "Notaries Fees"
+      "query": "Notaries Fees",
+      "sweep": false
     },
     "nri-registration-dac24f4b83.md": {
       "sha": "48d3e5798227d1b1d0b8ee5f3515a0cfa26db986ce7ffda9fbca6a9d74a20b3c",
-      "status": "uploading",
-      "file_id": "01MB1FPZDE6BBWM8TD0612Y2BT",
+      "status": "ready",
+      "file_id": "01MB1XMS2R3A23121VSR5S213Q",
       "old": [],
       "upload_name": "nri-registration-dac24f4b83.md",
-      "query": "NRI Registration"
+      "query": "NRI Registration",
+      "sweep": false
     },
     "partnership-fees-82853d53f8.md": {
       "sha": "ee98241a0a29b8a12f7c99363d02b1e6a3c99fb98621be68efdff09f6a9344ad",
-      "status": "uploading",
-      "file_id": "01MB1FQ10FZ8K11XDKP8Z9SXMZ",
+      "status": "ready",
+      "file_id": "01MB1XNX02H2QDZK3GYP2Y9Q09",
       "old": [],
       "upload_name": "partnership-fees-82853d53f8.md",
-      "query": "Partnership Fees"
+      "query": "Partnership Fees",
+      "sweep": false
     },
     "primme-faq-f5a9e5d826.md": {
       "sha": "ad568f84c82dcec08972761606dbcf33326a39320c62c791387d8cb36ddc8002",
-      "status": "uploading",
-      "file_id": "01MB1FQ2CR5QANBG3NWTNBSGFD",
+      "status": "ready",
+      "file_id": "01MB1XPCAKS72YYB48PW906J9H",
       "old": [],
       "upload_name": "primme-faq-f5a9e5d826.md",
-      "query": "PRIMME FAQ"
+      "query": "PRIMME FAQ",
+      "sweep": false
     },
     "probate-will-78d7a36670.md": {
       "sha": "fa8be3e079d1838394d086fcf9c97c3e8b9775b47b347142d4f9de4eced945db",
-      "status": "uploading",
-      "file_id": "01MB1FQ3R4R3ZJY9W611TKD95T",
+      "status": "ready",
+      "file_id": "01MB1XPPQTNYTB5B5SEJ9N8D32",
       "old": [],
       "upload_name": "probate-will-78d7a36670.md",
-      "query": "Probate Will"
+      "query": "Probate Will",
+      "sweep": false
     },
     "property-purchase-edb240790c.md": {
       "sha": "7742cbf11d80a2f4f1d3cffcc57c01b56e6dec23d7c0a67e9efa9313677dc3a4",
-      "status": "uploading",
-      "file_id": "01MB1FQ53Q4AXBPHYXM53RQ93B",
+      "status": "ready",
+      "file_id": "01MB1XPW7EBXF5D17PBGXRJMV4",
       "old": [],
       "upload_name": "property-purchase-edb240790c.md",
-      "query": "Property Purchase"
+      "query": "Property Purchase",
+      "sweep": false
     },
     "registration-9403ff48db.md": {
       "sha": "ebd2de5ce2ce43b7de2a91bb5346d297c6a592e08a49353f19dbcdade5dec3da",
-      "status": "uploading",
-      "file_id": "01MB1FQ6PC7J7XPBFQNGF1XK2H",
+      "status": "ready",
+      "file_id": "01MB1XQR2KT33G0R27N7BSG2AD",
       "old": [],
       "upload_name": "registration-9403ff48db.md",
-      "query": "Registration"
+      "query": "Registration",
+      "sweep": false
     },
     "societies-fees-560be4aade.md": {
       "sha": "8c7a69206873f0d3fab6e7c56c0e49f0cc04ded9d8abc94425fa051bdcc68f42",
-      "status": "uploading",
-      "file_id": "01MB1FQ89460S08GZHFJ7RZ0PE",
+      "status": "ready",
+      "file_id": "01MB1XX3CY488GGPZRST5TWN0S",
       "old": [],
       "upload_name": "societies-fees-560be4aade.md",
-      "query": "Societies Fees"
+      "query": "Societies Fees",
+      "sweep": false
     },
     "society-faq-8e51312614.md": {
       "sha": "c81dceedee9a995b84a39ef3eb991ee84c16f9e5e77c411f0dfbf3a0bea961f1",
-      "status": "uploading",
-      "file_id": "01MB1FQ9NJYH23D3YMAA2DGQCQ",
+      "status": "ready",
+      "file_id": "01MB1XX8WTYSXPNFNCQY71B386",
       "old": [],
       "upload_name": "society-faq-8e51312614.md",
-      "query": "Society FAQ"
+      "query": "Society FAQ",
+      "sweep": false
     },
     "special-marriage-fees-107c3c5b5c.md": {
       "sha": "6f63c612571d77522695b8c6cfafb6983558bfaa0ed34a3e83be9d255060ec4a",
-      "status": "uploading",
-      "file_id": "01MB1FQB1C6PE3K22XYGMV8DXF",
+      "status": "ready",
+      "file_id": "01MB1XXRNW08V6BZSBSW3PEFST",
       "old": [],
       "upload_name": "special-marriage-fees-107c3c5b5c.md",
-      "query": "Special Marriage Fees"
+      "query": "Special Marriage Fees",
+      "sweep": false
     },
     "special-marriage-procedure-8aaf197ccb.md": {
       "sha": "008b198f255f3c0a9531bfd66e96039c2809e94c964502f6f399964734cbe040",
-      "status": "uploading",
-      "file_id": "01MB1FQCCM2MKNTJCYGFQQTRS5",
+      "status": "ready",
+      "file_id": "01MB1XXY7PK9BH5ACW5TKRPW0C",
       "old": [],
       "upload_name": "special-marriage-procedure-8aaf197ccb.md",
-      "query": "Special Marriage Procedure"
+      "query": "Special Marriage Procedure",
+      "sweep": false
     },
     "stam-duty-fee-4f457bda20.md": {
       "sha": "84b05fe187652e617b9a40118ae79607303979aa8b1873d70ea94cc40a735b79",
-      "status": "uploading",
-      "file_id": "01MB1FQDS624WH55R5V9FTFPVQ",
+      "status": "ready",
+      "file_id": "01MB1XY3Q4GQ3YPM7NRE8J009X",
       "old": [],
       "upload_name": "stam-duty-fee-4f457bda20.md",
-      "query": "Stam Duty Fee"
+      "query": "Stam Duty Fee",
+      "sweep": false
     },
     "stamp-duty-faq-c5ded5a52f.md": {
       "sha": "bf7a7665a6cf226274ff1601cc853afe3a89b0930b67d5e7a492328d4cc6778f",
-      "status": "uploading",
-      "file_id": "01MB1FQFBZZJ2QT2KT8CGSQ3W2",
+      "status": "ready",
+      "file_id": "01MB1XYCABB4MWPCCPGE73162C",
       "old": [],
       "upload_name": "stamp-duty-faq-c5ded5a52f.md",
-      "query": "Stamp Duty FAQ"
+      "query": "Stamp Duty FAQ",
+      "sweep": false
     },
     "stamp-duty-procedure-5d4f13e4cb.md": {
       "sha": "13dc6fc9f909defb74d0014640b66d5ce71b94778dcd0e434b6672f3f79595fd",
-      "status": "uploading",
-      "file_id": "01MB1FQGYB4F37B9CA9CKAYNFY",
+      "status": "ready",
+      "file_id": "01MB1XYMNFEW8M2KQ0NXT4SS1X",
       "old": [],
       "upload_name": "stamp-duty-procedure-5d4f13e4cb.md",
-      "query": "Stamp Duty Procedure"
+      "query": "Stamp Duty Procedure",
+      "sweep": false
     },
     "stamp-fees-e8a08b3f2c.md": {
       "sha": "1dd0da7d64c63375d8f833c7c89b1ba6beccf6d105315256723183c8b493e5eb",
-      "status": "uploading",
-      "file_id": "01MB1FQJAMPTQPN7MEF931KANF",
+      "status": "ready",
+      "file_id": "01MB1XYTACT4RHEY5K09TH00WC",
       "old": [],
       "upload_name": "stamp-fees-e8a08b3f2c.md",
-      "query": "Stamp Fees"
+      "query": "Stamp Fees",
+      "sweep": false
     },
     "thotlapalem-chebrole-2025-2026.json": {
       "sha": "034f142608f78d4cd37f330058a4d88da0000b1e1137adbd350d89138ddcc00a",
-      "status": "uploading",
-      "file_id": "01MB1FQKXWRWW7TJQ3B1VVXSZG",
+      "status": "ready",
+      "file_id": "01MB1XZ7MXCTEC3VRBZJ8J27VX",
       "old": [],
       "upload_name": "thotlapalem-chebrole-2025-2026.json.md",
-      "query": "Thotlapalem Repairing and maintenance of roads"
+      "query": "Thotlapalem Repairing and maintenance of roads",
+      "sweep": false
     },
     "transfer-duty-rates-236c46f341.md": {
       "sha": "54aaa0b65473a524773ec3f9344732156b825e83177f54f1c56ef8b409202fad",
-      "status": "uploading",
-      "file_id": "01MB1FQNHMV6D8X3QTPCMXMETJ",
+      "status": "ready",
+      "file_id": "01MB1XZSNGPYAQMTWR9FN0S05Z",
       "old": [],
       "upload_name": "transfer-duty-rates-236c46f341.md",
-      "query": "Transfer Duty Rates"
+      "query": "Transfer Duty Rates",
+      "sweep": false
     },
     "trust-faq-78a4aae938.md": {
       "sha": "f017a2e7ad805a8931a4a15a318ebb7c789575e369075af593ecc92b08b67690",
-      "status": "uploading",
-      "file_id": "01MB1FQPX0TQWYBFSE9YVQSJZ7",
+      "status": "ready",
+      "file_id": "01MB1Y0ZDV689VZX9R81RSM025",
       "old": [],
       "upload_name": "trust-faq-78a4aae938.md",
-      "query": "Trust FAQ"
+      "query": "Trust FAQ",
+      "sweep": false
     },
     "agriculture-co-operation-food-civil-supplies-consu-b175eebcb1.md": {
       "sha": "9feca5406cb0d83444db44376c4ba42230dbed9dcab548c4f100ed453ac40df6",
@@ -1095,6 +1115,627 @@
       "old": [],
       "upload_name": "law-department-home-department-budget-volume-2025--9624ddfa26.md",
       "query": "Law Department & Home Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "law-department-home-department-budget-volume-2026--b07ef79dc3.md": {
+      "sha": "55afb0be241d0982bb268045d9886de15c93538a662137a72a0c9b47e67bb523",
+      "status": "ready",
+      "file_id": "01MB1XH52YM7MZRCN1P87P4KVB",
+      "old": [],
+      "upload_name": "law-department-home-department-budget-volume-2026--b07ef79dc3.md",
+      "query": "Law Department & Home Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "legal-heir-certificate-702dceacee.md": {
+      "sha": "968918abdd3d54d52ec074f30faadddaaf7dfb7ee16c763976863090b6ed94db",
+      "status": "ready",
+      "file_id": "01MB1XHCWPW2K6CCNVB7WSABS2",
+      "old": [],
+      "upload_name": "legal-heir-certificate-702dceacee.md",
+      "query": "Legal heir Certificate",
+      "sweep": false
+    },
+    "legal-heir-certificate-c38392dd4b.md": {
+      "sha": "cae7a196186e94dc650f2906f9798158652875c8f4fd37d9dcf5370a37c8ded6",
+      "status": "ready",
+      "file_id": "01MB1XHHHQAK7GJR27W2BNQSS5",
+      "old": [],
+      "upload_name": "legal-heir-certificate-c38392dd4b.md",
+      "query": "Legal heir Certificate",
+      "sweep": false
+    },
+    "legal-heir-certificate-d7fe958ce2.md": {
+      "sha": "68c945da2004b619818f5b0543f7ccfe2145e9bdb83c39448963d90937d3f632",
+      "status": "ready",
+      "file_id": "01MB1XHP6ZWGQFXFAPEEQJJ6GZ",
+      "old": [],
+      "upload_name": "legal-heir-certificate-d7fe958ce2.md",
+      "query": "Legal heir Certificate",
+      "sweep": false
+    },
+    "legislature-budget-volume-2025-26-aefdbc0c6b.md": {
+      "sha": "6f02e38c339a2ce0e0bc9bbcec81a0e62a29189993b4230688f5a838cce2dde3",
+      "status": "ready",
+      "file_id": "01MB1XHXFVTC0EVV0AG5ZX3JCY",
+      "old": [],
+      "upload_name": "legislature-budget-volume-2025-26-aefdbc0c6b.md",
+      "query": "Legislature: budget volume, 2025-26",
+      "sweep": false
+    },
+    "legislature-budget-volume-2026-27-35c1227b64.md": {
+      "sha": "eb09405f6dc077e525836a3054254959005576e94541eecdcd11f1d7c740171a",
+      "status": "ready",
+      "file_id": "01MB1XJ273C9RJY8SWCGVJJ1EJ",
+      "old": [],
+      "upload_name": "legislature-budget-volume-2026-27-35c1227b64.md",
+      "query": "Legislature: budget volume, 2026-27",
+      "sweep": false
+    },
+    "minorities-welfare-87bd1a93cc.md": {
+      "sha": "63a4b40cac1d9148a471181e2de52df962717ebacf45411dc15e5d88383cfa20",
+      "status": "ready",
+      "file_id": "01MB1XJMBAM8JKBM0Q3RBYHXPV",
+      "old": [],
+      "upload_name": "minorities-welfare-87bd1a93cc.md",
+      "query": "MINORITIES WELFARE",
+      "sweep": false
+    },
+    "monthly-economic-report-aug-2026-61eacf4817.md": {
+      "sha": "7ca6792c0ce3f8ff34f446a5062c0f414bdbac10b5260c05bfdf44f606ff2727",
+      "status": "ready",
+      "file_id": "01MB1XJS33QDDNYT60SES730FV",
+      "old": [],
+      "upload_name": "monthly-economic-report-aug-2026-61eacf4817.md",
+      "query": "Monthly Economic Report - AUG 2026",
+      "sweep": false
+    },
+    "monthly-economic-report-nov-2026-e1b96e3b98.md": {
+      "sha": "c7fa3927facb881c96531d831c897270a2a6be254d185773d1e9ae828168c21b",
+      "status": "ready",
+      "file_id": "01MB1XK0RD41WXT8KY69NEAD87",
+      "old": [],
+      "upload_name": "monthly-economic-report-nov-2026-e1b96e3b98.md",
+      "query": "Monthly Economic Report - NOV 2026",
+      "sweep": false
+    },
+    "monthly-economic-report-oct-2026-680c6e5a08.md": {
+      "sha": "7a57baae89711b86a1a9d111ed0fd3a6afb948fce83f727cfea00972b399f75d",
+      "status": "ready",
+      "file_id": "01MB1XK8P87DYS0G37PZ09BGJZ",
+      "old": [],
+      "upload_name": "monthly-economic-report-oct-2026-680c6e5a08.md",
+      "query": "Monthly Economic Report - OCT 2026",
+      "sweep": false
+    },
+    "monthly-economic-report-sep-2026-0946ced1c1.md": {
+      "sha": "77238c59132bf0ea09cacabf8479ca9e2153318050ee80ed8bc53f79c5197ebb",
+      "status": "ready",
+      "file_id": "01MB1XKGAR3YRNQGH0G6QB5308",
+      "old": [],
+      "upload_name": "monthly-economic-report-sep-2026-0946ced1c1.md",
+      "query": "Monthly Economic Report - SEP 2026",
+      "sweep": false
+    },
+    "municipal-administration-citizen-charter-40b00f6e0b.md": {
+      "sha": "5bb4ff4b449e14ee0a9e91d4b4b2b7a93d98cf2db7c3272135f5b4340ff8541e",
+      "status": "ready",
+      "file_id": "01MB1XKQYVMWKNKNE0XG5QQRYJ",
+      "old": [],
+      "upload_name": "municipal-administration-citizen-charter-40b00f6e0b.md",
+      "query": "Municipal Administration: citizen charter",
+      "sweep": false
+    },
+    "municipal-administration-powers-and-functions-b9501a5880.md": {
+      "sha": "8da58aa4149259b809cff57fcf141f6ea677bb75a5f974c07af78cbc0c237046",
+      "status": "ready",
+      "file_id": "01MB1XKWVAE80MZR5Q4WC7719R",
+      "old": [],
+      "upload_name": "municipal-administration-powers-and-functions-b9501a5880.md",
+      "query": "Municipal Administration: powers and functions",
+      "sweep": false
+    },
+    "municipal-administration-urban-development-departm-6522bf14de.md": {
+      "sha": "2fd8c0703b7e8c3b13e7dfcd623ef087f7048f8f46f267314271525cce060edb",
+      "status": "ready",
+      "file_id": "01MB1XM1QDF4RS1H6JRSBW4TSH",
+      "old": [],
+      "upload_name": "municipal-administration-urban-development-departm-6522bf14de.md",
+      "query": "Municipal Administration & Urban Development Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "municipal-administration-urban-development-departm-8fe2a8c613.md": {
+      "sha": "2bed7ac1b68c8c3938e9d5140ad0aba6787bf83a10da74c50139288305e8a691",
+      "status": "ready",
+      "file_id": "01MB1XM96N6P2NMCX1WC09FW47",
+      "old": [],
+      "upload_name": "municipal-administration-urban-development-departm-8fe2a8c613.md",
+      "query": "Municipal Administration & Urban Development Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "municipal-tax-rates-and-tariffs-c679862aa9.md": {
+      "sha": "15a4a893afdfdb1c739976c8e65dc716bb4b655c43160dab9cf795db3750975c",
+      "status": "ready",
+      "file_id": "01MB1XME3GDD9TKVGWTMTBKJ7D",
+      "old": [],
+      "upload_name": "municipal-tax-rates-and-tariffs-c679862aa9.md",
+      "query": "Municipal tax rates and tariffs",
+      "sweep": false
+    },
+    "ntr-bharosa-new-pension-documents-and-where-to-app-ew-pension.md": {
+      "sha": "9e6bc3fc03ef991c31471847eab6e4534e23488af19f26b18dd5fa12229b8f96",
+      "status": "ready",
+      "file_id": "01MB1XN0WK2W1JS8757ZZQ0BQ9",
+      "old": [],
+      "upload_name": "ntr-bharosa-new-pension-documents-and-where-to-app-ew-pension.md",
+      "query": "NTR Bharosa new pension: documents and where to apply (Memo 3407491)",
+      "sweep": false
+    },
+    "ntr-bharosa-pension-scheme-e247eff464.md": {
+      "sha": "30d9adba6a1f6be430c68b5c24978dbfbcacde23bb51fb437d4942805775737a",
+      "status": "ready",
+      "file_id": "01MB1XN8F01WJNYF7QWJWQS9HS",
+      "old": [],
+      "upload_name": "ntr-bharosa-pension-scheme-e247eff464.md",
+      "query": "NTR BHAROSA PENSION SCHEME",
+      "sweep": false
+    },
+    "panchayat-raj-rural-development-department-budget--bcc8b9016d.md": {
+      "sha": "1eef7a9d88bcfeba5f2c863857c90f7294e953c67c9daffcba5526422ed9bd72",
+      "status": "ready",
+      "file_id": "01MB1XNDECZSC53SYR7TN74E4K",
+      "old": [],
+      "upload_name": "panchayat-raj-rural-development-department-budget--bcc8b9016d.md",
+      "query": "Panchayat Raj & Rural Development Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "panchayat-raj-rural-development-department-budget--c0e0a45218.md": {
+      "sha": "c60687fbfd6708dd268604abeda2d614b5b5d63ac366a6c009d3c784dfa4a5b5",
+      "status": "ready",
+      "file_id": "01MB1XNMX100T6Q5ZXP4P31NN8",
+      "old": [],
+      "upload_name": "panchayat-raj-rural-development-department-budget--c0e0a45218.md",
+      "query": "Panchayat Raj & Rural Development Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "pmply-new-application-form-f5f513fe40.md": {
+      "sha": "a3b387224a7d00d14ec6235f56a3368009378b36053ab091ceb0dafb36783434",
+      "status": "ready",
+      "file_id": "01MB1XP1XVR8MAVB7WKXQYW2GG",
+      "old": [],
+      "upload_name": "pmply-new-application-form-f5f513fe40.md",
+      "query": "PMPLY New Application Form",
+      "sweep": false
+    },
+    "press-note-of-ssc-public-examinations-2027-bd2893fdce.md": {
+      "sha": "84769bc4003f2b84c874b1268b752d517474c8a187858e1b1747dadf3cda0b50",
+      "status": "ready",
+      "file_id": "01MB1XP6SET7DBMH9ATNNX0RHS",
+      "old": [],
+      "upload_name": "press-note-of-ssc-public-examinations-2027-bd2893fdce.md",
+      "query": "PRESS NOTE of SSC Public Examinations 2027",
+      "sweep": false
+    },
+    "private-government-orders-e92371c07e.md": {
+      "sha": "8c3983852277259af71813f5c0ea8d515da969e283c6cf22d9f9e3a5eac903a1",
+      "status": "ready",
+      "file_id": "01MB1XPH6E9M6SWS0PGFX30YS2",
+      "old": [],
+      "upload_name": "private-government-orders-e92371c07e.md",
+      "query": "Private: Government Orders",
+      "sweep": false
+    },
+    "public-grievance-redressal-system-pgrs-questions-a-3d5bf117d7.md": {
+      "sha": "3b4c2a0432f33b7d61c6a6316a0714a89625fb9be2a6ac9d033767beb885f1dd",
+      "status": "ready",
+      "file_id": "01MB1XQ3VVEF5JPNF4JSGXZK5A",
+      "old": [],
+      "upload_name": "public-grievance-redressal-system-pgrs-questions-a-3d5bf117d7.md",
+      "query": "Public Grievance Redressal System (PGRS): questions and answers",
+      "sweep": false
+    },
+    "public-health-engineering-department-6bcc3c94fb.md": {
+      "sha": "125a0c1ecca533c1b91dd5524c346cd38a69d0fb90850d96635908014078025f",
+      "status": "ready",
+      "file_id": "01MB1XQ8SDA8BRZH6MC8YTCWSW",
+      "old": [],
+      "upload_name": "public-health-engineering-department-6bcc3c94fb.md",
+      "query": "PUBLIC HEALTH ENGINEERING DEPARTMENT",
+      "sweep": false
+    },
+    "public-health-f15c6d6fd6.md": {
+      "sha": "d582200587cc7531c0118cd2c4d58576c25a7fe8a95ff50c5f1053b69f96fbdd",
+      "status": "ready",
+      "file_id": "01MB1XQDMM8P9VCZFFTW2CHRR0",
+      "old": [],
+      "upload_name": "public-health-f15c6d6fd6.md",
+      "query": "PUBLIC HEALTH",
+      "sweep": false
+    },
+    "real-time-governance-society-rtgs-what-it-does-08a45db829.md": {
+      "sha": "04ee4bbb799e3ecae9aab81c60fbb89593c7574e9544054f980e2d71d9997cf1",
+      "status": "ready",
+      "file_id": "01MB1XQJFQ89AZN6ZW09V3553R",
+      "old": [],
+      "upload_name": "real-time-governance-society-rtgs-what-it-does-08a45db829.md",
+      "query": "Real Time Governance Society (RTGS): what it does",
+      "sweep": false
+    },
+    "report-1-of-2025-report-of-the-comptroller-and-aud-a09a12e477.md": {
+      "sha": "94dc8312a515606266cd168165261b7b3fdcbf01dd0fde813b004124ac510ce2",
+      "status": "ready",
+      "file_id": "01MB1XQZPBKN5X58WAEN9JXBPS",
+      "old": [],
+      "upload_name": "report-1-of-2025-report-of-the-comptroller-and-aud-a09a12e477.md",
+      "query": "Report 1 of 2025 - Report of the Comptroller and Auditor General of India on Functioning of Mines and Geology Department pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "report-2-of-2024-state-finances-audit-report-for-t-3c3398ddd3.md": {
+      "sha": "8accf39488c3816226e3d7d1d0a36e5636a8cc79b2be66c72c1dcef0b1165756",
+      "status": "ready",
+      "file_id": "01MB1XR4MAMKKYA1MJ9QEAMGZW",
+      "old": [],
+      "upload_name": "report-2-of-2024-state-finances-audit-report-for-t-3c3398ddd3.md",
+      "query": "Report 2 of 2024 – State Finances Audit Report for the year ended 31 March 2023 pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "report-2-of-2025-report-of-the-comptroller-and-aud-24b49eacb9.md": {
+      "sha": "ff45787705974940fbd4a70d636b62196a717b38b70f422ec9a2045a31dd7940",
+      "status": "ready",
+      "file_id": "01MB1XR9GPS57Y2DQBF9404VB1",
+      "old": [],
+      "upload_name": "report-2-of-2025-report-of-the-comptroller-and-aud-24b49eacb9.md",
+      "query": "Report 2 of 2025 Report of the Comptroller and Auditor General of India on Revenue and Environment, Forests, Science and Technology for the period ended March 2022 pertaining to Government of Andhra P",
+      "sweep": false
+    },
+    "report-3-of-2024-report-of-the-comptroller-and-aud-ef3d7e297f.md": {
+      "sha": "89b68ce42e4312cf947a5349d9e1d672ec2b8d6f7ac98d766ebc142a13a48a6f",
+      "status": "ready",
+      "file_id": "01MB1XREC8S605TF7Q4DQ89AKC",
+      "old": [],
+      "upload_name": "report-3-of-2024-report-of-the-comptroller-and-aud-ef3d7e297f.md",
+      "query": "Report 3 of 2024 – Report of the Comptroller and Auditor General of India on Public Health Infrastructure and Management of Health Services in Andhra Pradesh",
+      "sweep": false
+    },
+    "report-4-of-2024-report-of-the-comptroller-and-aud-b334fceb18.md": {
+      "sha": "39dcada4e5d9a1051e1d6fe9057e04dac884a1630987f8c39aa304bd9ab420c0",
+      "status": "ready",
+      "file_id": "01MB1XRKBY6G3E6TPEA54VAB0X",
+      "old": [],
+      "upload_name": "report-4-of-2024-report-of-the-comptroller-and-aud-b334fceb18.md",
+      "query": "Report 4 of 2024 – Report of the Comptroller and Auditor General of India on Local Bodies for the year ended March 2022 pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "report-4-of-2025-report-of-the-comptroller-and-aud-686f638871.md": {
+      "sha": "e40bc450fd4f9afed2c23ebac0feec84ac7d91167824e39a4af5c79f067a88e9",
+      "status": "ready",
+      "file_id": "01MB1XRR7Y6FP8PQD8YN2Y9XP4",
+      "old": [],
+      "upload_name": "report-4-of-2025-report-of-the-comptroller-and-aud-686f638871.md",
+      "query": "Report 4 of 2025 - Report of the Comptroller and Auditor General of India on Polavaram Irrigation Project pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "report-5-of-2025-performance-and-compliance-audit--945701438d.md": {
+      "sha": "756e505a1110a3f9bf698aaebb1c5ad9b7ab6eb8dd1eed2bea4cac9aafaab8e3",
+      "status": "ready",
+      "file_id": "01MB1XRX31NS274HRF6K629ANH",
+      "old": [],
+      "upload_name": "report-5-of-2025-performance-and-compliance-audit--945701438d.md",
+      "query": "Report 5 of 2025 - Performance and Compliance Audit (Civil) Report of the Comptroller and Auditor General of India on for the period ended March 2022 pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "report-6-of-2025-report-of-the-comptroller-and-aud-0b19dc0f9b.md": {
+      "sha": "8353d8b716d59d14d65beb81f581711ab9080fc2c3e03585a08175aa7707af04",
+      "status": "ready",
+      "file_id": "01MB1XS1YTAZ322RK1VWYY43C4",
+      "old": [],
+      "upload_name": "report-6-of-2025-report-of-the-comptroller-and-aud-0b19dc0f9b.md",
+      "query": "Report 6 of 2025 - Report of the Comptroller and Auditor General of India on Revenue Department for the period ended March 2023 pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "report-7-of-2025-compliance-audit-commercial-repor-cef0296399.md": {
+      "sha": "1efa2171492ade2570ce98b86bd990129260689fbb9de004594809e0272455d7",
+      "status": "ready",
+      "file_id": "01MB1XS6TJ99CZK9SNJX31ZPNQ",
+      "old": [],
+      "upload_name": "report-7-of-2025-compliance-audit-commercial-repor-cef0296399.md",
+      "query": "Report 7 of 2025 - Compliance Audit (Commercial) Report of the Comptroller and Auditor General of India for the period ended March 2023 pertaining to Government of Andhra Pradesh",
+      "sweep": false
+    },
+    "residence-certificate-015b3fe8d8.md": {
+      "sha": "9ca43d53901d92a0c93bd4e223885f186d540921293c5acd4580597848edafc5",
+      "status": "ready",
+      "file_id": "01MB1XSBPJWTZAQWW2YX6G8JE0",
+      "old": [],
+      "upload_name": "residence-certificate-015b3fe8d8.md",
+      "query": "Residence Certificate",
+      "sweep": false
+    },
+    "residence-certificate-3000260da5.md": {
+      "sha": "dca1a28caa40f857a79b1221d892582011b85f7c15576124c3efb73871d755b0",
+      "status": "ready",
+      "file_id": "01MB1XSGHJ6PC14V8SQ9H9VX28",
+      "old": [],
+      "upload_name": "residence-certificate-3000260da5.md",
+      "query": "Residence Certificate",
+      "sweep": false
+    },
+    "residence-certificate-documents-ertificate.md": {
+      "sha": "7951bad334df83ac79ab0126b7837c8c1a9d8549d068a350cad4c3f5662758dd",
+      "status": "ready",
+      "file_id": "01MB1XSNDH929SBJ9963KD2M0Y",
+      "old": [],
+      "upload_name": "residence-certificate-documents-ertificate.md",
+      "query": "Residence certificate: documents",
+      "sweep": false
+    },
+    "revenue-department-budget-volume-2025-26-b5dc93bf13.md": {
+      "sha": "a7e3c6fcc5bba8f58716980c309b3fac26aecb6a694e284732c36755b3a8e4be",
+      "status": "ready",
+      "file_id": "01MB1XST8V21PGBNF0PEAF1GNG",
+      "old": [],
+      "upload_name": "revenue-department-budget-volume-2025-26-b5dc93bf13.md",
+      "query": "Revenue Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "revenue-department-budget-volume-2026-27-d262cdec72.md": {
+      "sha": "856d2c99f35f750c0dc6230aff72aa6885c203f334c5088bb6177e97c054a887",
+      "status": "ready",
+      "file_id": "01MB1XT1Q6GZM4KGWDXW06GD3Q",
+      "old": [],
+      "upload_name": "revenue-department-budget-volume-2026-27-d262cdec72.md",
+      "query": "Revenue Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "revenue-services-1f4a3ddc30.md": {
+      "sha": "7acd0aeeb7b12c5a4a283b6d167d9824ca1602439d73f83203ff9fd3ad258ca4",
+      "status": "ready",
+      "file_id": "01MB1XT96ES1MKZH8MV5G7S341",
+      "old": [],
+      "upload_name": "revenue-services-1f4a3ddc30.md",
+      "query": "Revenue Services",
+      "sweep": false
+    },
+    "revenue-services-818f3b6a16.md": {
+      "sha": "4fc0c46bb11922ca968e8f5ed7845d6fb38bd47b04e7a3352ea12bdc2d9fe1b4",
+      "status": "ready",
+      "file_id": "01MB1XTE3CYH22GDMSP7J5V2AT",
+      "old": [],
+      "upload_name": "revenue-services-818f3b6a16.md",
+      "query": "Revenue Services",
+      "sweep": false
+    },
+    "right-to-education-rte-act-free-schooling-14749ba592.md": {
+      "sha": "2b5d6b5518832b1644ba9d8c151a558398ee5c2080aee850310d0c4db0786318",
+      "status": "ready",
+      "file_id": "01MB1XTK0S9ABK5TWG6CE0Q54D",
+      "old": [],
+      "upload_name": "right-to-education-rte-act-free-schooling-14749ba592.md",
+      "query": "Right to Education (RTE) Act: free schooling",
+      "sweep": false
+    },
+    "rural-water-supply-7d613110a0.md": {
+      "sha": "30b8f9f9e62bef365c691566b1d302ba46db1e1d5a329bf654904801390f2f46",
+      "status": "ready",
+      "file_id": "01MB1XTTEBTR68ZVNF0Q18F7P2",
+      "old": [],
+      "upload_name": "rural-water-supply-7d613110a0.md",
+      "query": "RURAL WATER SUPPLY",
+      "sweep": false
+    },
+    "rws-rural-water-supply-c5363e897b.md": {
+      "sha": "2e1172363629ec5601d70b99415302f030a19754bde64d40eaf9fa9f2141d1ee",
+      "status": "ready",
+      "file_id": "01MB1XV1XK27A6M4AWJ4RS4W8D",
+      "old": [],
+      "upload_name": "rws-rural-water-supply-c5363e897b.md",
+      "query": "RWS(Rural Water Supply)",
+      "sweep": false
+    },
+    "sainik-welfare-8174d40821.md": {
+      "sha": "ca0e61d3402963519c3627790eef389ff623edb5a0fc104b8b68c2afa92dd153",
+      "status": "ready",
+      "file_id": "01MB1XV9DSJGGGMND8Y7E09VPW",
+      "old": [],
+      "upload_name": "sainik-welfare-8174d40821.md",
+      "query": "Sainik Welfare",
+      "sweep": false
+    },
+    "sc-corporation-ddb917b645.md": {
+      "sha": "726c6f29a713799c3c21bb7853076c027b047f73b376372ed8df21f6380f2189",
+      "status": "ready",
+      "file_id": "01MB1XVEAWR2C5BRGZGDQ54NJY",
+      "old": [],
+      "upload_name": "sc-corporation-ddb917b645.md",
+      "query": "SC CORPORATION",
+      "sweep": false
+    },
+    "scheduled-castes-component-earlier-scheduled-caste-17cd34468c.md": {
+      "sha": "191d1a9644e80165bf6964ae7c532266543b710f26d575d4c5ca88d4fd1b9217",
+      "status": "ready",
+      "file_id": "01MB1XVP1K86NCQGTXS2SD76SH",
+      "old": [],
+      "upload_name": "scheduled-castes-component-earlier-scheduled-caste-17cd34468c.md",
+      "query": "Scheduled Castes Component (Earlier Scheduled Castes Sub-Plan): budget volume, 2026-27",
+      "sweep": false
+    },
+    "scheduled-castes-component-earlier-scheduled-caste-c03ac0a932.md": {
+      "sha": "8ad14bfc5a39e296377e07accf61262a8d553a60162bff3c36e694c8652f279f",
+      "status": "ready",
+      "file_id": "01MB1XVXJ8Z09C2FVY1N7XMDP2",
+      "old": [],
+      "upload_name": "scheduled-castes-component-earlier-scheduled-caste-c03ac0a932.md",
+      "query": "Scheduled Castes Component (Earlier Scheduled Castes Sub-Plan): budget volume, 2025-26",
+      "sweep": false
+    },
+    "scheduled-tribes-component-earlier-tribal-sub-plan-59b2ac38af.md": {
+      "sha": "e40eaa0e74e01d5b589f730ce83f2db0904e93a484aa5c02883dfc5d33c06e1d",
+      "status": "ready",
+      "file_id": "01MB1XW51ZY4199708RXN8ZJMG",
+      "old": [],
+      "upload_name": "scheduled-tribes-component-earlier-tribal-sub-plan-59b2ac38af.md",
+      "query": "Scheduled Tribes Component(Earlier Tribal Sub-Plan): budget volume, 2026-27",
+      "sweep": false
+    },
+    "scheduled-tribes-component-earlier-tribal-sub-plan-9e85b9b64b.md": {
+      "sha": "f57007ea490d92cdc705086e5d7a212f66854c22ec91973fa0c29f1a29c052c0",
+      "status": "ready",
+      "file_id": "01MB1XWCK3PQVC0TWKTQXWGR46",
+      "old": [],
+      "upload_name": "scheduled-tribes-component-earlier-tribal-sub-plan-9e85b9b64b.md",
+      "query": "Scheduled Tribes Component(Earlier Tribal Sub-Plan): budget volume, 2025-26",
+      "sweep": false
+    },
+    "serp-self-help-groups-ea89e38ae6.md": {
+      "sha": "724a853ad7f1347e393aa7d6ca15c5ba1f50a219c5cfb5207051bc5f0949df4a",
+      "status": "ready",
+      "file_id": "01MB1XWM28F7CGZCHJZE1FCJ47",
+      "old": [],
+      "upload_name": "serp-self-help-groups-ea89e38ae6.md",
+      "query": "SERP self help groups",
+      "sweep": false
+    },
+    "social-security-7a567ae066.md": {
+      "sha": "c7cefda3f30e1cd4c44460fc2f10ee41e601bc5c68ca37ce00e625212d3d8e1b",
+      "status": "ready",
+      "file_id": "01MB1XWS0CE87GNJC9H9DZ34VT",
+      "old": [],
+      "upload_name": "social-security-7a567ae066.md",
+      "query": "Social Security",
+      "sweep": false
+    },
+    "social-welfare-fd3769f3dc.md": {
+      "sha": "c948cd2542336aae8f3e56c74d922b88bb17ecbadcfc90234b3b4253d7bf6453",
+      "status": "ready",
+      "file_id": "01MB1XWXWBDTDZD0WFKSSZHFH0",
+      "old": [],
+      "upload_name": "social-welfare-fd3769f3dc.md",
+      "query": "SOCIAL WELFARE",
+      "sweep": false
+    },
+    "socio-economic-survey-2024-25-2eb1f0138c.md": {
+      "sha": "d7a36d2608512c7d99288dd13ba05deb8f462032d37847a08ed082b58f001898",
+      "status": "ready",
+      "file_id": "01MB1XXGBN4Z2VRK6V9R7T22QJ",
+      "old": [],
+      "upload_name": "socio-economic-survey-2024-25-2eb1f0138c.md",
+      "query": "Socio Economic Survey · 2024–25",
+      "sweep": false
+    },
+    "supplies-17b1b42755.md": {
+      "sha": "b9928939f9d08890c82dd26f4d64d8a0669299fdfea52992718161a0a95f2421",
+      "status": "ready",
+      "file_id": "01MB1XZ2563E4154TBPSV2WSC4",
+      "old": [],
+      "upload_name": "supplies-17b1b42755.md",
+      "query": "Supplies",
+      "sweep": false
+    },
+    "tourism-730a31265b.md": {
+      "sha": "b93afbdf8dd707f015ec188c4bf53e499ba1b525d5279fb87013d5ce929c13a4",
+      "status": "ready",
+      "file_id": "01MB1XZF8N4Q2G2GT1J63AGYFD",
+      "old": [],
+      "upload_name": "tourism-730a31265b.md",
+      "query": "Tourism",
+      "sweep": false
+    },
+    "tourism-7846b7b293.md": {
+      "sha": "21b4a5dbdd48a97bada3a617a9f6c51b15f587b19e830a015416f65b5e568378",
+      "status": "ready",
+      "file_id": "01MB1XZM5XCJ3MXCE41ZQCNCAK",
+      "old": [],
+      "upload_name": "tourism-7846b7b293.md",
+      "query": "TOURISM",
+      "sweep": false
+    },
+    "transport-roads-buildings-department-budget-volume-62d6d9e84e.md": {
+      "sha": "6ad3f0fdf858cd490e795cfe3b0dc2144dd5e14c440af77ea20546ae1adf065b",
+      "status": "ready",
+      "file_id": "01MB1XZYJA68XA18W0V1YA524R",
+      "old": [],
+      "upload_name": "transport-roads-buildings-department-budget-volume-62d6d9e84e.md",
+      "query": "Transport, Roads & Buildings Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "transport-roads-buildings-department-budget-volume-ab998da06d.md": {
+      "sha": "160c1f861f7a959aec2d29c98cee384b26feabf3c2a41c313c9b0c0557b1ad35",
+      "status": "ready",
+      "file_id": "01MB1Y06187X8DYD1E8FWF6V74",
+      "old": [],
+      "upload_name": "transport-roads-buildings-department-budget-volume-ab998da06d.md",
+      "query": "Transport, Roads & Buildings Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "treasuries-and-accounts-services-327cdd3543.md": {
+      "sha": "14b27edbc52d71a8fc6fcd286edbbfc3d9c53368df8b8b9639daadddaf78b594",
+      "status": "ready",
+      "file_id": "01MB1Y0DFT4VP1HF6FY1C5Y6CW",
+      "old": [],
+      "upload_name": "treasuries-and-accounts-services-327cdd3543.md",
+      "query": "Treasuries and Accounts: services",
+      "sweep": false
+    },
+    "treasury-and-accounts-1e41909962.md": {
+      "sha": "5140b7e2d2168445bff205b97a4dc87891fe2e7e0910f88fea3547002080cc59",
+      "status": "ready",
+      "file_id": "01MB1Y0JE1D2TJQVC11NBNE1AZ",
+      "old": [],
+      "upload_name": "treasury-and-accounts-1e41909962.md",
+      "query": "Treasury and Accounts",
+      "sweep": false
+    },
+    "treasury-and-accounts-ea9932837a.md": {
+      "sha": "0c8b17d71613a483b36e7167a4512752a5ad04ed1b2c9e030b6b8be3d120d7e0",
+      "status": "ready",
+      "file_id": "01MB1Y0Q9DTTT6Z80TVX158HYG",
+      "old": [],
+      "upload_name": "treasury-and-accounts-ea9932837a.md",
+      "query": "Treasury and Accounts",
+      "sweep": false
+    },
+    "uidai-services-b4e8a15bd7.md": {
+      "sha": "4286cdf3569a5eea2794d40e4a671c85964a2359224bf8b1a9f926ec069326bd",
+      "status": "ready",
+      "file_id": "01MB1Y14BNPRWQ55CS685DWX8T",
+      "old": [],
+      "upload_name": "uidai-services-b4e8a15bd7.md",
+      "query": "UIDAI Services",
+      "sweep": false
+    },
+    "uidai-services-c4e3c22fa6.md": {
+      "sha": "46f9b74c66b5fd199c591ecc8859c981b84d8b4e03dea7892b2fb2a5d6c76865",
+      "status": "ready",
+      "file_id": "01MB1Y197C2NCR1ZNMFQBNSYH9",
+      "old": [],
+      "upload_name": "uidai-services-c4e3c22fa6.md",
+      "query": "UIDAI services",
+      "sweep": false
+    },
+    "user-manual-ssc-2027-3ffab1caf7.md": {
+      "sha": "b2aed1e7c96e5476145a68f7c6c6f2b80b1ea1c8084261817010c136773ce4af",
+      "status": "ready",
+      "file_id": "01MB1Y1E364NHR28MR9MDJZ32J",
+      "old": [],
+      "upload_name": "user-manual-ssc-2027-3ffab1caf7.md",
+      "query": "User Manual SSC 2027",
+      "sweep": false
+    },
+    "water-resources-department-budget-volume-2025-26-b66208305b.md": {
+      "sha": "0d49230067c4e5824b9ba68da832506797335cd12d4f1b61a1620a939e8a67ed",
+      "status": "ready",
+      "file_id": "01MB1Y1NGC6GD6974W7TQQQBZP",
+      "old": [],
+      "upload_name": "water-resources-department-budget-volume-2025-26-b66208305b.md",
+      "query": "Water Resources Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "water-resources-department-budget-volume-2026-27-98c1570450.md": {
+      "sha": "f8fe6e0770d5eb1206a79b25dfd972c942defdf55c6ea0c350931b14e2410886",
+      "status": "ready",
+      "file_id": "01MB1Y1X50794X343YGRMHAAZV",
+      "old": [],
+      "upload_name": "water-resources-department-budget-volume-2026-27-98c1570450.md",
+      "query": "Water Resources Department: budget volume, 2026-27",
       "sweep": false
     }
   }

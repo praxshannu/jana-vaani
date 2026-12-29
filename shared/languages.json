@@ -1,0 +1,26 @@
+[
+  {
+    "id": "te",
+    "label": "తెలుగు",
+    "speechCode": "te-IN",
+    "style": "simple spoken Telugu in Telugu script"
+  },
+  {
+    "id": "en",
+    "label": "English",
+    "speechCode": "en-IN",
+    "style": "simple English"
+  },
+  {
+    "id": "hi",
+    "label": "हिन्दी",
+    "speechCode": "hi-IN",
+    "style": "simple spoken Hindi"
+  },
+  {
+    "id": "tenglish",
+    "label": "Tenglish",
+    "speechCode": "te-IN",
+    "style": "casual Telugu in Telugu script with common English words in English letters"
+  }
+]

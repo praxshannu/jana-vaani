@@ -1,6 +1,8 @@
-// Spending checked against eGramSwaraj on 29 December 2026, for these activities only.
-// A new figure is not labelled until it is added here.
-export const CHECKED_WORK_IDS = ['122298067', '122275277', '122297756', '122298769', '122394232', '122297274'];
+import place from '../../data/place.json' with { type: 'json' };
+
+// Spending was checked against eGramSwaraj for these activities only (data/place.json).
+// A new figure is not labelled until it is added there.
+export const CHECKED_WORK_IDS: string[] = place.spendingChecked.works;
 
 // True when there is recorded spending and all of it belongs to a checked activity.
 export const spendingChecked = (works: { id: string; spent: number | null }[]) => {

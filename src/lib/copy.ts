@@ -2,6 +2,10 @@
 // drafts: have someone read them. The fixed sentences stay in janaVaani.ts.
 import type { AppLanguage } from './janaVaani.ts';
 import type { Step } from './examples.ts';
+import place from '../../data/place.json' with { type: 'json' };
+
+const { village, year } = place;
+const checkedOn = place.spendingChecked.on;
 
 const en = {
   tabs: { ask: 'Ask', explore: 'Explore', how: 'How it works' },
@@ -12,10 +16,10 @@ const en = {
   voice: 'Voice reply',
   overspent: 'Spent is more than planned',
 
-  villageTitle: 'Thotlapalem village plan, 2025-26',
+  villageTitle: `${village.en} village plan, ${year}`,
   villageLead: 'Every activity in the panchayat plan, as shown on eGramSwaraj.',
   demo: 'Planned figures are not yet double-checked, so these records are still marked as demo data.',
-  checked: 'spent so far, from eGramSwaraj, checked 29 Dec 2026',
+  checked: `spent so far, from eGramSwaraj, checked ${checkedOn.en}`,
   works: 'Activities',
   planned: 'Planned',
   spent: 'Spending recorded',
@@ -72,7 +76,7 @@ const en = {
   notYet: 'not yet',
   limitsTitle: 'What it cannot do',
   limits: [
-    'Money figures cover one village only: Thotlapalem, 2025-26.',
+    `Money figures cover one village only: ${village.en}, ${year}.`,
     'It is not a government service. It does not file complaints, send messages or transfer calls.',
     'It cannot see personal records such as your pension or ration card status.',
     'It can make mistakes. Check the source before you act.',
@@ -90,10 +94,10 @@ const te: Copy = {
   voice: 'వాయిస్ జవాబు',
   overspent: 'మంజూరు కంటే ఎక్కువ ఖర్చు',
 
-  villageTitle: 'తోట్లపాలెం గ్రామ ప్రణాళిక, 2025-26',
+  villageTitle: `${village.te} గ్రామ ప్రణాళిక, ${year}`,
   villageLead: 'eGramSwaraj లో ఉన్నట్టుగా పంచాయతీ ప్రణాళికలోని ప్రతి పని.',
   demo: 'మంజూరు లెక్కలు ఇంకా రెండోసారి సరిచూడలేదు, కాబట్టి ఈ రికార్డులను ఇంకా డెమో సమాచారంగా గుర్తించాం.',
-  checked: 'ఇప్పటివరకు ఖర్చు, eGramSwaraj నుండి, 29 డిసెంబర్ 2026న చూసినది',
+  checked: `ఇప్పటివరకు ఖర్చు, eGramSwaraj నుండి, ${checkedOn.te}న చూసినది`,
   works: 'పనులు',
   planned: 'మంజూరు',
   spent: 'నమోదైన ఖర్చు',
@@ -149,7 +153,7 @@ const te: Copy = {
   notYet: 'ఇంకా లేదు',
   limitsTitle: 'ఇది ఏం చేయలేదు',
   limits: [
-    'డబ్బు లెక్కలు ఒక్క గ్రామానివే: తోట్లపాలెం, 2025-26.',
+    `డబ్బు లెక్కలు ఒక్క గ్రామానివే: ${village.te}, ${year}.`,
     'ఇది ప్రభుత్వ సేవ కాదు. ఫిర్యాదులు నమోదు చేయదు, సందేశాలు పంపదు, కాల్స్ కలపదు.',
     'మీ పెన్షన్, రేషన్ కార్డ్ స్థితి వంటి వ్యక్తిగత రికార్డులు చూడలేదు.',
     'పొరపాట్లు జరగవచ్చు. పని చేసే ముందు ఆధారం చూడండి.',
@@ -165,10 +169,10 @@ const hi: Copy = {
   voice: 'आवाज़ में जवाब',
   overspent: 'स्वीकृत से अधिक खर्च',
 
-  villageTitle: 'थोटलापलेम ग्राम योजना, 2025-26',
+  villageTitle: `${village.hi} ग्राम योजना, ${year}`,
   villageLead: 'eGramSwaraj के अनुसार पंचायत योजना का हर काम।',
   demo: 'स्वीकृत राशियों की दोबारा जाँच अभी नहीं हुई है, इसलिए ये रिकॉर्ड अभी भी डेमो डेटा माने गए हैं।',
-  checked: 'अब तक का खर्च, eGramSwaraj से, 29 दिसंबर 2026 को देखा गया',
+  checked: `अब तक का खर्च, eGramSwaraj से, ${checkedOn.hi} को देखा गया`,
   works: 'काम',
   planned: 'स्वीकृत',
   spent: 'दर्ज खर्च',
@@ -224,7 +228,7 @@ const hi: Copy = {
   notYet: 'अभी नहीं',
   limitsTitle: 'यह क्या नहीं कर सकती',
   limits: [
-    'पैसे के आँकड़े केवल एक गाँव के हैं: थोटलापलेम, 2025-26.',
+    `पैसे के आँकड़े केवल एक गाँव के हैं: ${village.hi}, ${year}.`,
     'यह सरकारी सेवा नहीं है। यह शिकायत दर्ज नहीं करती, संदेश नहीं भेजती और कॉल नहीं जोड़ती।',
     'पेंशन या राशन कार्ड की स्थिति जैसे निजी रिकॉर्ड नहीं देख सकती।',
     'गलती हो सकती है। कुछ करने से पहले स्रोत देखें।',

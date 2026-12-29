@@ -1,3 +1,6 @@
+import languages from '../../shared/languages.json' with { type: 'json' };
+import sentences from '../../shared/sentences.json' with { type: 'json' };
+
 export type AppLanguage = 'te' | 'en' | 'hi' | 'tenglish';
 
 export interface LanguageOption {
@@ -5,12 +8,7 @@ export interface LanguageOption {
   label: string;
 }
 
-export const LANGUAGES: LanguageOption[] = [
-  { code: 'te', label: 'తెలుగు' },
-  { code: 'en', label: 'English' },
-  { code: 'hi', label: 'हिन्दी' },
-  { code: 'tenglish', label: 'Tenglish' },
-];
+export const LANGUAGES: LanguageOption[] = languages.map((l) => ({ code: l.id as AppLanguage, label: l.label }));
 
 export const MAX_RECORD_SECONDS = 25;
 export const MAX_HISTORY_MESSAGES = 6;
@@ -76,20 +74,9 @@ export interface ChatMessage {
   greeting?: boolean;
 }
 
-// The same fixed sentences as lib/constants.js.
-export const FIXED_GREETING: Record<AppLanguage, string> = {
-  te: 'నమస్కారం! నేను మీ జనవాణి. చెప్పండి, మీకు ఏ సహాయం కావాలి?',
-  en: 'Namaste! I am your Jana Vaani. Tell me, what help do you need?',
-  hi: 'नमस्कार! मैं आपकी जन वाणी हूँ। बताइए, आपको क्या मदद चाहिए?',
-  tenglish: 'నమస్కారం! నేను మీ Jana Vaani. చెప్పండి, మీకు ఏ help కావాలి?',
-};
-
-export const FIXED_ERROR: Record<AppLanguage, string> = {
-  te: 'ఏదో పొరపాటు జరిగింది. దయచేసి మళ్ళీ ప్రయత్నించండి.',
-  en: 'Something went wrong. Please try again.',
-  hi: 'कुछ गड़बड़ हो गई। कृपया फिर कोशिश करें।',
-  tenglish: 'ఏదో problem వచ్చింది. Please మళ్ళీ try చేయండి.',
-};
+// The same fixed sentences the backend says (shared/sentences.json).
+export const FIXED_GREETING: Record<AppLanguage, string> = sentences.greeting;
+export const FIXED_ERROR: Record<AppLanguage, string> = sentences.error;
 
 /**
  * Formats an exact integer using Indian digit grouping (e.g. 500000 -> ₹5,00,000).

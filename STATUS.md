@@ -1,4 +1,4 @@
-# Status, 29 December 2026, 10:50 PM IST
+# Status, 29 December 2026, late evening IST
 
 Live: https://jana-vaani-chi.vercel.app. **Working** means it was run, and how is stated. Steps only Praveen can do are in `NEEDS_ME.md`.
 
@@ -36,7 +36,7 @@ Live: https://jana-vaani-chi.vercel.app. **Working** means it was run, and how i
 | One bad source never stops the run | Working | Seen live: 3 of 7 sources failed and the run still succeeded |
 | Rate limit | Partial | Works, but per server. In a live burst of 70, blocking began after 65, not 30. A strict limit needs a Vercel Firewall rule |
 | Secret redaction and danger replies | Working | Tests, and live questions 18 to 20 |
-| Tests and build | Working | 153 website and backend tests, 32 uploader tests, build passes |
+| Tests and build | Working | 155 website and backend tests, 32 uploader tests, build passes |
 | Deployed | Working | The last push deployed; the 25 questions ran after it |
 | Android app | Not tested | Only its out of scope sentence was changed. Not compiled |
 
@@ -46,13 +46,14 @@ All 67 Thotlapalem activities stay marked DEMO DATA. No figure was changed or co
 
 ## Known weak points
 
-- The AI's wording varies between runs. During testing the RTI appeal question sometimes gave "no record" for something we do hold. After the fix it passed in both later live runs, but this can happen again with other questions.
-- Many official documents are undated or old. Two of them disagree on the society fee (Rs 200 and Rs 500). The answer uses the government order and asks the citizen to confirm.
+- The AI varies between runs. During testing the RTI appeal question once gave "no record" for something we do hold. It passed in the four live rounds since, but this can happen with other questions.
+- Many official documents are undated or old. Two of them disagree on the society fee (Rs 200 and Rs 500). For a fee, code now tries the government order first, and the reply asks the citizen to confirm. 12 of 12 repeat runs gave Rs 500. Until the last fix the site often said Rs 200.
+- Sarvam's model sometimes printed blank space until it was cut off, which gave an error or a 5 second wait in about 1 of 5 routing calls. That is now capped and repaired: 12 of 12 repeat runs were fine.
 - Sarvam allows 60 AI calls a minute, and an answer from a document takes 2 or 3.
 
 ## The 25 live questions
 
-Run again with `node scripts/liveCheck.mjs https://jana-vaani-chi.vercel.app`. The first live run passed 22 of 23, the next 23 of 23, and the last 25 of 25.
+Run again with `node scripts/liveCheck.mjs https://jana-vaani-chi.vercel.app`. The first live run passed 22 of 23, the next 23 of 23, and then 25 of 25 three times. The table is the last round.
 
 | # | Kind | Language | Question | Result | Source or office |
 |---|---|---|---|---|---|
@@ -60,10 +61,10 @@ Run again with `node scripts/liveCheck.mjs https://jana-vaani-chi.vercel.app`. T
 | 2 | village | en | How much was spent on our village road? | PASS, answered | eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026 |
 | 3 | village | en | How much was spent on the bridge in our village? | PASS, no_evidence | office: the Panchayat Secretary at your village secretariat |
 | 4 | village | en | How much was spent on roads in Vadlamudi? | PASS, no_evidence | office: the Panchayat Secretary at your village secretariat |
-| 5 | ap | en | What is the fee for an encumbrance certificate? | PASS, answered | Meeseva Citizen Charter (page 8) |
-| 6 | ap | te | పెళ్లి రిజిస్ట్రేషన్‌కి ఏ పత్రాలు కావాలి? | PASS, answered | How To Register Hindu Marriage (page 1) |
+| 5 | ap | en | What is the fee for an encumbrance certificate? | PASS, answered | Registration Fees (page 3) |
+| 6 | ap | te | పెళ్లి రిజిస్ట్రేషన్‌కి ఏ పత్రాలు కావాలి? | PASS, answered | Marriages FAQ (page 2) |
 | 7 | ap | hi | गिफ्ट डीड की रजिस्ट्रेशन फीस कितनी है? | PASS, answered | Registration Fees (page 1) |
-| 8 | ap | tenglish | Society register cheyadaniki fee entha? | PASS, answered | How To Register ASocieity (page 1) |
+| 8 | ap | tenglish | Society register cheyadaniki fee entha? | PASS, answered | Societies Fees (page 1) |
 | 9 | ap | en | My electricity bill is too high | PASS, no_evidence | office: the Energy department |
 | 10 | ap | te | నా పెన్షన్ రాలేదు | PASS, no_evidence | office: పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి |
 | 11 | national | en | What is the Viksit Gram Swaraj Yojana? | PASS, answered | Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31 (page 1) |

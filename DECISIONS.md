@@ -148,9 +148,10 @@ No API field was added.
 - Order: village records, chosen documents, then passages. Word matching finds up to 8 passages; one AI call answers or says no.
 - Code accepts the answer only if its quote is really in a passage and every number is in that same passage. The page number comes from where the quote was found. Refused twice means "no record".
 - The page is in the source title and link (`#page=3`), so no API field was added.
-- When official documents disagree the AI is told to prefer the latest government order. Example: society registration is Rs 200 in the FAQ and Rs 500 in G.O.Ms.No.475.
+- For a fee, code sends only the government fee orders first, and the other documents if those do not answer. Telling the AI to prefer the order did not work reliably. Example: society registration is Rs 200 in the FAQ and Rs 500 in G.O.Ms.No.475.
 - An undated document, or one over a year old, adds "confirm with the office before you go".
 - A person's own trouble ("my pension has not come") is routed, never answered from a document.
+- AI replies have a length cap, and a reply that only lacks its closing bracket or a comma is repaired. Sarvam's model sometimes prints spaces until it is cut off.
 - A failed AI call gives the error sentence, not "no record". A 429 from Sarvam is tried once more.
 
 ### Connect me

@@ -44,3 +44,36 @@
 - The language buttons sit in one row, and the mic sits beside the text box, so the chat has room on a phone.
 - When the microphone is refused it says "Microphone is not available. Please type your question." (the PRD gives no wording). Voice failures show the fixed error sentence.
 - The greeting is not sent in `history`.
+
+## All departments (29 December 2026, Praveen's instruction, overrides the PRD)
+
+Jana Vaani is not a roads bot. It informs, clears doubts and routes to any AP department. It routes to every department and answers only where it has a record.
+
+- **Departments:** `data/departments.json` has 35 codes from the AP Finance list. Telugu names and `handles` are hand-written routing hints: someone still has to read them.
+- **One AI call to route:** the select call also returns `departmentCode` (a code or `none`). No extra call.
+- **No record:** code writes the reply: the department, what to carry and 1100 (from `departments.json`, not yet called by us). The carry line is generic on purpose, so no rule, fee, date or eligibility is guessed. `office.phone` stays `null`. API fields are unchanged.
+- **Village figures** are only for village works or village money. A person's bill, tax, cylinder, loan or paper, and town or highway matters, never get them, even if the AI picks a village record.
+- **Changed wording:** greeting, out of scope, the select prompt (all departments, personal bills and cards are in scope) and the reply prompt (never state a rule, fee, date or eligibility that is not in the evidence).
+- The Telugu and Hindi sentences added here are drafts: have someone read them.
+
+### Adding a new order (for Explain)
+
+Add one entry like this to `releases` in `data/updates.json`, then run `npm test`. Use only what the official page says.
+
+```json
+{
+  "id": "release-short-name",
+  "type": "release",
+  "title": { "te": null, "en": "Title from the order" },
+  "text": "What changed: ... Who it affects: ... What to do: ...",
+  "place": null, "year": null, "planned": null, "spent": null, "status": null, "agency": null,
+  "publishedOn": "YYYY-MM-DD",
+  "source": { "title": "Order title or number", "issuer": "Department name", "url": "https://....ap.gov.in/...", "checkedOn": "2026-12-29", "isDemo": false }
+}
+```
+
+### For the phone agent and Android
+
+- Phone first message: the new Telugu greeting in `lib/constants.js`.
+- Phone prompt: replace "For every question about government works, money, schemes, rules, rights, offices or complaints" with "For every question about any Andhra Pradesh government matter, including bills, taxes, cards, certificates, loans, works, schemes, rules, rights, offices or complaints".
+- Android: `FixedSentences.kt` still has the old greeting and out of scope text (friend B's part, not changed here).

@@ -1,0 +1,223 @@
+{
+ "checkedOn": "2026-12-29",
+ "listSource": "https://apfinance.gov.in/hod-list.html",
+ "note": "Codes follow the AP Finance head-of-department list. Telugu names and 'handles' are routing hints written by hand, not official text. Check them before the demo.",
+ "grievance": {
+  "phone": "1100",
+  "name": "Meekosam (PGRS) call centre",
+  "web": "https://meekosam.ap.gov.in",
+  "whatsapp": "9552300009 (Mana Mitra)"
+ },
+ "departments": [
+  {
+   "code": "AGC",
+   "name": "Agriculture Marketing and Co-operation",
+   "name_te": "వ్యవసాయ మార్కెటింగ్, సహకారం",
+   "handles": "market yards, rythu bazar, crop selling, cooperative societies"
+  },
+  {
+   "code": "AHF",
+   "name": "Animal Husbandry, Dairy Development and Fisheries",
+   "name_te": "పశుసంవర్ధక, పాడి, మత్స్య శాఖ",
+   "handles": "cattle, veterinary doctor, dairy, fish farming"
+  },
+  {
+   "code": "BCW",
+   "name": "Backward Classes Welfare",
+   "name_te": "వెనుకబడిన తరగతుల సంక్షేమం",
+   "handles": "BC scholarships, BC hostels, BC corporation loans"
+  },
+  {
+   "code": "EFS",
+   "name": "Environment, Forest, Science and Technology",
+   "name_te": "పర్యావరణ, అటవీ శాఖ",
+   "handles": "pollution complaints, forest, wildlife, tree cutting"
+  },
+  {
+   "code": "EHE",
+   "name": "Higher Education",
+   "name_te": "ఉన్నత విద్య",
+   "handles": "degree and engineering colleges, university, fee reimbursement"
+  },
+  {
+   "code": "ENE",
+   "name": "Energy",
+   "name_te": "ఇంధన శాఖ",
+   "handles": "electricity bill, power cut, new power connection, transformer"
+  },
+  {
+   "code": "ESE",
+   "name": "Secondary Education",
+   "name_te": "పాఠశాల విద్య",
+   "handles": "schools, admissions, teachers, mid day meal, school buildings"
+  },
+  {
+   "code": "EWS",
+   "name": "Economically Weaker Sections Welfare",
+   "name_te": "ఆర్థికంగా వెనుకబడిన వర్గాల సంక్షేమం",
+   "handles": "EWS schemes and loans"
+  },
+  {
+   "code": "FCS",
+   "name": "Food and Civil Supplies",
+   "name_te": "పౌర సరఫరాల శాఖ",
+   "handles": "ration card, ration shop, gas cylinder scheme, paddy procurement"
+  },
+  {
+   "code": "FIN",
+   "name": "Finance",
+   "name_te": "ఆర్థిక శాఖ",
+   "handles": "state budget, treasury, government pension payments to retired staff"
+  },
+  {
+   "code": "GAD",
+   "name": "General Administration",
+   "name_te": "సాధారణ పరిపాలన శాఖ",
+   "handles": "government orders, APPSC exams, anti corruption bureau, information department"
+  },
+  {
+   "code": "GWS",
+   "name": "Village and Ward Secretariats",
+   "name_te": "గ్రామ, వార్డు సచివాలయాలు",
+   "handles": "secretariat services, volunteers, certificate applications at the village"
+  },
+  {
+   "code": "HMF",
+   "name": "Health, Medical and Family Welfare",
+   "name_te": "ఆరోగ్య, వైద్య శాఖ",
+   "handles": "hospital, health card, medicines, ambulance, vaccination centres"
+  },
+  {
+   "code": "HOM",
+   "name": "Home",
+   "name_te": "హోం శాఖ",
+   "handles": "police, FIR, fire service, traffic, cyber fraud"
+  },
+  {
+   "code": "HOU",
+   "name": "Housing",
+   "name_te": "గృహ నిర్మాణ శాఖ",
+   "handles": "house site, government housing scheme, house construction bill"
+  },
+  {
+   "code": "ICD",
+   "name": "Water Resources",
+   "name_te": "జల వనరుల శాఖ",
+   "handles": "irrigation canals, dams, ground water"
+  },
+  {
+   "code": "IID",
+   "name": "Infrastructure and Investment",
+   "name_te": "మౌలిక వసతులు, పెట్టుబడుల శాఖ",
+   "handles": "ports, airports, investment projects"
+  },
+  {
+   "code": "INC",
+   "name": "Industries and Commerce",
+   "name_te": "పరిశ్రమలు, వాణిజ్య శాఖ",
+   "handles": "starting a business, MSME, industrial licence"
+  },
+  {
+   "code": "ITC",
+   "name": "Information Technology, Electronics and Communications",
+   "name_te": "ఐటీ శాఖ",
+   "handles": "IT policy, internet, digital services"
+  },
+  {
+   "code": "LAE",
+   "name": "Labour, Factories, Boilers and Insurance Medical Services",
+   "name_te": "కార్మిక శాఖ",
+   "handles": "workers rights, wages dispute, construction worker welfare, ESI"
+  },
+  {
+   "code": "LAW",
+   "name": "Law",
+   "name_te": "న్యాయ శాఖ",
+   "handles": "legal matters of government, legal aid information"
+  },
+  {
+   "code": "LEG",
+   "name": "Legislature",
+   "name_te": "శాసనసభ వ్యవహారాలు",
+   "handles": "assembly and council proceedings"
+  },
+  {
+   "code": "MAU",
+   "name": "Municipal Administration and Urban Development",
+   "name_te": "పురపాలక శాఖ",
+   "handles": "town and city roads, garbage, drains, house tax in towns, building permission, Anna canteen"
+  },
+  {
+   "code": "MNW",
+   "name": "Minorities Welfare",
+   "name_te": "మైనారిటీ సంక్షేమం",
+   "handles": "minority scholarships and loans"
+  },
+  {
+   "code": "PBE",
+   "name": "Public Enterprises",
+   "name_te": "ప్రభుత్వ రంగ సంస్థలు",
+   "handles": "state owned corporations"
+  },
+  {
+   "code": "PLG",
+   "name": "Planning",
+   "name_te": "ప్రణాళిక శాఖ",
+   "handles": "state plans, statistics"
+  },
+  {
+   "code": "PRR",
+   "name": "Panchayat Raj and Rural Development",
+   "name_te": "పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి",
+   "handles": "village roads, village drinking water, street lights, drains, MGNREGA job card, social pensions, self help groups"
+  },
+  {
+   "code": "REV",
+   "name": "Revenue",
+   "name_te": "రెవెన్యూ శాఖ",
+   "handles": "land records, pattadar passbook, caste income residence certificates, registration, disaster relief, temples"
+  },
+  {
+   "code": "RTG",
+   "name": "Real Time Governance",
+   "name_te": "రియల్ టైమ్ గవర్నెన్స్",
+   "handles": "WhatsApp governance, grievance tracking, data dashboards"
+  },
+  {
+   "code": "SEI",
+   "name": "Skills Development and Training",
+   "name_te": "నైపుణ్యాభివృద్ధి, శిక్షణ",
+   "handles": "skill training, ITI, job fairs"
+  },
+  {
+   "code": "SOW",
+   "name": "Social Welfare",
+   "name_te": "సాంఘిక సంక్షేమం",
+   "handles": "SC welfare, SC hostels, SC scholarships"
+  },
+  {
+   "code": "TBW",
+   "name": "Tribal Welfare",
+   "name_te": "గిరిజన సంక్షేమం",
+   "handles": "ST welfare, tribal schools and hostels, forest rights"
+  },
+  {
+   "code": "TRB",
+   "name": "Transport, Roads and Buildings",
+   "name_te": "రవాణా, రోడ్లు భవనాలు",
+   "handles": "driving licence, vehicle registration, APSRTC bus, state highways"
+  },
+  {
+   "code": "WDC",
+   "name": "Women, Children, Differently Abled and Senior Citizens",
+   "name_te": "మహిళా, శిశు, దివ్యాంగుల, వృద్ధుల సంక్షేమం",
+   "handles": "anganwadi, women safety schemes, disability services, senior citizens"
+  },
+  {
+   "code": "YTC",
+   "name": "Youth Advancement, Tourism and Culture",
+   "name_te": "యువజన, పర్యాటక, సాంస్కృతిక శాఖ",
+   "handles": "sports, tourism, cultural programmes"
+  }
+ ]
+}

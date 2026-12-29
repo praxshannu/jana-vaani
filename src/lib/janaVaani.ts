@@ -76,12 +76,12 @@ export interface ChatMessage {
   greeting?: boolean;
 }
 
-// Exact fixed sentences from PRD section 5.
+// The same fixed sentences as lib/constants.js.
 export const FIXED_GREETING: Record<AppLanguage, string> = {
-  te: 'నమస్తే! నేను జనవాణి. ప్రభుత్వ పనులు, నిధులు, పథకాలు లేదా సమాచార హక్కు గురించి అడగండి.',
-  en: 'Namaste! I am Jana Vaani. Ask me about government works, money, schemes or your right to information.',
-  hi: 'नमस्ते! मैं जन वाणी हूँ। सरकारी काम, खर्च, योजनाओं या सूचना के अधिकार के बारे में पूछिए।',
-  tenglish: 'నమస్తే! నేను Jana Vaani. Government works, funds, schemes లేదా RTI గురించి అడగండి.',
+  te: 'నమస్తే! నేను జనవాణి. బిల్లులు, కార్డులు, పథకాలు, గ్రామ పనులు లేదా ఫిర్యాదులు, ఏ ఆంధ్రప్రదేశ్ ప్రభుత్వ శాఖ గురించైనా అడగండి.',
+  en: 'Namaste! I am Jana Vaani. Ask me about any Andhra Pradesh government department: bills, cards, schemes, village works or complaints.',
+  hi: 'नमस्ते! मैं जन वाणी हूँ। बिल, कार्ड, योजना, गाँव के काम या शिकायत, आंध्र प्रदेश के किसी भी सरकारी विभाग के बारे में पूछिए।',
+  tenglish: 'నమస్తే! నేను Jana Vaani. Bills, cards, schemes, village works లేదా complaints, ఏ AP government department గురించైనా అడగండి.',
 };
 
 export const FIXED_ERROR: Record<AppLanguage, string> = {

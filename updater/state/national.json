@@ -12,19 +12,21 @@
     },
     "cabinet-approves-pradhan-mantri-viksit-gram-swaraj-aafe738743.md": {
       "sha": "6cc63f3aca1a0034ce43e4ef5abac89de56a44736af4402b1a05c4c767c58c86",
-      "status": "uploading",
-      "file_id": "01MB1FQR8TVBP4J991NS1QRK4V",
+      "status": "ready",
+      "file_id": "01MB1WNF9QNP4JT3G66HTKJC13",
       "old": [],
       "upload_name": "cabinet-approves-pradhan-mantri-viksit-gram-swaraj-aafe738743.md",
-      "query": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31"
+      "query": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
+      "sweep": false
     },
     "csr-guidelines-for-sanitation-3bcb1c5c92.md": {
       "sha": "ba615de549eda0b1c60a99453516c85c9453a24393e40a9be5a887ca69e53ed1",
-      "status": "uploading",
-      "file_id": "01MB1FQSNPAQDTK6RPQNVYCNGP",
+      "status": "ready",
+      "file_id": "01MB1WP9910PESP8A1SM25KQSC",
       "old": [],
       "upload_name": "csr-guidelines-for-sanitation-3bcb1c5c92.md",
-      "query": "CSR Guidelines for Sanitation"
+      "query": "CSR Guidelines for Sanitation",
+      "sweep": false
     },
     "eighth-central-pay-commission-04f6617f14.md": {
       "sha": "724166a5f9cbae411c649abef113830220684125fe6ced4ad3e08b98cbedc3fe",
@@ -37,27 +39,201 @@
     },
     "handbook-pai-3-0-cf4f4c939d.md": {
       "sha": "374533af4b12cb20bd460eff26e7d4a2cb6af418573d22f5a4658563bba749f0",
-      "status": "uploading",
-      "file_id": "01MB1FQWM65X3AG92T9ATGY7ST",
+      "status": "ready",
+      "file_id": "01MB1WQC8YAJSKF8X0TWACD372",
       "old": [],
       "upload_name": "handbook-pai-3-0-cf4f4c939d.md",
-      "query": "Handbook PAI (3.0)"
+      "query": "Handbook PAI (3.0)",
+      "sweep": false
     },
     "panchayat-advancement-index-pai-3-0-sop-ba7579a2d7.md": {
       "sha": "d8bf6dcf71531a5a137000b8fb1406902f18b4b30ca80a4365492359f54fe700",
-      "status": "uploading",
-      "file_id": "01MB1FQY698Y5VR9CWBAAHG9XM",
+      "status": "ready",
+      "file_id": "01MB1WR3TFVHA7WDDW4QNW2M2Q",
       "old": [],
       "upload_name": "panchayat-advancement-index-pai-3-0-sop-ba7579a2d7.md",
-      "query": "Panchayat Advancement Index PAI (3.0)_SOP"
+      "query": "Panchayat Advancement Index PAI (3.0)_SOP",
+      "sweep": false
     },
     "rti-act-2005-amended-english-881669336e.md": {
       "sha": "694a38431de2f8eca1cc7c2309fcaf02ec4f3f0333efa529c00c40150175f889",
-      "status": "uploading",
-      "file_id": "01MB1FQZRT8ETAAWW57FKZ7DEA",
+      "status": "ready",
+      "file_id": "01MB1WRRBT9Y0R07P75CBANJK2",
       "old": [],
       "upload_name": "rti-act-2005-amended-english-881669336e.md",
-      "query": "RTI Act 2005 (Amended)(English)"
+      "query": "RTI Act 2005 (Amended)(English)",
+      "sweep": false
+    },
+    "aadhaar-card-new-enrolment-and-update-documents-rol-update.md": {
+      "sha": "40c333911d58476cad924d9405452765c4a332e9735f9511c5fa1f3b70d4df7c",
+      "status": "ready",
+      "file_id": "01MB1WMQAXQZ4WD37PPRWQY9DN",
+      "old": [],
+      "upload_name": "aadhaar-card-new-enrolment-and-update-documents-rol-update.md",
+      "query": "Aadhaar card: new enrolment and update documents",
+      "sweep": false
+    },
+    "amendments-in-guidelines-of-pradhan-mantri-awas-ya-2b78429cca.md": {
+      "sha": "630d6625de2cdc75c82ca8ce2c293dafbc234d0c5c7a4c88da30ffc8b60acc21",
+      "status": "ready",
+      "file_id": "01MB1WMVVRPJVKEYJVK61SPAM4",
+      "old": [],
+      "upload_name": "amendments-in-guidelines-of-pradhan-mantri-awas-ya-2b78429cca.md",
+      "query": "Amendments in guidelines of Pradhan Mantri Awas Yajana (Urban) Mission- regarding",
+      "sweep": false
+    },
+    "angikaar-guideline-88d934f373.md": {
+      "sha": "b7e3f02666db4e124caa8c483c00d18e76a7e43f920f513c07c62f6933824486",
+      "status": "ready",
+      "file_id": "01MB1WN05C00FR4S8M292D1XPM",
+      "old": [],
+      "upload_name": "angikaar-guideline-88d934f373.md",
+      "query": "Angikaar guideline",
+      "sweep": false
+    },
+    "brief-of-status-of-micro-irrigation-fund-mif-creat-aede21bbd1.md": {
+      "sha": "8c159794f0125e52b978996f863e87167a3e9599031e8739e0d44fe5f2144fcc",
+      "status": "ready",
+      "file_id": "01MB1WN7JPT4KQKZAQAQ2M29QD",
+      "old": [],
+      "upload_name": "brief-of-status-of-micro-irrigation-fund-mif-creat-aede21bbd1.md",
+      "query": "Brief of Status of Micro-Irrigation Fund (MIF) created under NABARD",
+      "sweep": false
+    },
+    "citizen-s-charter-6b34e8ae38.md": {
+      "sha": "67eef4ee4f583aef820571ea0eb14bad5f8c1a68ee2f0ef0e6e58b9357a3188b",
+      "status": "ready",
+      "file_id": "01MB1WNP8KY571SC4ZZ2MAXQHN",
+      "old": [],
+      "upload_name": "citizen-s-charter-6b34e8ae38.md",
+      "query": "Citizen's Charter",
+      "sweep": false
+    },
+    "citizens-charter-74ba2810fe.md": {
+      "sha": "d82dcc93c9d7658392731049f950ecf316e093d330d6d5f5fab5990d7c0966c1",
+      "status": "ready",
+      "file_id": "01MB1WNTH63G2340E8CRTRXMPQ",
+      "old": [],
+      "upload_name": "citizens-charter-74ba2810fe.md",
+      "query": "Citizens Charter",
+      "sweep": false
+    },
+    "common-format-for-one-touch-information-on-pmksy-07de2da7f4.md": {
+      "sha": "c09dd4a7fcde89a41a24d797a8b4540961f24df9d83ffdd1adc7fd44e32dfb72",
+      "status": "ready",
+      "file_id": "01MB1WP1P2HPYN961PB2BN9YZ7",
+      "old": [],
+      "upload_name": "common-format-for-one-touch-information-on-pmksy-07de2da7f4.md",
+      "query": "Common Format for One Touch Information on PMKSY",
+      "sweep": false
+    },
+    "driving-licence-and-learner-licence-age-and-docume-ng-licence.md": {
+      "sha": "ad08e04183e4c038d47d89e5fe87247a8f09300633c8a7a2fc929124c74170a8",
+      "status": "ready",
+      "file_id": "01MB1WPGCQEMQH8H2Z5BFPS7XE",
+      "old": [],
+      "upload_name": "driving-licence-and-learner-licence-age-and-docume-ng-licence.md",
+      "query": "Driving licence and learner licence: age and documents (Form 2)",
+      "sweep": false
+    },
+    "driving-licence-fees-and-charges-887832485f.md": {
+      "sha": "e821e778e04e1507389eee51f71be3a10df514d3b80d0fbe7c829d1601b0dace",
+      "status": "ready",
+      "file_id": "01MB1WPMN98PNF8J54BCV1X9KR",
+      "old": [],
+      "upload_name": "driving-licence-fees-and-charges-887832485f.md",
+      "query": "Driving licence fees and charges",
+      "sweep": false
+    },
+    "duplicate-driving-licence-how-to-apply-e0b8bf5576.md": {
+      "sha": "a437614ccf1504b03c375db84e9bdc7445cefafa0138ba5b1567e0da05b98880",
+      "status": "ready",
+      "file_id": "01MB1WPRYKE5XW2NYBKTTPT0QR",
+      "old": [],
+      "upload_name": "duplicate-driving-licence-how-to-apply-e0b8bf5576.md",
+      "query": "Duplicate driving licence: how to apply",
+      "sweep": false
+    },
+    "esi-benefits-for-insured-workers-4eeffb117f.md": {
+      "sha": "f2e9ae3f00a163aa669f5d7b3b99cb9dee3dd5f7add4b076761a673028a686e8",
+      "status": "ready",
+      "file_id": "01MB1WPX50HG8RMMHZYZMMQ8PE",
+      "old": [],
+      "upload_name": "esi-benefits-for-insured-workers-4eeffb117f.md",
+      "query": "ESI: benefits for insured workers",
+      "sweep": false
+    },
+    "free-legal-aid-questions-and-answers-nalsa-726ca237f7.md": {
+      "sha": "60116e394ce6ec6e1c43ab5865a143ce3a2bfa8bda001330361c9cf27aae51a7",
+      "status": "ready",
+      "file_id": "01MB1WQ4992Y42QQMQY97D07JR",
+      "old": [],
+      "upload_name": "free-legal-aid-questions-and-answers-nalsa-726ca237f7.md",
+      "query": "Free legal aid: questions and answers (NALSA)",
+      "sweep": false
+    },
+    "learner-s-licence-how-to-apply-2da79b27e4.md": {
+      "sha": "029d856831131f0d1baaef2062497a0aab8c92e26ce1b726b7b06150bc7f399b",
+      "status": "ready",
+      "file_id": "01MB1WQKDHGFMC83J3KBDZNAA8",
+      "old": [],
+      "upload_name": "learner-s-licence-how-to-apply-2da79b27e4.md",
+      "query": "Learner's licence: how to apply",
+      "sweep": false
+    },
+    "legal-aid-who-can-get-it-nalsa-0ebc50a0b4.md": {
+      "sha": "5564147fa3c8e4208b2991e0c5dec0485ebdbfea759d6e47190c59ab852e9535",
+      "status": "ready",
+      "file_id": "01MB1WQQNJJSK80KKBAD05BDJ2",
+      "old": [],
+      "upload_name": "legal-aid-who-can-get-it-nalsa-0ebc50a0b4.md",
+      "query": "Legal aid: who can get it (NALSA)",
+      "sweep": false
+    },
+    "pan-card-application-documents-card-apply.md": {
+      "sha": "2d1fdf79e82f485c1a6786650c8b3e91476314a24dfc2d4acb7801e1c206990e",
+      "status": "ready",
+      "file_id": "01MB1WQYS8CWHDAT70F5QAW2YM",
+      "old": [],
+      "upload_name": "pan-card-application-documents-card-apply.md",
+      "query": "PAN card: application documents",
+      "sweep": false
+    },
+    "passport-documents-for-a-fresh-passport-port-fresh.md": {
+      "sha": "4dcee70befe71d2e0ae7c8dd05bac4a8a1641744518b6d16adcbd9397f0619bc",
+      "status": "ready",
+      "file_id": "01MB1WRAY3KSJZ69VKMRYHWYJD",
+      "old": [],
+      "upload_name": "passport-documents-for-a-fresh-passport-port-fresh.md",
+      "query": "Passport: documents for a fresh passport",
+      "sweep": false
+    },
+    "permanent-driving-licence-how-to-apply-934e017786.md": {
+      "sha": "4c3cd0d78e82b257bc1c95cb582f8e65456f2d503dbb8be11484309d10372337",
+      "status": "ready",
+      "file_id": "01MB1WRF6YQ2NBQP3XYFA9CHGK",
+      "old": [],
+      "upload_name": "permanent-driving-licence-how-to-apply-934e017786.md",
+      "query": "Permanent driving licence: how to apply",
+      "sweep": false
+    },
+    "pm-vishwakarma-for-artisans-questions-and-answers-29a709045f.md": {
+      "sha": "f171a9da91e6103d5151c620a7032eb2668ae0191573ad68a514c848356ceab6",
+      "status": "ready",
+      "file_id": "01MB1WRKEZQXMDN1A553GWHGSH",
+      "old": [],
+      "upload_name": "pm-vishwakarma-for-artisans-questions-and-answers-29a709045f.md",
+      "query": "PM Vishwakarma for artisans: questions and answers",
+      "sweep": false
+    },
+    "voter-registration-form-6-summary-of-election-comm-tion-form6.md": {
+      "sha": "87708e93e8b516d1ee24ab3b12f204372bf28825c55a1e14bddf6c174629a3e4",
+      "status": "ready",
+      "file_id": "01MB1WRZKSXGVNQKS4XXEA7W22",
+      "old": [],
+      "upload_name": "voter-registration-form-6-summary-of-election-comm-tion-form6.md",
+      "query": "Voter registration (Form 6), summary of Election Commission of India pages",
+      "sweep": false
     }
   }
 }

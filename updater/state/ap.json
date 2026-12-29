@@ -12,67 +12,75 @@
     },
     "chit-fund-fees-9d4016b86f.md": {
       "sha": "b642bd4ca92491b031cdd27f59a26725ca215d0f5edf420d01096375999ca927",
-      "status": "uploading",
-      "file_id": "01MB1FPFEQ5BQTDGQ9EA25NB09",
+      "status": "ready",
+      "file_id": "01MB1X0R3EPSYS2J7RD9W4QHVC",
       "old": [],
       "upload_name": "chit-fund-fees-9d4016b86f.md",
-      "query": "Chit Fund Fees"
+      "query": "Chit Fund Fees",
+      "sweep": false
     },
     "firm-registration-charges-58ffae8288.md": {
       "sha": "f47b30a94d271cda925b33970db73c29830c25225456cedaaa415a4f41a7d2a3",
-      "status": "uploading",
-      "file_id": "01MB1FPGZ6WVX1DZSB06JH16FB",
+      "status": "ready",
+      "file_id": "01MB1X4SX6ZS834DZQH236KT6A",
       "old": [],
       "upload_name": "firm-registration-charges-58ffae8288.md",
-      "query": "Firm Registration Charges"
+      "query": "Firm Registration Charges",
+      "sweep": false
     },
     "firms-faq-c27a779806.md": {
       "sha": "52a14f9a54e509eee9e98d06a9ad89bea87fa23eb0d06a5d73f27423b4433eb9",
-      "status": "uploading",
-      "file_id": "01MB1FPJD7X39T54B4N93GKBGA",
+      "status": "ready",
+      "file_id": "01MB1X4Z3WVYG5KP30H47Z0C9P",
       "old": [],
       "upload_name": "firms-faq-c27a779806.md",
-      "query": "Firms FAQ"
+      "query": "Firms FAQ",
+      "sweep": false
     },
     "hindu-marriage-fees-ac0363ca16.md": {
       "sha": "3572ac70ff7efe181e8d881f386d5c37d57367231597f5b4320839760522af15",
-      "status": "uploading",
-      "file_id": "01MB1FPKV5DP6PXABPWNHHQ7H2",
+      "status": "ready",
+      "file_id": "01MB1X691WJ3R3HGME1XNP670P",
       "old": [],
       "upload_name": "hindu-marriage-fees-ac0363ca16.md",
-      "query": "Hindu Marriage Fees"
+      "query": "Hindu Marriage Fees",
+      "sweep": false
     },
     "how-to-register-afirm-ef38b1b04d.md": {
       "sha": "dd9d5ce21d5363f1624f0c8d4b21235d8768b48683b0994985f0c04494a83282",
-      "status": "uploading",
-      "file_id": "01MB1FPN98FMQ6BS0XXQH4ECBM",
+      "status": "ready",
+      "file_id": "01MB1X88S3V9F2J5WMG99716DY",
       "old": [],
       "upload_name": "how-to-register-afirm-ef38b1b04d.md",
-      "query": "How To Register AFirm"
+      "query": "How To Register AFirm",
+      "sweep": false
     },
     "how-to-register-asocieity-b3dd33ab93.md": {
       "sha": "2dd21aff19d2b2dfb85f66278c8374c941b700e28c3bad2881eae0e44f97c8a7",
-      "status": "uploading",
-      "file_id": "01MB1FPPNM1DF98A108Y8ZFDBP",
+      "status": "ready",
+      "file_id": "01MB1X8EK30952M4B84VB50JVD",
       "old": [],
       "upload_name": "how-to-register-asocieity-b3dd33ab93.md",
-      "query": "How To Register ASocieity"
+      "query": "How To Register ASocieity",
+      "sweep": false
     },
     "how-to-register-document-ea9696f284.md": {
       "sha": "993a59287239dbc0a9c11bf56d99bbf02eceb6311ed41811032e6bb9ad8017fd",
-      "status": "uploading",
-      "file_id": "01MB1FPR33KDMXWZJE83CVY2XW",
+      "status": "ready",
+      "file_id": "01MB1X8MCKSMEAV5BTFNKH0PMF",
       "old": [],
       "upload_name": "how-to-register-document-ea9696f284.md",
-      "query": "How To Register Document"
+      "query": "How To Register Document",
+      "sweep": false
     },
     "how-to-register-hindu-marriage-d4ded3cec8.md": {
       "sha": "3253832d795aba3a47eac4fb6e039ac0c209a7f112f1ab6cc0ad7e5386ad0e3c",
-      "status": "uploading",
-      "file_id": "01MB1FPSHTB2BGWAB6VTXPMNQ0",
+      "status": "ready",
+      "file_id": "01MB1X8T6W8B22HS9VRFEDJEVT",
       "old": [],
       "upload_name": "how-to-register-hindu-marriage-d4ded3cec8.md",
-      "query": "How To Register Hindu Marriage"
+      "query": "How To Register Hindu Marriage",
+      "sweep": false
     },
     "marriages-faq-190b04fa1f.md": {
       "sha": "6ed00361397dc71ca06b668adae2f16cb90badb23bbb5dc66710c12deeb3e742",
@@ -233,6 +241,861 @@
       "old": [],
       "upload_name": "trust-faq-78a4aae938.md",
       "query": "Trust FAQ"
+    },
+    "agriculture-co-operation-food-civil-supplies-consu-b175eebcb1.md": {
+      "sha": "9feca5406cb0d83444db44376c4ba42230dbed9dcab548c4f100ed453ac40df6",
+      "status": "ready",
+      "file_id": "01MB1WS3W6258TF7AWWV4G4KPA",
+      "old": [],
+      "upload_name": "agriculture-co-operation-food-civil-supplies-consu-b175eebcb1.md",
+      "query": "Agriculture & Co-Operation & Food, Civil Supplies & Consumers Affairs Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "agriculture-co-operation-food-civil-supplies-consu-c5c355eeb3.md": {
+      "sha": "c7eb173aabc193dbd9a6c56a075c419615d4932aed2051fdd4321e200a29830c",
+      "status": "ready",
+      "file_id": "01MB1WSAQK0VPB99SFWVGVWTGC",
+      "old": [],
+      "upload_name": "agriculture-co-operation-food-civil-supplies-consu-c5c355eeb3.md",
+      "query": "Agriculture & Co-Operation & Food, Civil Supplies & Consumers Affairs Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "agriculture-department-eab4b665cc.md": {
+      "sha": "087bbf5f5c0acd32bb6dac0486fb4106829b7eea27eb6affe40a34cf6cdd7c79",
+      "status": "ready",
+      "file_id": "01MB1WSHMSTXZYZF2E51E0DHYF",
+      "old": [],
+      "upload_name": "agriculture-department-eab4b665cc.md",
+      "query": "AGRICULTURE DEPARTMENT",
+      "sweep": false
+    },
+    "agriculture-f2a02e6b02.md": {
+      "sha": "9a6536d5019b5df22867e54f28973b4cc935aaeefad449719bdbe056388898ad",
+      "status": "ready",
+      "file_id": "01MB1WSNXGJ7MBE9JQBVH0ZGBY",
+      "old": [],
+      "upload_name": "agriculture-f2a02e6b02.md",
+      "query": "AGRICULTURE",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-adult-sticks-48b9794322.md": {
+      "sha": "b510b41970fea883ecb6c3410d89deb1d6431eb0e229ba1b5ba5fc7cbec487d3",
+      "status": "ready",
+      "file_id": "01MB1WST61717KMJWKGGYH2KWP",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-adult-sticks-48b9794322.md",
+      "query": "Aids for persons with disabilities: adult sticks",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-hearing-aids-130d51e6ce.md": {
+      "sha": "3964806f01d4c4f58d85c8d24c55257c6b60be629dbeb4d0bf9acb43173c4a41",
+      "status": "ready",
+      "file_id": "01MB1WSYCDT3V52KHDZSGFTXSE",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-hearing-aids-130d51e6ce.md",
+      "query": "Aids for persons with disabilities: hearing aids",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-laptops-f12e0737c4.md": {
+      "sha": "abe28129e19dc00620a68bbf2b9a4d5b89fb4de1019ce6e1aca3206a8a52cf55",
+      "status": "ready",
+      "file_id": "01MB1WT2JCQVQ0M4W4M1M159CS",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-laptops-f12e0737c4.md",
+      "query": "Aids for persons with disabilities: laptops",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-motorized-three-427851cabe.md": {
+      "sha": "f5343669a22d4502704bbd8b46b2c3650cb448a3f7f3b8a6fb1c682730f2d5d2",
+      "status": "ready",
+      "file_id": "01MB1WT71DMJ9JBGRY4CTW0V1R",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-motorized-three-427851cabe.md",
+      "query": "Aids for persons with disabilities: motorized three wheelers",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-touch-phones-def7bd9fb8.md": {
+      "sha": "128daaa6391ccae77eab5d535d63cc644b4843cfcc97146aada76b8ff73b199e",
+      "status": "ready",
+      "file_id": "01MB1WTBFJCYVQ7Z1765F3YRJR",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-touch-phones-def7bd9fb8.md",
+      "query": "Aids for persons with disabilities: touch phones",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-tricycles-35aefd5d4b.md": {
+      "sha": "f477185d681e696a74213d86f27939c758de1c3bae8bdf000c36328c64ac7a0d",
+      "status": "ready",
+      "file_id": "01MB1WTFZHKXYS6GCE9V68VWX3",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-tricycles-35aefd5d4b.md",
+      "query": "Aids for persons with disabilities: tricycles",
+      "sweep": false
+    },
+    "aids-for-persons-with-disabilities-wheel-chairs-6bd7283341.md": {
+      "sha": "7f0f5e7920e6dcbf906ffd2d6bcc9f33a8fedd0acf56b228cee34a7a992b02dc",
+      "status": "ready",
+      "file_id": "01MB1WTMDXVRJFSS1BRB2BVHW9",
+      "old": [],
+      "upload_name": "aids-for-persons-with-disabilities-wheel-chairs-6bd7283341.md",
+      "query": "Aids for persons with disabilities: wheel chairs",
+      "sweep": false
+    },
+    "andhra-pradesh-budget-in-brief-2024-25-52b8817d0c.md": {
+      "sha": "e7599364e178cc77da52aba48ee1f79343cfe54b52643f8d92adfd95346f5678",
+      "status": "ready",
+      "file_id": "01MB1WTRVWXT5Q0GYHKDMH4A5X",
+      "old": [],
+      "upload_name": "andhra-pradesh-budget-in-brief-2024-25-52b8817d0c.md",
+      "query": "Andhra Pradesh Budget in Brief 2024-25",
+      "sweep": false
+    },
+    "andhra-pradesh-budget-in-brief-2025-26-37f3d71b92.md": {
+      "sha": "0d9d67c9d4a350ef6351306400abe6ceeb934340a8b5ba74367687d47bbc9de4",
+      "status": "ready",
+      "file_id": "01MB1WV0512PR383AKD4FFSWT2",
+      "old": [],
+      "upload_name": "andhra-pradesh-budget-in-brief-2025-26-37f3d71b92.md",
+      "query": "Andhra Pradesh Budget in Brief 2025-26",
+      "sweep": false
+    },
+    "andhra-pradesh-budget-in-brief-2026-27-8927892c97.md": {
+      "sha": "4b15315b6ab74527b60cb09ec875268bcd5e59a296ff127f33143de2f54f4c49",
+      "status": "ready",
+      "file_id": "01MB1WV7H6RRQT0T32ACJ7F2B9",
+      "old": [],
+      "upload_name": "andhra-pradesh-budget-in-brief-2026-27-8927892c97.md",
+      "query": "Andhra Pradesh Budget in Brief 2026-27",
+      "sweep": false
+    },
+    "andhra-pradesh-industrial-infrastructure-corporati-0eecc8a602.md": {
+      "sha": "5043771d405b21c45bab275a1992cf9b578ba0ef94738915580afee2510a0d41",
+      "status": "ready",
+      "file_id": "01MB1WVEVBGKCMNKBBR80ZT0WP",
+      "old": [],
+      "upload_name": "andhra-pradesh-industrial-infrastructure-corporati-0eecc8a602.md",
+      "query": "Andhra Pradesh Industrial Infrastructure Corporation Limited (APIIC Limited)",
+      "sweep": false
+    },
+    "andhra-pradesh-medical-services-and-infrastructure-1a4a7b8f11.md": {
+      "sha": "6369da226aafcb559a926e773d6222a68373e6f99a70e67c527a2e03939994b7",
+      "status": "ready",
+      "file_id": "01MB1WVK9CRCYK29FWHTWM5PHY",
+      "old": [],
+      "upload_name": "andhra-pradesh-medical-services-and-infrastructure-1a4a7b8f11.md",
+      "query": "ANDHRA PRADESH MEDICAL SERVICES AND INFRASTRUCTURE DEVELOPMENT CORPORATION",
+      "sweep": false
+    },
+    "andhra-pradesh-state-minorities-finance-corporatio-b0a71bac3e.md": {
+      "sha": "b76b08aba9e386397bedd44076c2fa519c1ea29ab586d572def0f09ac79fa134",
+      "status": "ready",
+      "file_id": "01MB1WVQSZZ8F0ZMWQ3GDZWZK1",
+      "old": [],
+      "upload_name": "andhra-pradesh-state-minorities-finance-corporatio-b0a71bac3e.md",
+      "query": "ANDHRA PRADESH STATE MINORITIES FINANCE CORPORATION LIMITED",
+      "sweep": false
+    },
+    "animal-husbandry-cb647ca1a0.md": {
+      "sha": "edecf12ceb65b809cf75e451aabfca29c8768e0f1dd39cd29b114caf7d65f936",
+      "status": "ready",
+      "file_id": "01MB1WVW90M2E3CQ3YRPCKJ1NE",
+      "old": [],
+      "upload_name": "animal-husbandry-cb647ca1a0.md",
+      "query": "ANIMAL HUSBANDRY",
+      "sweep": false
+    },
+    "animal-husbandry-dairy-development-fisheries-depar-afe1aa4e5f.md": {
+      "sha": "0e4cd3393823e496d67b0bbefd902dcf7fb70fcb08aa2139355a80cb577c31b1",
+      "status": "ready",
+      "file_id": "01MB1WW3CJ39NGSX2RT953Z69Z",
+      "old": [],
+      "upload_name": "animal-husbandry-dairy-development-fisheries-depar-afe1aa4e5f.md",
+      "query": "Animal Husbandry, Dairy Development & Fisheries Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "annual-administrative-report-2024-25-1e59ed4478.md": {
+      "sha": "47f9286d0aee72811f07b898f057a35891ce9948de857748185d6e1381c49333",
+      "status": "ready",
+      "file_id": "01MB1WWAK9DJ6YHB91BBYT40WQ",
+      "old": [],
+      "upload_name": "annual-administrative-report-2024-25-1e59ed4478.md",
+      "query": "Annual Administrative Report 2024-25",
+      "sweep": false
+    },
+    "annual-administrative-report-2025-26-550c9c7e7c.md": {
+      "sha": "8960dead3110aaaba50620cbdd59882bd1000938f7deb7c8c0eae8b1d050fcea",
+      "status": "ready",
+      "file_id": "01MB1WWJ51MCW45T34HJZTXPQ6",
+      "old": [],
+      "upload_name": "annual-administrative-report-2025-26-550c9c7e7c.md",
+      "query": "Annual Administrative Report 2025-26",
+      "sweep": false
+    },
+    "anti-corruption-bureau-citizen-charter-7b9212c73e.md": {
+      "sha": "ba6c9ebf686d8e57e09fabee09358790d2f548b9978e9ba0e832505089c5a49c",
+      "status": "ready",
+      "file_id": "01MB1WWSSHRQAK6XSM3ZGZC55Q",
+      "old": [],
+      "upload_name": "anti-corruption-bureau-citizen-charter-7b9212c73e.md",
+      "query": "Anti-Corruption Bureau: citizen charter",
+      "sweep": false
+    },
+    "anti-corruption-bureau-how-to-lodge-a-complaint-ed5d908651.md": {
+      "sha": "f9d309d3706100ae11e79ebf68730cfa06d8142f81a51aef5ac29a486e8daf48",
+      "status": "ready",
+      "file_id": "01MB1WWYAVHEZG7J2DHY9F0XGR",
+      "old": [],
+      "upload_name": "anti-corruption-bureau-how-to-lodge-a-complaint-ed5d908651.md",
+      "query": "Anti-Corruption Bureau: how to lodge a complaint",
+      "sweep": false
+    },
+    "ap-finance-department-functions-241e7355bd.md": {
+      "sha": "522dc420a460888fe8fbc50d72a462cf1706573ee7fe463678bc228a0f47a0c4",
+      "status": "ready",
+      "file_id": "01MB1WX2SBPMKCX3AZGQ38ZV69",
+      "old": [],
+      "upload_name": "ap-finance-department-functions-241e7355bd.md",
+      "query": "AP Finance Department: functions",
+      "sweep": false
+    },
+    "ap-fire-services-offices-1001bbdef1.md": {
+      "sha": "3376959e55fae442f93b7569666d1be7e2da319cd4da73ff7fcaf5fea9e4f797",
+      "status": "ready",
+      "file_id": "01MB1WX774DKP9083QQXTHR4WA",
+      "old": [],
+      "upload_name": "ap-fire-services-offices-1001bbdef1.md",
+      "query": "AP Fire Services: offices",
+      "sweep": false
+    },
+    "ap-pollution-control-board-citizen-charter-dd99dfc194.md": {
+      "sha": "64d5f440c786eca8533313c5de339d4b2939a3bba744d803cdc4a533f0063d3c",
+      "status": "ready",
+      "file_id": "01MB1WXBP694KKY834TAPWYGBT",
+      "old": [],
+      "upload_name": "ap-pollution-control-board-citizen-charter-dd99dfc194.md",
+      "query": "AP Pollution Control Board: citizen charter",
+      "sweep": false
+    },
+    "ap-pollution-control-board-questions-and-answers-ba719d50b8.md": {
+      "sha": "65477d5cec1e376352f83b513bb99c8b574491b0b177a50cf0f3fc993f6c7fee",
+      "status": "ready",
+      "file_id": "01MB1WXG63XBWRCNKY4XGYSGHP",
+      "old": [],
+      "upload_name": "ap-pollution-control-board-questions-and-answers-ba719d50b8.md",
+      "query": "AP Pollution Control Board: questions and answers",
+      "sweep": false
+    },
+    "ap-state-council-of-higher-education-functions-8224511354.md": {
+      "sha": "5fcf4a4dee0373ccdd00286ad4185e0d2e69170a5bce25221793092b5cd80648",
+      "status": "ready",
+      "file_id": "01MB1WXQFAYWXRTQ1PF54FSHT9",
+      "old": [],
+      "upload_name": "ap-state-council-of-higher-education-functions-8224511354.md",
+      "query": "AP State Council of Higher Education: functions",
+      "sweep": false
+    },
+    "ap-state-development-planning-society-what-it-does-50dd02b305.md": {
+      "sha": "f99cf0f72bcb6055dae88522a9b06763677676625d14a72112466ba510f4f390",
+      "status": "ready",
+      "file_id": "01MB1WXVY4569WZSCYRF2539ZC",
+      "old": [],
+      "upload_name": "ap-state-development-planning-society-what-it-does-50dd02b305.md",
+      "query": "AP State Development Planning Society: what it does",
+      "sweep": false
+    },
+    "ap-state-housing-corporation-limited-b22106dd65.md": {
+      "sha": "484de015ce908e01f86115b7aee4143424dbbe96aae0dabd62967e23ee6f9e00",
+      "status": "ready",
+      "file_id": "01MB1WY0CBQCPQDBBNC2GNSQVS",
+      "old": [],
+      "upload_name": "ap-state-housing-corporation-limited-b22106dd65.md",
+      "query": "AP STATE HOUSING CORPORATION LIMITED",
+      "sweep": false
+    },
+    "ap-state-minorities-fin-corp-27cc622cdb.md": {
+      "sha": "d5077a26ea0ed93e3dd9b76f1082ce882cc1e9e6217fc3dac716a6ed53783700",
+      "status": "ready",
+      "file_id": "01MB1WY4SVQHQJVZ2TVWHR4MRV",
+      "old": [],
+      "upload_name": "ap-state-minorities-fin-corp-27cc622cdb.md",
+      "query": "AP STATE MINORITIES FIN CORP",
+      "sweep": false
+    },
+    "apply-for-death-certificate-94303596e2.md": {
+      "sha": "2ab9e7c7161430d311b7d274063a4cf6afb1eef709dca3df92f044cb0e34e117",
+      "status": "ready",
+      "file_id": "01MB1WY97HCQBYVDQ0WJ3259HM",
+      "old": [],
+      "upload_name": "apply-for-death-certificate-94303596e2.md",
+      "query": "Apply for Death Certificate",
+      "sweep": false
+    },
+    "bc-corporation-1795a5b081.md": {
+      "sha": "2b4b81a70def102c56a6fa315c9b352a592898cd3667688262a614d3326a762d",
+      "status": "ready",
+      "file_id": "01MB1WYDK8A76TTA8V702W74DQ",
+      "old": [],
+      "upload_name": "bc-corporation-1795a5b081.md",
+      "query": "BC CORPORATION",
+      "sweep": false
+    },
+    "bc-corporation-bbb9a71433.md": {
+      "sha": "a2af47f2aa3ebb69b162b5adeb753b486e7bbd7037c2434ab8a0dda8db75d01e",
+      "status": "ready",
+      "file_id": "01MB1WYMPF9H8BWX1WV7K63D6P",
+      "old": [],
+      "upload_name": "bc-corporation-bbb9a71433.md",
+      "query": "BC CORPORATION",
+      "sweep": false
+    },
+    "bc-welfare-4c24c19fd8.md": {
+      "sha": "06d4c6847260755a7cd74766a240a8c8f3eb9f1aff69dccab800ca5b4cb7641f",
+      "status": "ready",
+      "file_id": "01MB1WYS5PVCE7KC0V2Y08HJHG",
+      "old": [],
+      "upload_name": "bc-welfare-4c24c19fd8.md",
+      "query": "BC Welfare",
+      "sweep": false
+    },
+    "be-2026-27-cbro-guidelines-85f37af538.md": {
+      "sha": "4f156e4c4755f6cca15366ec6bf4a87ee1af143d2ae6f978c8c5357b8eaa5865",
+      "status": "ready",
+      "file_id": "01MB1WYXM2S4SVEYP9DHWXMCS9",
+      "old": [],
+      "upload_name": "be-2026-27-cbro-guidelines-85f37af538.md",
+      "query": "BE 2026 27 CBRO Guidelines",
+      "sweep": false
+    },
+    "birth-certificate-14b84d5bc2.md": {
+      "sha": "9bd85cbec20a0a6aeed1ce46a7d35e25e7afd588feb989d28cecd54d27d2fd75",
+      "status": "ready",
+      "file_id": "01MB1WZ22EYQBYBJ1SA58ZT71V",
+      "old": [],
+      "upload_name": "birth-certificate-14b84d5bc2.md",
+      "query": "Birth Certificate",
+      "sweep": false
+    },
+    "birth-certificate-bc458d8af0.md": {
+      "sha": "a36b94d12aae64d1d010217f3cef8b9e9c7f88f82db18671bb2c36fa1ccf7351",
+      "status": "ready",
+      "file_id": "01MB1WZ6EP128FNBQF3QJS0V8V",
+      "old": [],
+      "upload_name": "birth-certificate-bc458d8af0.md",
+      "query": "Birth Certificate",
+      "sweep": false
+    },
+    "budget-allocations-to-backward-classes-for-the-yea-e392e48681.md": {
+      "sha": "a5959413f31649690f03fc070c797504cd41626590ee727f23d342bb6ff550fd",
+      "status": "ready",
+      "file_id": "01MB1WZAVDVCMGSH692C55K5H5",
+      "old": [],
+      "upload_name": "budget-allocations-to-backward-classes-for-the-yea-e392e48681.md",
+      "query": "Budget Allocations To Backward Classes For The Year 2026-27",
+      "sweep": false
+    },
+    "budget-allocations-to-backward-classes-for-the-yea-e98ada7049.md": {
+      "sha": "27c454c6b6c7268867c718bb3a89e550f4d112e4b695f37d6a53a8dc79ad594c",
+      "status": "ready",
+      "file_id": "01MB1WZFBZ1YEHH4H4T83889E8",
+      "old": [],
+      "upload_name": "budget-allocations-to-backward-classes-for-the-yea-e98ada7049.md",
+      "query": "Budget Allocations To Backward Classes For The Year 2025-26",
+      "sweep": false
+    },
+    "budget-allocations-to-minorities-for-the-year-2025-da22f1c02a.md": {
+      "sha": "55b49b6425dfc837ad302c4bcda9f5b28bc1566d8aaeff797f941ca0af7b6f84",
+      "status": "ready",
+      "file_id": "01MB1WZKWBP17DKKD68M5MQFKD",
+      "old": [],
+      "upload_name": "budget-allocations-to-minorities-for-the-year-2025-da22f1c02a.md",
+      "query": "Budget Allocations To Minorities For The Year 2025-26",
+      "sweep": false
+    },
+    "budget-allocations-to-minorities-for-the-year-2026-185ec5347c.md": {
+      "sha": "a16e163f53c4aadc1f1a55d9127ac10a8bf540cc0c1b3f9b469dccf34f35f9b4",
+      "status": "ready",
+      "file_id": "01MB1WZR8NAA67X4T189FG3QJQ",
+      "old": [],
+      "upload_name": "budget-allocations-to-minorities-for-the-year-2026-185ec5347c.md",
+      "query": "Budget Allocations To Minorities For The Year 2026-27",
+      "sweep": false
+    },
+    "budget-outreach-2026-27-memo-3a12949f54.md": {
+      "sha": "31dce221a38112529774d40d8b1e2b3dd36d8105617f50dcb5aa267687d9c0c9",
+      "status": "ready",
+      "file_id": "01MB1WZWSZ3RJXCHWZER8CTYCX",
+      "old": [],
+      "upload_name": "budget-outreach-2026-27-memo-3a12949f54.md",
+      "query": "Budget Outreach 2026 27 Memo",
+      "sweep": false
+    },
+    "budget-outreach-programme-2026-27-circular-memo-9d41321975.md": {
+      "sha": "401dd0deeb5a703fac68f3e176faa3688312ef0d88d0ad94eebfcd00e6022f47",
+      "status": "ready",
+      "file_id": "01MB1X01A4QJK0RWDE2H1H3ET3",
+      "old": [],
+      "upload_name": "budget-outreach-programme-2026-27-circular-memo-9d41321975.md",
+      "query": "Budget Outreach Programme 2026 27 Circular Memo",
+      "sweep": false
+    },
+    "caste-certificate-0b4d7e6aa2.md": {
+      "sha": "cecf4bbe2be7ddb513acd76ab18ce82bfe558dc0d0d244d97705615a92409533",
+      "status": "ready",
+      "file_id": "01MB1X05QZ90ZE6G7T709RZBWH",
+      "old": [],
+      "upload_name": "caste-certificate-0b4d7e6aa2.md",
+      "query": "Caste Certificate",
+      "sweep": false
+    },
+    "caste-certificate-4d4125d0fa.md": {
+      "sha": "5651cf8f760684c2ddb7e78bcaba99c88305db5f8426cac680da3c265c9379c3",
+      "status": "ready",
+      "file_id": "01MB1X0A653X93CZFXQ8J1WWWZ",
+      "old": [],
+      "upload_name": "caste-certificate-4d4125d0fa.md",
+      "query": "Caste Certificate",
+      "sweep": false
+    },
+    "caste-certificate-integrated-documents-ertificate.md": {
+      "sha": "c6230e6619c49d1bab02ff0235d80a05504e1496eb4796b3933f132b5a61fbb0",
+      "status": "ready",
+      "file_id": "01MB1X0EJYQNQCEW5ZCC8T91A6",
+      "old": [],
+      "upload_name": "caste-certificate-integrated-documents-ertificate.md",
+      "query": "Caste certificate (integrated): documents",
+      "sweep": false
+    },
+    "chief-commissioner-of-land-administration-what-the-bc6513bfad.md": {
+      "sha": "29479d0e62db7dd7a579012abb8292588b1096f2b27a11d294df75e546b4ec76",
+      "status": "ready",
+      "file_id": "01MB1X0K0QE1BM4C58ERN00SZ2",
+      "old": [],
+      "upload_name": "chief-commissioner-of-land-administration-what-the-bc6513bfad.md",
+      "query": "Chief Commissioner of Land Administration: what the office does",
+      "sweep": false
+    },
+    "citizens-charter-0975bdd141.md": {
+      "sha": "beb30893d3ee1bdeca65cb62b6676ccdb066959947e87527e0f3757e1853ad2f",
+      "status": "ready",
+      "file_id": "01MB1X0WH9NZX58DQ5CJ8KT0GR",
+      "old": [],
+      "upload_name": "citizens-charter-0975bdd141.md",
+      "query": "CITIZENS CHARTER",
+      "sweep": false
+    },
+    "civil-supplies-2508eea999.md": {
+      "sha": "0e68dcdb58396450494e01cd215ce5277cccdb858c80704059fcf393db317b0b",
+      "status": "ready",
+      "file_id": "01MB1X13SZA1FTB4KTB0TBC1R9",
+      "old": [],
+      "upload_name": "civil-supplies-2508eea999.md",
+      "query": "Civil Supplies",
+      "sweep": false
+    },
+    "culture-tourism-df339d1f84.md": {
+      "sha": "90c8d8f592f85e8b0b249dbd29644fb5c87b92d045802ebd6a579d46740d0a95",
+      "status": "ready",
+      "file_id": "01MB1X18DC80337G3WGTJS0MPY",
+      "old": [],
+      "upload_name": "culture-tourism-df339d1f84.md",
+      "query": "Culture Tourism",
+      "sweep": false
+    },
+    "death-certificate-763a09a3a7.md": {
+      "sha": "562a47e73e164065335f75f35e0688b3762bcd5bbb279d8df00985d9a1cac405",
+      "status": "ready",
+      "file_id": "01MB1X1CW81PYNTX4WCATHDB1P",
+      "old": [],
+      "upload_name": "death-certificate-763a09a3a7.md",
+      "query": "Death Certificate",
+      "sweep": false
+    },
+    "death-certificate-bfae61b6e9.md": {
+      "sha": "de1bdd2e5e57905fdb64c93f8f90c09b7b49bef79794788ca030417a87d5db06",
+      "status": "ready",
+      "file_id": "01MB1X1HD4M927RWH49H9J908T",
+      "old": [],
+      "upload_name": "death-certificate-bfae61b6e9.md",
+      "query": "Death Certificate",
+      "sweep": false
+    },
+    "disabled-welfare-7b4ad15a82.md": {
+      "sha": "cb257ab4b3a91f4beac2494202b9f7bd01b0d6517d79f4a1cab77d006e5f48c2",
+      "status": "ready",
+      "file_id": "01MB1X1NX7HBHT04D3C84BNWY2",
+      "old": [],
+      "upload_name": "disabled-welfare-7b4ad15a82.md",
+      "query": "DISABLED WELFARE",
+      "sweep": false
+    },
+    "disaster-safety-do-s-and-don-ts-d0cfbfeec0.md": {
+      "sha": "e02d43e3ddec2e83ad192a4fa38e71cab01a53c1e67a1bbf5d8b98397e3f129b",
+      "status": "ready",
+      "file_id": "01MB1X1WYWKJ8CCZP24A0KEB63",
+      "old": [],
+      "upload_name": "disaster-safety-do-s-and-don-ts-d0cfbfeec0.md",
+      "query": "Disaster safety: do's and don'ts",
+      "sweep": false
+    },
+    "district-cooperation-bbb8a32879.md": {
+      "sha": "c82e940af8a0bd629d373b2dade8dd5dfb4e9533e3a8601a2190e00c2176191c",
+      "status": "ready",
+      "file_id": "01MB1X21GFPQ6AWCH53W78FMW9",
+      "old": [],
+      "upload_name": "district-cooperation-bbb8a32879.md",
+      "query": "DISTRICT COOPERATION",
+      "sweep": false
+    },
+    "district-employment-exchange-abdaa098cb.md": {
+      "sha": "6380efe847e0c406e553a9e4789e957f7fad384032a8ae1a6b3ec37e9fd50af5",
+      "status": "ready",
+      "file_id": "01MB1X25ZHN4VPZM7NG6ZXRV1C",
+      "old": [],
+      "upload_name": "district-employment-exchange-abdaa098cb.md",
+      "query": "DISTRICT EMPLOYMENT EXCHANGE",
+      "sweep": false
+    },
+    "district-employment-office-b1bf9e30f0.md": {
+      "sha": "552ba854847f12d88d5b76d5b3f8a23d94ade49f2b12c13f4bb16002ec535f96",
+      "status": "ready",
+      "file_id": "01MB1X2AE1JAFMJBJFEGFD4K62",
+      "old": [],
+      "upload_name": "district-employment-office-b1bf9e30f0.md",
+      "query": "DISTRICT EMPLOYMENT OFFICE",
+      "sweep": false
+    },
+    "drda-3fc57e5087.md": {
+      "sha": "569ab4dbd4f51a5f2927b57668a25ed6bedfb98c0b107df1d2e60530f0c0c50f",
+      "status": "ready",
+      "file_id": "01MB1X2EVGKDHRMRAMEK207GP6",
+      "old": [],
+      "upload_name": "drda-3fc57e5087.md",
+      "query": "DRDA",
+      "sweep": false
+    },
+    "drda-90bb8233d6.md": {
+      "sha": "dd6109479b0c36d999703bdeef1d3b9a185948b8a5ca964b43bd6121062b0503",
+      "status": "ready",
+      "file_id": "01MB1X2K7WTTWFG9FWQKK0EWVG",
+      "old": [],
+      "upload_name": "drda-90bb8233d6.md",
+      "query": "DRDA",
+      "sweep": false
+    },
+    "drda-pensions-dfcb17e28f.md": {
+      "sha": "089674e2e8ce6eaeb4540a80fdce647e1074637c3344555f547fd3baff99babf",
+      "status": "ready",
+      "file_id": "01MB1X2TBKCDK5X48NC7TVX288",
+      "old": [],
+      "upload_name": "drda-pensions-dfcb17e28f.md",
+      "query": "DRDA Pensions",
+      "sweep": false
+    },
+    "duplicate-ssc-appform-2022-c598d8f5e2.md": {
+      "sha": "93e0f24e5460b3a0c140085e126be15d999e66500b366bf3e8bbe7cabf28d2d8",
+      "status": "ready",
+      "file_id": "01MB1X2YV0JYHX5740XWQPZK6D",
+      "old": [],
+      "upload_name": "duplicate-ssc-appform-2022-c598d8f5e2.md",
+      "query": "Duplicate SSC APPFORM 2022",
+      "sweep": false
+    },
+    "dwma-1e0e23aedf.md": {
+      "sha": "62ec65e59cfc2ce471407a45a4950699e17ea863c3600196c6d61970928448cf",
+      "status": "ready",
+      "file_id": "01MB1X339F7YZERYHVD067KT6Y",
+      "old": [],
+      "upload_name": "dwma-1e0e23aedf.md",
+      "query": "DWMA",
+      "sweep": false
+    },
+    "dwma-65d553144d.md": {
+      "sha": "72cf69128b0b8741461694c31041323bcac02506ef894e218e6e5771a6e672f1",
+      "status": "ready",
+      "file_id": "01MB1X37PPNRYSW4GCFD24Q0BD",
+      "old": [],
+      "upload_name": "dwma-65d553144d.md",
+      "query": "DWMA",
+      "sweep": false
+    },
+    "education-department-budget-volume-2025-26-07be5cca0d.md": {
+      "sha": "80e7df1dcf9306f9e673654d588afd33006b7d4d18f591b784caf6a38a8dbd37",
+      "status": "ready",
+      "file_id": "01MB1X3C7PPDH485ZWEXTQHXFB",
+      "old": [],
+      "upload_name": "education-department-budget-volume-2025-26-07be5cca0d.md",
+      "query": "Education Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "education-department-budget-volume-2026-27-96cd1ac94a.md": {
+      "sha": "3d44ed8fa373fa2d639b25ba898a4483a0ae8fde0b07b05591ab4bb43eb2246d",
+      "status": "ready",
+      "file_id": "01MB1X3KB7DV3Z7FT7BQW0Q4MV",
+      "old": [],
+      "upload_name": "education-department-budget-volume-2026-27-96cd1ac94a.md",
+      "query": "Education Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "environment-forests-science-and-technology-departm-30a1bd7711.md": {
+      "sha": "f9dab1bc871c216503db5c12f274876f4d2d1b6c7a51cb74fa2a4a4f516f4c11",
+      "status": "ready",
+      "file_id": "01MB1X3THN2P88QRRXCFKW1B1G",
+      "old": [],
+      "upload_name": "environment-forests-science-and-technology-departm-30a1bd7711.md",
+      "query": "Environment, Forests, Science and Technology Department & Energy, Infrastructure and Investment Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "environment-forests-science-and-technology-departm-68feb5980b.md": {
+      "sha": "099faa7103a97fa597386976856867f2a5b8363be5a0f5ac0c6fc420d9b0e523",
+      "status": "ready",
+      "file_id": "01MB1X3Z8F5MTRYZMC9Y9N094N",
+      "old": [],
+      "upload_name": "environment-forests-science-and-technology-departm-68feb5980b.md",
+      "query": "Environment, Forests, Science and Technology Department & Energy, Infrastructure and Investment Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "fee-notification-of-sscosscvocational-public-exami-b8cb0d18e0.md": {
+      "sha": "efdf358b35b529207a6b3fdd40fe553ed021c64852573e14db78fb5b97e926eb",
+      "status": "ready",
+      "file_id": "01MB1X46CEVDDKB3M1GBET6ZAV",
+      "old": [],
+      "upload_name": "fee-notification-of-sscosscvocational-public-exami-b8cb0d18e0.md",
+      "query": "Fee Notification of SSCOSSCVOCATIONAL PUBLIC EXAMINATIONS – MARCH 2027",
+      "sweep": false
+    },
+    "finance-department-planning-department-budget-volu-62daaf4ae6.md": {
+      "sha": "fab89f334deff9a6bc7e888826b4d9ea3785894add929897714d9252a1799956",
+      "status": "ready",
+      "file_id": "01MB1X4AXZTW5V3ES6TC71J5WN",
+      "old": [],
+      "upload_name": "finance-department-planning-department-budget-volu-62daaf4ae6.md",
+      "query": "Finance Department & Planning Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "finance-department-planning-department-budget-volu-d2d9556283.md": {
+      "sha": "e90ea64fbe0402de91674db63a51410c2920f50ae4a1cfb27111e5533dabe5a9",
+      "status": "ready",
+      "file_id": "01MB1X4J1X9D63HT0EZTEGW0EN",
+      "old": [],
+      "upload_name": "finance-department-planning-department-budget-volu-d2d9556283.md",
+      "query": "Finance Department & Planning Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "general-administration-youth-advancement-tourism-c-7abc4bee56.md": {
+      "sha": "55827bbdf1714f7f3cb26659ecac9de17904e98beeadc1e040e277d487ee46be",
+      "status": "ready",
+      "file_id": "01MB1X53JDTV1GDESGJ7W3YK10",
+      "old": [],
+      "upload_name": "general-administration-youth-advancement-tourism-c-7abc4bee56.md",
+      "query": "General Administration, Youth Advancement, Tourism & Culture Department, Information Technology & Communications & Public Enterprises Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "general-administration-youth-advancement-tourism-c-c3f847810e.md": {
+      "sha": "bc6b3652d547a0720b66553b3ebc4a552f5f50af604437c845bf6016e539d843",
+      "status": "ready",
+      "file_id": "01MB1X5BHGTMRZTX2JJPWG1BP7",
+      "old": [],
+      "upload_name": "general-administration-youth-advancement-tourism-c-c3f847810e.md",
+      "query": "General Administration, Youth Advancement, Tourism & Culture Department, Information Technology & Communications & Public Enterprises Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "health-f3f42d0146.md": {
+      "sha": "6e1498a9c8347a5a995fed0e323e628204c4824db416d3afeb7beb114b10718b",
+      "status": "ready",
+      "file_id": "01MB1X5KJX0XXJ0C0CNSA7FHTM",
+      "old": [],
+      "upload_name": "health-f3f42d0146.md",
+      "query": "Health",
+      "sweep": false
+    },
+    "health-medical-family-welfare-department-budget-vo-a00f7410af.md": {
+      "sha": "807e3c28148fdf9790756707c287fece914ce956ad3f216371659feea2f07a08",
+      "status": "ready",
+      "file_id": "01MB1X5RQC23PCEBNHHRJCMDJ3",
+      "old": [],
+      "upload_name": "health-medical-family-welfare-department-budget-vo-a00f7410af.md",
+      "query": "Health, Medical & Family Welfare Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "health-medical-family-welfare-department-budget-vo-e93700bd10.md": {
+      "sha": "1aa57b3e17fac301710f614d81423a78c684040af959cce9dc46122627ed37f4",
+      "status": "ready",
+      "file_id": "01MB1X60HKFWJPXZ87NN3QFWTQ",
+      "old": [],
+      "upload_name": "health-medical-family-welfare-department-budget-vo-e93700bd10.md",
+      "query": "Health, Medical & Family Welfare Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "horticulture-123efa3a54.md": {
+      "sha": "84023373cf388cfad3b6c53a4bbf4fb75fd4ed2179c8ef80b78240b403785fcc",
+      "status": "ready",
+      "file_id": "01MB1X6E5S0EB4XX01N4T95E4Q",
+      "old": [],
+      "upload_name": "horticulture-123efa3a54.md",
+      "query": "HORTICULTURE",
+      "sweep": false
+    },
+    "horticulture-c36418354c.md": {
+      "sha": "228f6a8e423e000e5712dd36eaf013ed120610aa7943dfb3b7a7aebafd6be867",
+      "status": "ready",
+      "file_id": "01MB1X6KB5XV2H048Q9Z4BQG49",
+      "old": [],
+      "upload_name": "horticulture-c36418354c.md",
+      "query": "HORTICULTURE",
+      "sweep": false
+    },
+    "housing-9075ca2bd5.md": {
+      "sha": "043dd3ac27505db0ba39bbb173c407ef8befc93c1636ab5863702ae463ab74cc",
+      "status": "ready",
+      "file_id": "01MB1X6V6C7KP9ZWR0GMX6RYCG",
+      "old": [],
+      "upload_name": "housing-9075ca2bd5.md",
+      "query": "HOUSING",
+      "sweep": false
+    },
+    "housing-department-social-welfare-department-backw-12b1b633c8.md": {
+      "sha": "d1fa671acc44e7b7aa6b67f197b7bcaf5bb3fa805ad1da3c3b431fc50cca9e05",
+      "status": "ready",
+      "file_id": "01MB1X70DY3GMJA4JSXT8X62TZ",
+      "old": [],
+      "upload_name": "housing-department-social-welfare-department-backw-12b1b633c8.md",
+      "query": "Housing Department, Social Welfare Department, Backward Classes Welfare Department & Minority Department: budget volume, 2025-26",
+      "sweep": false
+    },
+    "housing-department-social-welfare-department-backw-997be20d45.md": {
+      "sha": "78575bd273d8a0effd6395df0dd44943fd9a12bfa88ae2bebef3bea66ad943cd",
+      "status": "ready",
+      "file_id": "01MB1X78G3HR4MS9R65WXRX0KQ",
+      "old": [],
+      "upload_name": "housing-department-social-welfare-department-backw-997be20d45.md",
+      "query": "Housing Department, Social Welfare Department, Backward Classes Welfare Department & Minority Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "how-to-complaint-05f8cd093d.md": {
+      "sha": "35aff9051467bf9016d6a461cd09c58231fb3a0074cb971690330cb199ab741f",
+      "status": "ready",
+      "file_id": "01MB1X7GG73R85GFBZ04ZZ3YG5",
+      "old": [],
+      "upload_name": "how-to-complaint-05f8cd093d.md",
+      "query": "How to complaint",
+      "sweep": false
+    },
+    "how-to-lodge-a-grievance-8869808d6b.md": {
+      "sha": "882e3a9a19504b7484fbf9116dc0c7b031e37eb98b3f139a9ee7bf94fedbd150",
+      "status": "ready",
+      "file_id": "01MB1X7RMV21F9DSRX9VW42QNB",
+      "old": [],
+      "upload_name": "how-to-lodge-a-grievance-8869808d6b.md",
+      "query": "How to lodge a Grievance?",
+      "sweep": false
+    },
+    "how-to-lodge-a-grievance-992dfc5ac0.md": {
+      "sha": "b940284455f0cf02d81a4378ad2f5bb8550197ea7a274e57f092f48126c28e31",
+      "status": "ready",
+      "file_id": "01MB1X7XTK689PWG6PDY5FSSTS",
+      "old": [],
+      "upload_name": "how-to-lodge-a-grievance-992dfc5ac0.md",
+      "query": "How to lodge a Grievance",
+      "sweep": false
+    },
+    "how-to-lodge-a-grievance-aa8f68e0d2.md": {
+      "sha": "6295c8347d854db3b06f25b1d632149e4104ac97d45d17c13d486e0fe14fb30e",
+      "status": "ready",
+      "file_id": "01MB1X82Z1J9RF4B0V1HDQZ9KC",
+      "old": [],
+      "upload_name": "how-to-lodge-a-grievance-aa8f68e0d2.md",
+      "query": "How to lodge a Grievance",
+      "sweep": false
+    },
+    "income-certificate-meeseva-documents-ertificate.md": {
+      "sha": "a7356c982757979a614d82236c733b6d2c26e602cf9e47a8a92b1ca875e4450c",
+      "status": "ready",
+      "file_id": "01MB1X8Z9E1TCKH963JK5JWSDJ",
+      "old": [],
+      "upload_name": "income-certificate-meeseva-documents-ertificate.md",
+      "query": "Income certificate (MeeSeva): documents",
+      "sweep": false
+    },
+    "industries-cfce4b5419.md": {
+      "sha": "0aabc14a7ef80bd493e86c38139e68301319df875187bcb357de4fe3db864a5a",
+      "status": "ready",
+      "file_id": "01MB1X94E3WM71AKAH5Q833DCJ",
+      "old": [],
+      "upload_name": "industries-cfce4b5419.md",
+      "query": "INDUSTRIES",
+      "sweep": false
+    },
+    "industries-commerce-department-budget-volume-2026--b6a3809c0c.md": {
+      "sha": "1bccdf70cdf4ee4945bf6753977a0a774f28faa0a7d11ddf52e4b31d7315f4ea",
+      "status": "ready",
+      "file_id": "01MB1X9CDSXC5VY2965P6QEAHC",
+      "old": [],
+      "upload_name": "industries-commerce-department-budget-volume-2026--b6a3809c0c.md",
+      "query": "Industries & Commerce Department: budget volume, 2026-27",
+      "sweep": false
+    },
+    "irrigation-75fe7a053a.md": {
+      "sha": "72c9333f0886cfe134318bb5675870ca719d5b54c7ea545ddc071883d70074f7",
+      "status": "ready",
+      "file_id": "01MB1X9MCYGBPWE66KHE7A3HNZ",
+      "old": [],
+      "upload_name": "irrigation-75fe7a053a.md",
+      "query": "IRRIGATION",
+      "sweep": false
+    },
+    "labour-9e49f4d893.md": {
+      "sha": "f442f2d2bd0c76fe7798ea2e56671879868e68088bfb330982a8a7be1436472b",
+      "status": "ready",
+      "file_id": "01MB1X9SK1AABG193K05T74RBR",
+      "old": [],
+      "upload_name": "labour-9e49f4d893.md",
+      "query": "LABOUR",
+      "sweep": false
+    },
+    "labour-department-d10f223063.md": {
+      "sha": "ddd472042fc2603e2100add499561a26c007ee0911f6e705a831a97039efd629",
+      "status": "ready",
+      "file_id": "01MB1XA1EM9BD1V52AT26K2YSH",
+      "old": [],
+      "upload_name": "labour-department-d10f223063.md",
+      "query": "LABOUR DEPARTMENT",
+      "sweep": false
+    },
+    "labour-employment-training-factories-department-de-1f5ec2c9f5.md": {
+      "sha": "39d318fecd3693d2451dd942d455708b8caa014960e21ccbba944d240fbda07b",
+      "status": "ready",
+      "file_id": "01MB1XA6MW3WDE4STAAC9BSSRC",
+      "old": [],
+      "upload_name": "labour-employment-training-factories-department-de-1f5ec2c9f5.md",
+      "query": "Labour, Employment, Training & Factories Department & Department for Women, Children, Disabled & Senior Citizens: budget volume, 2026-27",
+      "sweep": false
+    },
+    "labour-employment-training-factories-department-de-d7a0767b60.md": {
+      "sha": "c8202529f8bda19eb9c795d7a4394acb8f72de764e3063cce98ff747bd60be0b",
+      "status": "ready",
+      "file_id": "01MB1XABRM8Z6T7KCW7N6YY9X2",
+      "old": [],
+      "upload_name": "labour-employment-training-factories-department-de-d7a0767b60.md",
+      "query": "Labour, Employment, Training & Factories Department & Department for Women, Children, Disabled & Senior Citizens: budget volume, 2025-26",
+      "sweep": false
+    },
+    "land-records-0e0a144d17.md": {
+      "sha": "5027bf02841d5f28ba5a6a32182f96c06295c89721aa7cab8740d6ff047cb1ff",
+      "status": "ready",
+      "file_id": "01MB1XAGTTG3DFF7Y2844NMWYJ",
+      "old": [],
+      "upload_name": "land-records-0e0a144d17.md",
+      "query": "Land Records",
+      "sweep": false
+    },
+    "law-department-home-department-budget-volume-2025--9624ddfa26.md": {
+      "sha": "5af054938722dac2d47cebddfb572bc1e33b7e13ccc81780ce635ad8bbcb6ff9",
+      "status": "ready",
+      "file_id": "01MB1XAP0102FGR4G6WDH5NQJV",
+      "old": [],
+      "upload_name": "law-department-home-department-budget-volume-2025--9624ddfa26.md",
+      "query": "Law Department & Home Department: budget volume, 2025-26",
+      "sweep": false
     }
   }
 }

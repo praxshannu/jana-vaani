@@ -72,6 +72,8 @@ export interface ChatMessage {
   office?: OfficeItem | null;
   shareText?: string | null;
   greeting?: boolean;
+  // Set on a failed reply: the question to send again.
+  retry?: string;
 }
 
 // The same fixed sentences the backend says (shared/sentences.json).
@@ -107,28 +109,38 @@ export function buildWhatsAppUrl(shareText: string): string {
 
 export const historyFrom = (messages: ChatMessage[]): HistoryItem[] =>
   messages
-    .filter((m) => !m.greeting)
+    // A failed reply is not something we said, so the backend does not hear it back.
+    .filter((m) => !m.greeting && !m.retry)
     .slice(-MAX_HISTORY_MESSAGES)
     .map((m) => ({ role: m.role, text: m.text }));
 
+// The messages without a failed reply and the question that led to it.
+export function withoutExchange(messages: ChatMessage[], replyId: number): ChatMessage[] {
+  const at = messages.findIndex((m) => m.id === replyId);
+  return at < 1 ? messages : [...messages.slice(0, at - 1), ...messages.slice(at + 1)];
+}
+
 // The API is on the same site as the page, so every path is relative.
-async function request<T>(path: string, body?: unknown): Promise<T> {
+async function request<T>(path: string, body?: unknown, timeoutMs = 40_000): Promise<T> {
   const form = body instanceof FormData;
+  // Without a limit a lost connection would leave the chat waiting for ever.
+  const signal = AbortSignal.timeout(timeoutMs);
   const res = await fetch(
     path,
     body === undefined
-      ? undefined
+      ? { signal }
       : {
           method: 'POST',
           headers: form ? undefined : { 'Content-Type': 'application/json' },
           body: form ? body : JSON.stringify(body),
+          signal,
         }
   );
   if (!res.ok) throw new Error(`${path} failed (HTTP ${res.status})`);
   return (await res.json()) as T;
 }
 
-export const apiHealth = () => request<HealthResponse>('/api/health');
+export const apiHealth = () => request<HealthResponse>('/api/health', undefined, 10_000);
 
 export async function apiAsk(
   question: string,
@@ -136,7 +148,8 @@ export async function apiAsk(
   history: HistoryItem[]
 ): Promise<AskResponse> {
   try {
-    return await request<AskResponse>('/api/ask', { question, language, history });
+    // Longer than the others: a document answer can take several AI calls.
+    return await request<AskResponse>('/api/ask', { question, language, history }, 60_000);
   } catch {
     return {
       status: 'error',

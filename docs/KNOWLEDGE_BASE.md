@@ -18,6 +18,8 @@ One entry for each source, with its owner, department and area.
 
 Only `https` addresses ending in `.gov.in` or `.nic.in` are read (PRD section 7). `robots.txt` is followed, certificates are always checked, and each site gets one request at a time with a pause.
 
+For long reports: `keep` (words a kept page must have), `tables` (pages of figures are readable), `byPage` (drop a page that lists people, not the whole report), `maxPages`, `maxMb`, `newest` (only the newest editions, so next year's budget is taken by itself), `heading` (finds the title on a web page).
+
 ## 2. Collection: `scripts/updateReleases.mts`
 
 Runs every 6 hours in GitHub Actions, or by hand:
@@ -91,6 +93,27 @@ Every reply carries `decision`:
 
 `memory` is optional in the next request. The website sends it back, so a place named long ago still counts. Nothing is stored on the server. Apps that ignore both fields keep working.
 
+`intent`, `intents`, `figures`, `uncertainty` and `nextAction` say what was asked, the figures with their stage and year, what stays open and what to do.
+
+## 5a. Reports
+
+| File | What it does |
+|---|---|
+| `lib/reports/family.js` | The sort of paper and its period, from the title |
+| `lib/reports/figures.js` | Reads money from official tables. A row that does not add up is left out |
+| `data/budget_lines.json` | Which budget lines belong to each subject, with question words |
+| `lib/reports/money.js` | Finds a figure by subject, stage and year |
+| `lib/intent.js` | What the citizen wants, from their words |
+| `lib/answer/citizen.js` | Answers about money, audits, schemes, words and pages, with no AI |
+| `data/terms.json` | Words from reports, explained |
+| `data/needs.json` | Schemes by need. Each has a quote that must be on an official page |
+| `lib/reports/view.js` | The seven parts of a report, for every paper we hold |
+| `data/explanations.json` | What single reports say. Dropped when the paper changes |
+
+`GET /api/reports` lists every report and what cannot be collected. `GET /api/reports?id=...&language=te&district=Guntur` explains one. On the website: `/#reports` and `/#reports/<id>`.
+
+A new sort of table needs a reader in `figures.js` and a test with its real text. Until then the report is still listed and explained, without figures.
+
 ## 6. Add a department
 
 No code changes:
@@ -98,8 +121,9 @@ No code changes:
 1. `data/departments.json`: `code`, `name`, `name_te`, `handles`. Check the code against the official list first: `node scripts/checkDepartments.mts`.
 2. `data/routing.json`: its words in English, Telugu and Hindi, and its website.
 3. `data/watchlist.json`: at least one source, or a `manual` one with a reason.
-4. `data/boundaries.json`, only if it shares a subject with another department.
-5. `npm run check`. It names anything missing.
+4. `data/budget_lines.json`: its lines in the budget, its name and question words.
+5. `data/boundaries.json`, only if it shares a subject with another department.
+6. `npm run check`. It names anything missing.
 
 ## 7. Measure
 

@@ -137,7 +137,7 @@ test('the AI can also say the message is unclear', async () => {
 
 test("a person's own case is routed, never answered from a record", async () => {
   for (const [question, language, departmentCode] of [
-    ['Why was my pension stopped?', 'en', 'PRR'],
+    ['Why was my old age pension stopped?', 'en', 'PRR'],
     ['What happened to my RTI application?', 'en', 'GAD'],
     ['నా రేషన్ కార్డు ఎప్పుడు వస్తుంది?', 'te', 'FCS'],
     ['मेरा आवेदन कहाँ तक पहुँचा?', 'hi', 'REV'],

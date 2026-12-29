@@ -1,0 +1,402 @@
+# Revenue Department: budget volume, 2025-26
+
+- Source: https://apfinance.gov.in/...Bud@et25-26/documents/Volume-III-4.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Revenue Department: budget volume, 2025-26, page 6
+
+V DEMAND
+REVENUE, REGISTRATION AND RELIEF
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+, REVENUE, SECRETARIAT
+Revenue
+- 2052 Secretariat - General
+Services
+11,44.97 15,24.79 10,95.17 14,05.54
+Total REVENUE,
+SECRETARIAT
+11,44.97 15,24.79 10,95.17 14,05.54
+LAND ADMINISTRATION
+DEPARTMENT
+Revenue
+2029 Land Revenue 25,04.42 15,22.67 36,78.38 25,26.57
+2053 District Administration 1296,38.18 1405,51.24 1430,71.95 1461,35.32
+2070 Other Administrative
+Services
+1,64.59 2,13.68 1,76.35 2,74.95
+2235 Social Security and Welfare 2,31.47 63.24 1,00.44 63.24
+2506 Land Reforms 12,97.01 14,55.44 15,20.99 13,42.19
+Gross Revenue 1338,35.67 1438,06.27 1485,48.11 1503,42.27
+Charged .. 5.31 2.00 5.31
+Voted 1338,35.67 1438,00.96 1485,46.11 1503,36.96
+- Deduct - Recoveries -1,17.55 .. .. ..
+Net Revenue 1337,18.12 1438,06.27 1485,48.11 1503,42.27
+Charged -0.60 5.31 2.00 5.31
+Voted 1337,18.72 1438,00.96 1485,46.11 1503,36.96
+Capital
+4070 Capital Outlay on Other
+Administrative Services
+319,52.80 5,63.21 2,15.01 1,00.06
+Gross Total LAND
+ADMINISTRATION
+DEPARTMENT
+1657,88.47 1443,69.48 1487,63.12 1504,42.33
+Charged .. 5.31 2.00 5.31
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+3840,83.59
+5.31
+2025-26
+2025-26
+1
+
+## Revenue Department: budget volume, 2025-26, page 7
+
+V DEMAND
+REVENUE, REGISTRATION AND RELIEF
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Voted 1657,88.47 1443,64.17 1487,61.12 1504,37.02
+- Deduct - Recoveries -1,17.55 .. .. ..
+Net Total LAND
+ADMINISTRATION
+DEPARTMENT
+1656,70.92 1443,69.48 1487,63.12 1504,42.33
+Charged -0.60 5.31 2.00 5.31
+Voted 1656,71.52 1443,64.17 1487,61.12 1504,37.02
+SURVEY, SETTLEMENT
+AND LAND RECORDS
+DEPARTMENT
+Revenue
+2029 Land Revenue 119,68.32 130,10.53 125,32.33 122,99.35
+2075 Miscellaneous General
+Services
+51.93 32.24 44.78 0.11
+Gross Revenue 120,20.25 130,42.77 125,77.11 122,99.46
+- Deduct - Recoveries -8.39 .. .. ..
+Net Revenue 120,11.86 130,42.77 125,77.11 122,99.46
+Capital
+4070 Capital Outlay on Other
+Administrative Services
+32,54.34 0.01 .. 0.01
+Gross Total SURVEY,
+SETTLEMENT AND LAND
+RECORDS DEPARTMENT
+152,74.59 130,42.78 125,77.11 122,99.47
+- Deduct - Recoveries -8.39 .. .. ..
+Net Total SURVEY,
+SETTLEMENT AND LAND
+RECORDS DEPARTMENT
+152,66.20 130,42.78 125,77.11 122,99.47
+REGISTRATION AND
+STAMPS DEPARTMENT
+Revenue
+z 2030 Stamps and Registration 205,89.26 301,95.34 301,20.83 319,87.65
+3454 Census Surveys and
+Statistics
+3475 Other General Economic
+Services
+27.44 33.20 30.51 21.07
+Gross Revenue 206,16.70 302,28.54 301,51.34 320,08.72
+- Deduct - Recoveries -29.26 .. .. ..
+Net Revenue 205,87.44 302,28.54 301,51.34 320,08.72
+2
+
+## Revenue Department: budget volume, 2025-26, page 8
+
+V DEMAND
+REVENUE, REGISTRATION AND RELIEF
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Capital
+4070 Capital Outlay on Other
+Administrative Services
+45.52 51.33 1,04.38 55.00
+Gross Total
+REGISTRATION AND
+STAMPS DEPARTMENT
+206,62.22 302,79.87 302,55.72 320,63.72
+- Deduct - Recoveries -29.26 .. .. ..
+Net Total REGISTRATION
+AND STAMPS
+DEPARTMENT
+206,32.96 302,79.87 302,55.72 320,63.72
+| s q
+q
+RELIEF AND DISASTER
+MANAGEMENT
+COMMISSIONERATE
+Revenue
+2245 Relief on Account of Natural
+Calamities
+1763,95.79 4573,91.54 3846,63.74 1853,80.15
+Gross Revenue 1763,95.79 4573,91.54 3846,63.74 1853,80.15
+- Deduct - Recoveries -437,76.76 -1380,00.00 -1380,80.00 -1449,60.00
+Net Revenue 1326,19.03 3193,91.54 2465,83.74 404,20.15
+Capital
+4250 Capital Outlay on other
+Social Services
+35,01.01 142,56.01 150,29.17 24,97.69
+4515 Capital Outlay on other
+Rural Development Programmes
+12,61.01 .. .. ..
+Gross Capital 47,62.02 142,56.01 150,29.17 24,97.69
+- Deduct - Recoveries -4.41 .. .. ..
+Net Capital 47,57.61 142,56.01 150,29.17 24,97.69
+| s q
+q
+Gross Total RELIEF AND
+DISASTER MANAGEMENT
+COMMISSIONERATE
+1811,57.81 4716,47.55 3996,92.91 1878,77.84
+- Deduct - Recoveries -437,81.17 -1380,00.00 -1380,80.00 -1449,60.00
+| s q
+q
+Net Total RELIEF AND
+DISASTER MANAGEMENT
+COMMISSIONERATE
+1373,76.64 3336,47.55 2616,12.91 429,17.84
+Gross Revenue DEMAND V 3440,13.38 6459,93.91 5770,35.47 3814,36.14
+Charged .. 5.31 2.00 5.31
+Voted 3440,13.38 6459,88.60 5770,33.47 3814,30.83
+3
+
+## Revenue Department: budget volume, 2025-26, page 9
+
+V DEMAND
+REVENUE, REGISTRATION AND RELIEF
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+- Deduct - Recoveries -439,31.96 -1380,00.00 -1380,80.00 -1449,60.00
+Net Revenue DEMAND V 3000,81.42 5079,93.91 4389,55.47 2364,76.14
+Charged -0.60 5.31 2.00 5.31
+Voted 3000,82.02 5079,88.60 4389,53.47 2364,70.83
+Gross Capital DEMAND V 400,14.68 148,70.56 153,48.56 26,52.76
+- Deduct - Recoveries -4.41 .. .. ..
+Net Capital DEMAND V 400,10.27 148,70.56 153,48.56 26,52.76
+Gross Total DEMAND V 3840,28.06 6608,64.47 5923,84.03 3840,88.90
+Charged .. 5.31 2.00 5.31
+Voted 3840,28.06 6608,59.16 5923,82.03 3840,83.59
+- Deduct - Recoveries -439,36.37 -1380,00.00 -1380,80.00 -1449,60.00
+Net Total DEMAND V 3400,91.69 5228,64.47 4543,04.03 2391,28.90
+Charged -0.60 5.31 2.00 5.31
+Voted 3400,92.29 5228,59.16 4543,02.03 2391,23.59
+4
+
+## Revenue Department: budget volume, 2025-26, page 70
+
+VI DEMAND
+EXCISE ADMINISTRATION
+n
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+EXCISE DEPARTMENT
+Revenue
+2039 State Excise 129,99.43 245,97.96 254,86.77 458,08.52
+Gross Revenue 129,99.43 245,97.96 254,86.77 458,08.52
+- Deduct - Recoveries -5.72 .. .. ..
+Net Revenue 129,93.71 245,97.96 254,86.77 458,08.52
+Gross Total EXCISE
+DEPARTMENT
+129,99.43 245,97.96 254,86.77 458,08.52
+- Deduct - Recoveries -5.72 .. .. ..
+Net Total EXCISE
+DEPARTMENT
+129,93.71 245,97.96 254,86.77 458,08.52
+Gross Revenue DEMAND VI 129,99.43 245,97.96 254,86.77 458,08.52
+- Deduct - Recoveries -5.72 .. .. ..
+Net Revenue DEMAND VI 129,93.71 245,97.96 254,86.77 458,08.52
+Gross Total DEMAND VI 129,99.43 245,97.96 254,86.77 458,08.52
+- Deduct - Recoveries -5.72 .. .. ..
+Net Total DEMAND VI 129,93.71 245,97.96 254,86.77 458,08.52
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 458,08.52
+2025-26
+2025-26
+65
+
+## Revenue Department: budget volume, 2025-26, page 78
+
+VII DEMAND
+COMMERCIAL TAXES ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+COMMERCIAL TAXES
+DEPARTMENT
+Revenue
+2040 Taxes on Sales, Trade etc. 397,87.89 446,76.30 451,95.87 470,45.11
+Gross Revenue 397,87.89 446,76.30 451,95.87 470,45.11
+- Deduct - Recoveries -15.34 .. .. ..
+Net Revenue 397,72.55 446,76.30 451,95.87 470,45.11
+Gross Total COMMERCIAL
+TAXES DEPARTMENT
+397,87.89 446,76.30 451,95.87 470,45.11
+- Deduct - Recoveries -15.34 .. .. ..
+Net Total COMMERCIAL
+TAXES DEPARTMENT
+397,72.55 446,76.30 451,95.87 470,45.11
+q ,
+ANDHRA PRADESH VALUE
+ADDED TAX APPELLATE
+TRIBUNAL,
+VISAKHAPATNAM
+Revenue
+2040 Taxes on Sales, Trade etc. 2,15.39 2,47.24 2,60.12 2,01.08
+q
+Total ANDHRA PRADESH
+VALUE ADDED TAX
+APPELLATE TRIBUNAL,
+VISAKHAPATNAM
+2,15.39 2,47.24 2,60.12 2,01.08
+Gross Revenue DEMAND
+VII
+400,03.28 449,23.54 454,55.99 472,46.19
+- Deduct - Recoveries -15.34 .. .. ..
+Net Revenue DEMAND VII 399,87.94 449,23.54 454,55.99 472,46.19
+Gross Total DEMAND VII 400,03.28 449,23.54 454,55.99 472,46.19
+- Deduct - Recoveries -15.34 .. .. ..
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 472,46.19
+2025-26
+2025-26
+73
+
+## Revenue Department: budget volume, 2025-26, page 79
+
+VII DEMAND
+COMMERCIAL TAXES ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Net Total DEMAND VII 399,87.94 449,23.54 454,55.99 472,46.19
+74
+
+## Revenue Department: budget volume, 2025-26, page 90
+
+XXVI DEMAND
+ADMINISTRATION OF RELIGIOUS ENDOWMENTS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+ENDOWMENTS
+DEPARTMENT
+Revenue
+2250 Other Social Services 101,31.68 233,77.07 116,31.01 233,70.68
+Gross Revenue 101,31.68 233,77.07 116,31.01 233,70.68
+- Deduct - Recoveries -101,31.71 -113,77.07 -116,31.01 -113,70.68
+Net Revenue -0.03 120,00.00 .. 120,00.00
+Gross Total
+ENDOWMENTS
+DEPARTMENT
+101,31.68 233,77.07 116,31.01 233,70.68
+- Deduct - Recoveries -101,31.71 -113,77.07 -116,31.01 -113,70.68
+Net Total ENDOWMENTS
+DEPARTMENT
+-0.03 120,00.00 .. 120,00.00
+Gross Revenue DEMAND
+XXVI
+101,31.68 233,77.07 116,31.01 233,70.68
+- Deduct - Recoveries -101,31.71 -113,77.07 -116,31.01 -113,70.68
+Net Revenue DEMAND XXVI -0.03 120,00.00 .. 120,00.00
+Gross Total DEMAND XXVI 101,31.68 233,77.07 116,31.01 233,70.68
+- Deduct - Recoveries -101,31.71 -113,77.07 -116,31.01 -113,70.68
+Net Total DEMAND XXVI -0.03 120,00.00 .. 120,00.00
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 233,70.68
+2025-26
+2025-26
+85

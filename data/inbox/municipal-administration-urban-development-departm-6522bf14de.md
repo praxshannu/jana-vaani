@@ -1,0 +1,188 @@
+# Municipal Administration & Urban Development Department: budget volume, 2025-26
+
+- Source: https://apfinance.gov.in/...Bud@et25-26/documents/Volume-III-9.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Municipal Administration & Urban Development Department: budget volume, 2025-26, page 6
+
+XVII DEMAND
+MUNICIPAL ADMINISTRATION AND URBAN DEVELOPMENT
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+MUNICIPAL
+ADMINISTRATION AND
+URBAN DEVELOPMENT,
+SECRETARIAT
+Revenue
+2049 Interest Payments 24,41.44 12,00.01 12,00.01 ..
+2217 Urban Development 3748,10.59 4257,97.47 3490,11.26 1711,35.75
+2230 Labour, Employment and
+Skill Development
+51,17.88 42,56.43 18,29.84 4,00.60
+- 2251 Secretariat - Social Services 8,30.84 9,18.71 8,68.91 8,52.66
+Gross Revenue 3832,00.75 4321,72.62 3529,10.02 1723,89.01
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 3807,59.31 4309,72.61 3517,10.01 1723,89.01
+- Deduct - Recoveries -366,46.61 .. .. ..
+Net Revenue 3465,54.14 4321,72.62 3529,10.02 1723,89.01
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 3441,12.70 4309,72.61 3517,10.01 1723,89.01
+Capital
+4215 Capital Outlay on Water
+Supply and Sanitation
+2500,00.00 .. .. ..
+4217 Capital Outlay on Urban
+Development
+1467,53.66 4169,36.99 6127,62.42 7049,54.48
+6215 Loans for Water Supply and
+Sanitation
+243,57.28 126,53.00 126,53.00 150,87.00
+6217 Loans for Urban
+Development
+.. .. .. 1945,00.00
+Total Capital 4211,10.94 4295,89.99 6254,15.42 9145,41.48
+Gross Total MUNICIPAL
+ADMINISTRATION AND
+URBAN DEVELOPMENT,
+SECRETARIAT
+8043,11.69 8617,62.61 9783,25.44 10869,30.49
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 13862,29.09
+2025-26
+2025-26
+1
+
+## Municipal Administration & Urban Development Department: budget volume, 2025-26, page 7
+
+XVII DEMAND
+MUNICIPAL ADMINISTRATION AND URBAN DEVELOPMENT
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 8018,70.25 8605,62.60 9771,25.43 10869,30.49
+- Deduct - Recoveries -366,46.61 .. .. ..
+Net Total MUNICIPAL
+ADMINISTRATION AND
+URBAN DEVELOPMENT,
+SECRETARIAT
+7676,65.08 8617,62.61 9783,25.44 10869,30.49
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 7652,23.64 8605,62.60 9771,25.43 10869,30.49
+MUNICIPAL
+ADMINISTRATION
+DEPARTMENT
+Revenue
+2217 Urban Development 3598,41.38 2524,02.45 2754,45.68 2842,52.91
+Gross Revenue 3598,41.38 2524,02.45 2754,45.68 2842,52.91
+- Deduct - Recoveries -1,02.06 .. .. ..
+Net Revenue 3597,39.32 2524,02.45 2754,45.68 2842,52.91
+Capital
+4217 Capital Outlay on Urban
+Development
+165,25.01 187,75.76 208,22.11 1,69.67
+Gross Total MUNICIPAL
+ADMINISTRATION
+DEPARTMENT
+3763,66.39 2711,78.21 2962,67.79 2844,22.58
+- Deduct - Recoveries -1,02.06 .. .. ..
+Net Total MUNICIPAL
+ADMINISTRATION
+DEPARTMENT
+3762,64.33 2711,78.21 2962,67.79 2844,22.58
+, TOWN AND COUNTRY
+PLANNING DEPARTMENT
+Revenue
+2217 Urban Development 15,36.21 15,48.06 14,26.85 13,94.49
+Total TOWN AND
+COUNTRY PLANNING
+DEPARTMENT
+15,36.21 15,48.06 14,26.85 13,94.49
+PUBLIC HEALTH
+ENGINEERING
+DEPARTMENT
+Revenue
+2
+
+## Municipal Administration & Urban Development Department: budget volume, 2025-26, page 8
+
+XVII DEMAND
+MUNICIPAL ADMINISTRATION AND URBAN DEVELOPMENT
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+2215 Water Supply and
+Sanitation
+73,09.10 82,22.07 77,68.19 78,52.10
+Gross Revenue 73,09.10 82,22.07 77,68.19 78,52.10
+- Deduct - Recoveries -35.38 .. -7.23 -0.01
+Net Revenue 72,73.72 82,22.07 77,60.96 78,52.09
+Capital
+4215 Capital Outlay on Water
+Supply and Sanitation
+25,05.12 50,08.43 43,10.31 50,08.43
+4217 Capital Outlay on Urban
+Development
+6,18.66 13,64.00 9,13.46 6,21.00
+Total Capital 31,23.78 63,72.43 52,23.77 56,29.43
+Gross Total PUBLIC
+HEALTH ENGINEERING
+DEPARTMENT
+104,32.88 145,94.50 129,91.96 134,81.53
+- Deduct - Recoveries -35.38 .. -7.23 -0.01
+Net Total PUBLIC HEALTH
+ENGINEERING
+DEPARTMENT
+103,97.50 145,94.50 129,84.73 134,81.52
+Gross Revenue DEMAND
+XVII
+7518,87.44 6943,45.20 6375,50.74 4658,88.51
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 7494,46.00 6931,45.19 6363,50.73 4658,88.51
+- Deduct - Recoveries -367,84.05 .. -7.23 -0.01
+Net Revenue DEMAND XVII 7151,03.39 6943,45.20 6375,43.51 4658,88.50
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 7126,61.95 6931,45.19 6363,43.50 4658,88.50
+Total Capital DEMAND XVII 4407,59.73 4547,38.18 6514,61.30 9203,40.58
+Gross Total DEMAND XVII 11926,47.17 11490,83.38 12890,12.04 13862,29.09
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 11902,05.73 11478,83.37 12878,12.03 13862,29.09
+- Deduct - Recoveries -367,84.05 .. -7.23 -0.01
+Net Total DEMAND XVII 11558,63.12 11490,83.38 12890,04.81 13862,29.08
+Charged 24,41.44 12,00.01 12,00.01 ..
+Voted 11534,21.68 11478,83.37 12878,04.80 13862,29.08
+3

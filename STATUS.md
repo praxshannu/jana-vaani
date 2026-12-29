@@ -1,5 +1,21 @@
 # Status
 
+## Report explanations and the answer rules of big_complex.md, 30 December 2026 (in this folder only: not committed, not pushed, not live)
+
+| Item | State | How it was checked, or why not |
+|---|---|---|
+| Official reports | Collected on this Mac | 55 new: AP budget volumes for 2025-26 and 2026-27, Budget in Brief for three years, money set aside for BC, SC, ST and minorities, 9 CAG audit pages, Socio Economic Survey 2024-25, two annual reports |
+| Money figures | Working | Read from the tables by code. All 35 departments have a planned, a revised and a really spent figure. Health matches between two separate budget papers. District figures are used only when the 26 rows add up to the printed total |
+| Money planned, released and spent kept apart | Working | Tests in 4 languages. No budget paper we hold gives releases by department, and the reply says so |
+| District figures | Partial | Pensions (released and paid), gas subsidy and farm loans, 2024-25. No district share of the budget is published in what we read |
+| The 15 worked conversations | Working | Tests, with no AI call |
+| New questions, first try | Measured | Three sets of 34 written after the code: 68%, 88%, 82% right on first try. After fixes all pass, so these are no longer a fair score. The misses named no wrong figure, except two that showed village figures for a state question (fixed) |
+| Department questions | Working with a fake AI | 420 from big.md and 140 from big_complex.md reach their department |
+| Report page | Working on this Mac | 217 usable papers (226 held), 7 parts, 3 languages. Seen in a browser at phone and desktop width. The Listen button was not pressed: it spends credit |
+| Audit findings | Partial | CAG keeps its PDF files outside .gov.in, so we hold what each report covers, not each finding |
+| Real AI | Not run | The new answers use no AI. The old AI path has two new steps after it, tested with a fake AI only |
+| Checks | Pass | 335 website and backend tests, 78 Python tests, types, data, build |
+
 ## Knowledge collection and routing, 30 December 2026 (in this folder only: not committed, not pushed, not live)
 
 | Item | State | How it was checked, or why not |

@@ -1,0 +1,778 @@
+{
+ "note": "Which lines of the state budget belong to each subject. Line names are copied from the budget volumes (lib/reports/figures.js reads them). A subject without words is reached through its department. Names and words were written by hand: have someone read the Telugu and Hindi.",
+ "subjects": [
+  {
+   "id": "pension",
+   "department": "PRR",
+   "lines": [
+    "NTR Bharosa Pension"
+   ],
+   "official": "NTR Bharosa Pension Scheme",
+   "name": {
+    "en": "NTR Bharosa pensions",
+    "te": "ఎన్టీఆర్ భరోసా పెన్షన్లు",
+    "hi": "एनटीआर भरोसा पेंशन"
+   },
+   "words": {
+    "latin": "pensions?\\b|pinchan\\w*|penshan\\w*",
+    "local": "పెన్షన్|పింఛన్|पेंशन"
+   }
+  },
+  {
+   "id": "gas",
+   "department": "FCS",
+   "lines": [
+    "Deepam-2 gas subsidy"
+   ],
+   "official": "Deepam-2 Scheme",
+   "name": {
+    "en": "the Deepam-2 gas subsidy",
+    "te": "దీపం-2 గ్యాస్ సబ్సిడీ",
+    "hi": "दीपम-2 गैस सब्सिडी"
+   },
+   "words": {
+    "latin": "deepam|gas (?:subsid\\w+|cylinders?)",
+    "local": "దీపం|గ్యాస్ (?:సబ్సిడీ|సిలిండర్)|दीपम|गैस"
+   }
+  },
+  {
+   "id": "farmLoans",
+   "department": "AGC",
+   "lines": [
+    "Farm loans"
+   ],
+   "official": "Agriculture credit",
+   "name": {
+    "en": "farm loans from banks",
+    "te": "బ్యాంకుల వ్యవసాయ రుణాలు",
+    "hi": "बैंकों के कृषि ऋण"
+   },
+   "words": {
+    "latin": "(?:farm|crop|agricultur\\w+) (?:loans?|credit)",
+    "local": "పంట రుణ|వ్యవసాయ రుణ|फसल ऋण|कृषि ऋण"
+   }
+  },
+  {
+   "id": "polavaram",
+   "department": "ICD",
+   "lines": [
+    "POLAVARAM PROJECT"
+   ],
+   "official": "Polavaram Project",
+   "name": {
+    "en": "the Polavaram project",
+    "te": "పోలవరం ప్రాజెక్టు",
+    "hi": "पोलावरम परियोजना"
+   },
+   "words": {
+    "latin": "polavaram",
+    "local": "పోలవరం|पोलावरम"
+   }
+  },
+  {
+   "id": "bc",
+   "department": "BCW",
+   "lines": [
+    "BACKWARD CLASSES COMPONENT"
+   ],
+   "official": "Backward Classes Component",
+   "name": {
+    "en": "Backward Classes, from all departments together",
+    "te": "వెనుకబడిన తరగతులు (BC), అన్ని శాఖలు కలిపి",
+    "hi": "पिछड़ा वर्ग (BC), सभी विभाग मिलाकर"
+   },
+   "words": {
+    "latin": "\\bbcs?\\b|backward class(?:es)?|bc welfare",
+    "local": "బీసీ|వెనుకబడిన తరగతు|बीसी|पिछड़ा वर्ग|पिछड़े वर्ग"
+   },
+   "also": "BCW"
+  },
+  {
+   "id": "minorities",
+   "department": "MNW",
+   "lines": [
+    "MINORITIES COMPONENT"
+   ],
+   "official": "Minorities Component",
+   "name": {
+    "en": "minorities, from all departments together",
+    "te": "మైనారిటీలు, అన్ని శాఖలు కలిపి",
+    "hi": "अल्पसंख्यक, सभी विभाग मिलाकर"
+   },
+   "words": {
+    "latin": "minorit(?:y|ies)|muslims?\\b|christians?\\b",
+    "local": "మైనారిటీ|మైనార్టీ|ముస్లిం|अल्पसंख्यक|मुस्लिम"
+   },
+   "also": "MNW"
+  },
+  {
+   "id": "BCW",
+   "department": "BCW",
+   "lines": [
+    "BACKWARD CLASSES WELFARE DEPARTMENT"
+   ],
+   "official": "Backward Classes Welfare Department",
+   "name": {
+    "en": "the Backward Classes Welfare department",
+    "te": "బీసీ సంక్షేమ శాఖ",
+    "hi": "पिछड़ा वर्ग कल्याण विभाग"
+   },
+   "words": {
+    "latin": "",
+    "local": ""
+   }
+  },
+  {
+   "id": "MNW",
+   "department": "MNW",
+   "lines": [
+    "DEMAND XXIV"
+   ],
+   "official": "Minority Welfare",
+   "name": {
+    "en": "the Minorities Welfare department",
+    "te": "మైనారిటీ సంక్షేమ శాఖ",
+    "hi": "अल्पसंख्यक कल्याण विभाग"
+   },
+   "words": {
+    "latin": "",
+    "local": ""
+   }
+  },
+  {
+   "id": "EWS",
+   "department": "EWS",
+   "lines": [
+    "DEPARTMENT OF ECONOMICALLY WEAKER SECTIONS (EWS) WELFARE"
+   ],
+   "official": "Department of Economically Weaker Sections (EWS) Welfare",
+   "name": {
+    "en": "EWS welfare",
+    "te": "EWS సంక్షేమం",
+    "hi": "EWS कल्याण"
+   },
+   "words": {
+    "latin": "\\bews\\b|economically weaker|\\bkapus?\\b",
+    "local": "ఈడబ్ల్యూఎస్|ఆర్థికంగా వెనుకబడిన|కాపు (?:సంక్షేమ|నేస్తం)|ईडब्ल्यूएस|आर्थिक रूप से कमज़?ोर"
+   }
+  },
+  {
+   "id": "TBW",
+   "department": "TBW",
+   "lines": [
+    "DEMAND XXII"
+   ],
+   "official": "Tribal Welfare",
+   "name": {
+    "en": "tribal welfare",
+    "te": "గిరిజన సంక్షేమం",
+    "hi": "जनजातीय कल्याण"
+   },
+   "words": {
+    "latin": "tribals?\\b|tribes?\\b|\\bsts?\\b(?! class)|girijan",
+    "local": "గిరిజన|ఎస్టీ|जनजाति|आदिवासी|एसटी"
+   }
+  },
+  {
+   "id": "SOW",
+   "department": "SOW",
+   "lines": [
+    "DEMAND XXI"
+   ],
+   "official": "Social Welfare",
+   "name": {
+    "en": "social welfare (Scheduled Castes)",
+    "te": "సాంఘిక సంక్షేమం (ఎస్సీ)",
+    "hi": "समाज कल्याण (अनुसूचित जाति)"
+   },
+   "words": {
+    "latin": "social welfare|\\bscs?\\b|scheduled castes?|dalits?\\b",
+    "local": "సాంఘిక సంక్షేమ|ఎస్సీ|దళిత|समाज कल्याण|अनुसूचित जाति|एससी|दलित"
+   }
+  },
+  {
+   "id": "EHE",
+   "department": "EHE",
+   "lines": [
+    "DEMAND XIII"
+   ],
+   "official": "Higher Education",
+   "name": {
+    "en": "higher education",
+    "te": "ఉన్నత విద్య",
+    "hi": "उच्च शिक्षा"
+   },
+   "words": {
+    "latin": "higher education|colleges?\\b|universit(?:y|ies)|degree education",
+    "local": "ఉన్నత విద్య|కాలేజీ|కళాశాల|యూనివర్సిటీ|విశ్వవిద్యాలయ|उच्च शिक्षा|कॉलेज|विश्वविद्यालय"
+   }
+  },
+  {
+   "id": "SEI",
+   "department": "SEI",
+   "lines": [
+    "DEMAND XIV"
+   ],
+   "official": "Skill Development and Training",
+   "name": {
+    "en": "skill development and training",
+    "te": "నైపుణ్యాభివృద్ధి, శిక్షణ",
+    "hi": "कौशल विकास और प्रशिक्षण"
+   },
+   "words": {
+    "latin": "skills?\\b|skill development|\\biti\\b|itis\\b",
+    "local": "నైపుణ్య|స్కిల్|ఐటీఐ|कौशल|आईटीआई"
+   }
+  },
+  {
+   "id": "ESE",
+   "department": "ESE",
+   "lines": [
+    "DEMAND XII"
+   ],
+   "official": "School Education",
+   "name": {
+    "en": "school education",
+    "te": "పాఠశాల విద్య",
+    "hi": "स्कूली शिक्षा"
+   },
+   "words": {
+    "latin": "schools?\\b|education\\b|vidya\\b|chaduv\\w*|shiksha\\b|badi\\b",
+    "local": "పాఠశాల|విద్య|చదువు|స్కూల్|బడి|शिक्षा|स्कूल|विद्यालय"
+   }
+  },
+  {
+   "id": "HMF",
+   "department": "HMF",
+   "lines": [
+    "DEMAND XVI"
+   ],
+   "official": "Medical and Health",
+   "name": {
+    "en": "health",
+    "te": "ఆరోగ్యం",
+    "hi": "स्वास्थ्य"
+   },
+   "words": {
+    "latin": "health\\b|hospitals?\\b|medical\\b|aarogyam?|arogyam?|vaidya",
+    "local": "ఆరోగ్య|వైద్య|ఆసుపత్రి|ఆస్పత్రి|హాస్పిటల్|स्वास्थ्य|अस्पताल|चिकित्सा"
+   }
+  },
+  {
+   "id": "GWS",
+   "department": "GWS",
+   "lines": [
+    "DIRECTOR, SWARNA GRAMAM AND SWARNA WARDU"
+   ],
+   "official": "Director, Swarna Gramam and Swarna Wardu",
+   "name": {
+    "en": "village and ward secretariats (budget line: Swarna Gramam and Swarna Wardu)",
+    "te": "గ్రామ, వార్డు సచివాలయాలు (బడ్జెట్ వరుస: స్వర్ణ గ్రామం, స్వర్ణ వార్డు)",
+    "hi": "ग्राम और वार्ड सचिवालय (बजट पंक्ति: स्वर्ण ग्रामम, स्वर्ण वार्ड)"
+   },
+   "words": {
+    "latin": "(?:village|ward|grama?) (?:and ward )?secretariats?|sachivalaya\\w*|swarna (?:gramam|ward)",
+    "local": "సచివాలయ|స్వర్ణ గ్రామ|सचिवालय|स्वर्ण ग्राम"
+   }
+  },
+  {
+   "id": "PRR",
+   "department": "PRR",
+   "lines": [
+    "DEMAND XXXI",
+    "DEMAND XXXII"
+   ],
+   "official": "Panchayat Raj; Rural Development",
+   "name": {
+    "en": "Panchayat Raj and rural development",
+    "te": "పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి",
+    "hi": "पंचायत राज और ग्रामीण विकास"
+   },
+   "words": {
+    "latin": "panchayat raj|rural development|rural areas?\\b|villages (?:in|of|across)|all villages|grameena",
+    "local": "పంచాయతీ ?రాజ్|గ్రామీణ|గ్రామాలకు|पंचायत राज|पंचायती राज|ग्रामीण"
+   }
+  },
+  {
+   "id": "MAU",
+   "department": "MAU",
+   "lines": [
+    "DEMAND XVII"
+   ],
+   "official": "Municipal Administration and Urban Development",
+   "name": {
+    "en": "towns and cities (municipal administration)",
+    "te": "పట్టణాలు, నగరాలు (పురపాలక)",
+    "hi": "शहर और कस्बे (नगर प्रशासन)"
+   },
+   "words": {
+    "latin": "municipal (?:administration|department)|urban development|towns and cities|municipalities|towns?\\b|cities\\b",
+    "local": "పురపాలక|పట్టణాభివృద్ధి|మున్సిపల్ శాఖ|नगर प्रशासन|शहरी विकास"
+   }
+  },
+  {
+   "id": "HOU",
+   "department": "HOU",
+   "lines": [
+    "DEMAND XVIII"
+   ],
+   "official": "Housing",
+   "name": {
+    "en": "housing",
+    "te": "గృహ నిర్మాణం",
+    "hi": "आवास"
+   },
+   "words": {
+    "latin": "housing\\b|houses for|illa nirmanam",
+    "local": "గృహ నిర్మాణ|ఇళ్ల నిర్మాణ|ఇళ్ళ నిర్మాణ|हाउसिंग|आवास"
+   }
+  },
+  {
+   "id": "ICD",
+   "department": "ICD",
+   "lines": [
+    "DEMAND XXXIII",
+    "DEMAND XXXIV"
+   ],
+   "official": "Major and Medium Irrigation; Minor Irrigation",
+   "name": {
+    "en": "irrigation and water projects",
+    "te": "సాగునీరు, నీటి ప్రాజెక్టులు",
+    "hi": "सिंचाई और जल परियोजनाएँ"
+   },
+   "words": {
+    "latin": "irrigation|water resources|canals?\\b|dams?\\b|polavaram|projects? for water|saagu ?neeru",
+    "local": "సాగునీ|నీటిపారుదల|జల వనరు|కాలువ|పోలవరం|सिंचाई|जल संसाधन|नहर|पोलावरम"
+   }
+  },
+  {
+   "id": "ENE",
+   "department": "ENE",
+   "lines": [
+    "DEMAND XXXV"
+   ],
+   "official": "Energy",
+   "name": {
+    "en": "energy",
+    "te": "ఇంధనం, విద్యుత్",
+    "hi": "ऊर्जा, बिजली"
+   },
+   "words": {
+    "latin": "energy\\b|electricity\\b|power sector|vidyut",
+    "local": "ఇంధన|విద్యుత్|ऊर्जा|बिजली"
+   }
+  },
+  {
+   "id": "AHF",
+   "department": "AHF",
+   "lines": [
+    "DEMAND XXVIII"
+   ],
+   "official": "Animal Husbandry and Fisheries",
+   "name": {
+    "en": "animal husbandry and fisheries",
+    "te": "పశుసంవర్ధక, మత్స్య శాఖ",
+    "hi": "पशुपालन और मत्स्य"
+   },
+   "words": {
+    "latin": "animal husbandry|fisher(?:y|ies|men)|dairy|livestock|pashu",
+    "local": "పశుసంవర్ధక|మత్స్య|పాడి|पशुपालन|मत्स्य|डेयरी"
+   }
+  },
+  {
+   "id": "AGC",
+   "department": "AGC",
+   "lines": [
+    "DEMAND XXVII",
+    "DEMAND XXX"
+   ],
+   "official": "Agriculture; Co-operation",
+   "name": {
+    "en": "agriculture and co-operation",
+    "te": "వ్యవసాయం, సహకారం",
+    "hi": "कृषि और सहकारिता"
+   },
+   "words": {
+    "latin": "agricultur\\w*|farmers?\\b|farming|co-?operat\\w+|vyavasayam?|raithu\\w*|rythu\\w*|kisan|krishi|kheti",
+    "local": "వ్యవసాయ|రైతు|సహకార|कृषि|किसान|खेती|सहकारिता"
+   }
+  },
+  {
+   "id": "FCS",
+   "department": "FCS",
+   "lines": [
+    "DEMAND XXXVIII"
+   ],
+   "official": "Civil Supplies Administration",
+   "name": {
+    "en": "food and civil supplies",
+    "te": "పౌర సరఫరాలు",
+    "hi": "खाद्य और नागरिक आपूर्ति"
+   },
+   "words": {
+    "latin": "civil supplies|ration (?:system|shops|department)|food supplies",
+    "local": "పౌర సరఫరా|రేషన్ (?:శాఖ|వ్యవస్థ)|नागरिक आपूर्ति|राशन विभाग"
+   }
+  },
+  {
+   "id": "IID",
+   "department": "IID",
+   "lines": [
+    "INFRASTRUCTURE AND INVESTMENT, SECRETARIAT",
+    "STATE PORTS DIRECTORATE"
+   ],
+   "official": "Infrastructure and Investment; State Ports",
+   "name": {
+    "en": "infrastructure and ports",
+    "te": "మౌలిక వసతులు, ఓడరేవులు",
+    "hi": "बुनियादी ढाँचा और बंदरगाह"
+   },
+   "words": {
+    "latin": "ports?\\b|airports?\\b|infrastructure and investment|infrastructure\\b",
+    "local": "ఓడరేవు|పోర్టు|విమానాశ్రయ|మౌలిక వసతు|बंदरगाह|हवाई अड्ड|बुनियादी ढाँच"
+   }
+  },
+  {
+   "id": "INC",
+   "department": "INC",
+   "lines": [
+    "DEMAND XXXVI"
+   ],
+   "official": "Industries and Commerce, Infrastructure and Investment",
+   "name": {
+    "en": "industries",
+    "te": "పరిశ్రమలు",
+    "hi": "उद्योग"
+   },
+   "words": {
+    "latin": "industr(?:y|ies)\\b|msmes?\\b|parishrama\\w*",
+    "local": "పరిశ్రమ|उद्योग"
+   }
+  },
+  {
+   "id": "ITC",
+   "department": "ITC",
+   "lines": [
+    "DEMAND XXXIX"
+   ],
+   "official": "Information Technology, Electronics and Communications",
+   "name": {
+    "en": "information technology",
+    "te": "ఐటీ",
+    "hi": "सूचना प्रौद्योगिकी"
+   },
+   "words": {
+    "latin": "information technology|it (?:department|sector|industry)|electronics",
+    "local": "ఐటీ శాఖ|ఐటీ రంగ|ఎలక్ట్రానిక్స్|सूचना प्रौद्योगिकी|आईटी विभाग"
+   }
+  },
+  {
+   "id": "RTG",
+   "department": "RTG",
+   "lines": [
+    "DEPARTMENT OF REAL TIME GOVERNANCE"
+   ],
+   "official": "Department of Real Time Governance",
+   "name": {
+    "en": "Real Time Governance",
+    "te": "రియల్ టైమ్ గవర్నెన్స్",
+    "hi": "रियल टाइम गवर्नेंस"
+   },
+   "words": {
+    "latin": "real time governance|\\brtgs?\\b",
+    "local": "రియల్ టైమ్|ఆర్టీజీ|रियल टाइम"
+   }
+  },
+  {
+   "id": "LAE",
+   "department": "LAE",
+   "lines": [
+    "DEMAND XX"
+   ],
+   "official": "Labour and Employment",
+   "name": {
+    "en": "labour welfare",
+    "te": "కార్మిక సంక్షేమం",
+    "hi": "श्रमिक कल्याण"
+   },
+   "words": {
+    "latin": "labou?r\\b|workers?\\b|factories department|karmik\\w*",
+    "local": "కార్మిక|శ్రామిక|श्रम |श्रमिक|मज़?दूर"
+   }
+  },
+  {
+   "id": "LAW",
+   "department": "LAW",
+   "lines": [
+    "DEMAND III"
+   ],
+   "official": "Administration of Justice",
+   "name": {
+    "en": "courts and law",
+    "te": "న్యాయ వ్యవస్థ",
+    "hi": "न्याय व्यवस्था"
+   },
+   "words": {
+    "latin": "courts?\\b|law department|judiciary|justice\\b",
+    "local": "న్యాయ|కోర్టు|न्याय|अदालत"
+   }
+  },
+  {
+   "id": "LEG",
+   "department": "LEG",
+   "lines": [
+    "DEMAND I"
+   ],
+   "official": "State Legislature",
+   "name": {
+    "en": "the state legislature",
+    "te": "శాసనసభ, మండలి",
+    "hi": "राज्य विधानमंडल"
+   },
+   "words": {
+    "latin": "legislature|assembly\\b|council\\b",
+    "local": "శాసనసభ|అసెంబ్లీ|విధాన మండలి|विधान ?सभा|विधानमंडल"
+   }
+  },
+  {
+   "id": "HOM",
+   "department": "HOM",
+   "lines": [
+    "DEMAND X"
+   ],
+   "official": "Home Administration",
+   "name": {
+    "en": "home (police and fire services)",
+    "te": "హోం శాఖ (పోలీసు, అగ్నిమాపక)",
+    "hi": "गृह (पुलिस और अग्निशमन)"
+   },
+   "words": {
+    "latin": "police\\b|home department|fire service|prisons?\\b",
+    "local": "పోలీసు|హోం శాఖ|అగ్నిమాపక|पुलिस|गृह विभाग"
+   }
+  },
+  {
+   "id": "TRB",
+   "department": "TRB",
+   "lines": [
+    "DEMAND VIII",
+    "DEMAND XI"
+   ],
+   "official": "Transport; Roads and Buildings",
+   "name": {
+    "en": "transport, roads and buildings",
+    "te": "రవాణా, రోడ్లు భవనాలు",
+    "hi": "परिवहन, सड़क और भवन"
+   },
+   "words": {
+    "latin": "transport\\b|roads and buildings|state roads?|highways?\\b|apsrtc|\\brtc\\b|roads?\\b|rodl\\w+|sadak\\w*",
+    "local": "రవాణా|రోడ్లు|రోడ్ల|రహదారు|ఆర్టీసీ|परिवहन|सड़क|राजमार्ग"
+   }
+  },
+  {
+   "id": "EFS",
+   "department": "EFS",
+   "lines": [
+    "DEMAND XXIX"
+   ],
+   "official": "Forest, Science, Technology and Environment",
+   "name": {
+    "en": "forests and environment",
+    "te": "అడవులు, పర్యావరణం",
+    "hi": "वन और पर्यावरण"
+   },
+   "words": {
+    "latin": "forests?\\b|environment\\b|pollution control|adavi",
+    "local": "అటవీ|అడవు|పర్యావరణ|वन विभाग|पर्यावरण|जंगल"
+   }
+  },
+  {
+   "id": "WDC",
+   "department": "WDC",
+   "lines": [
+    "DEMAND XXV"
+   ],
+   "official": "Women, Child and Disabled Welfare",
+   "name": {
+    "en": "women, children, disabled and senior citizens",
+    "te": "మహిళలు, పిల్లలు, దివ్యాంగులు, వృద్ధులు",
+    "hi": "महिला, बाल, दिव्यांग और वरिष्ठ नागरिक"
+   },
+   "words": {
+    "latin": "wom[ae]n\\b|child(?:ren)? welfare|anganwadis?|disab(?:led|ility)|senior citizens?|mahila\\w*",
+    "local": "మహిళ|శిశు|అంగన్|దివ్యాంగ|వికలాంగ|महिला|आंगनवाड़ी|दिव्यांग|बाल विकास"
+   }
+  },
+  {
+   "id": "YTC",
+   "department": "YTC",
+   "lines": [
+    "DEMAND XV",
+    "DEMAND XXXVII"
+   ],
+   "official": "Sports and Youth Services; Tourism, Art and Culture",
+   "name": {
+    "en": "youth, sports, tourism and culture",
+    "te": "యువజన, క్రీడలు, పర్యాటకం, సంస్కృతి",
+    "hi": "युवा, खेल, पर्यटन और संस्कृति"
+   },
+   "words": {
+    "latin": "sports?\\b|youth\\b|tourism\\b|culture\\b|kreedal\\w*|khel\\b",
+    "local": "క్రీడ|యువజన|పర్యాటక|సంస్కృతి|खेल|युवा|पर्यटन|संस्कृति"
+   }
+  },
+  {
+   "id": "REV",
+   "department": "REV",
+   "lines": [
+    "DEMAND V"
+   ],
+   "official": "Revenue, Registration and Relief",
+   "name": {
+    "en": "revenue, registration and relief",
+    "te": "రెవెన్యూ, రిజిస్ట్రేషన్, విపత్తు సహాయం",
+    "hi": "राजस्व, पंजीकरण और राहत"
+   },
+   "words": {
+    "latin": "revenue department|land (?:records|administration|department)|disaster relief|registration department",
+    "local": "రెవెన్యూ శాఖ|భూ పరిపాలన|విపత్తు|राजस्व विभाग|भूमि प्रशासन|आपदा"
+   }
+  },
+  {
+   "id": "PLG",
+   "department": "PLG",
+   "lines": [
+    "PLANNING, SECRETARIAT"
+   ],
+   "official": "Planning, Secretariat",
+   "name": {
+    "en": "planning",
+    "te": "ప్రణాళిక శాఖ",
+    "hi": "योजना विभाग"
+   },
+   "words": {
+    "latin": "planning department",
+    "local": "ప్రణాళిక శాఖ|योजना विभाग"
+   }
+  },
+  {
+   "id": "PBE",
+   "department": "PBE",
+   "lines": [
+    "DEMAND XL"
+   ],
+   "official": "Public Enterprises",
+   "name": {
+    "en": "the Public Enterprises department",
+    "te": "ప్రభుత్వ రంగ సంస్థల శాఖ",
+    "hi": "सार्वजनिक उद्यम विभाग"
+   },
+   "words": {
+    "latin": "public enterprises?|state (?:owned )?corporations?",
+    "local": "ప్రభుత్వ రంగ సంస్థ|सार्वजनिक उद्यम"
+   }
+  },
+  {
+   "id": "GAD",
+   "department": "GAD",
+   "lines": [
+    "DEMAND IV"
+   ],
+   "official": "General Administration and Elections",
+   "name": {
+    "en": "general administration",
+    "te": "సాధారణ పరిపాలన",
+    "hi": "सामान्य प्रशासन"
+   },
+   "words": {
+    "latin": "general administration|appsc\\b|anti.?corruption bureau",
+    "local": "సాధారణ పరిపాలన|ఏపీపీఎస్సీ|सामान्य प्रशासन"
+   }
+  },
+  {
+   "id": "FIN",
+   "department": "FIN",
+   "lines": [
+    "DEMAND IX"
+   ],
+   "official": "Fiscal Administration, Planning, Surveys and Statistics",
+   "name": {
+    "en": "finance, planning and debt payments",
+    "te": "ఆర్థిక శాఖ, ప్రణాళిక, అప్పుల చెల్లింపులు",
+    "hi": "वित्त, योजना और कर्ज़ भुगतान"
+   },
+   "words": {
+    "latin": "finance department|treasury|treasuries",
+    "local": "ఆర్థిక శాఖ|ట్రెజరీ|वित्त विभाग|कोषागार"
+   }
+  },
+  {
+   "id": "deficit",
+   "department": "FIN",
+   "lines": [
+    "Fiscal Deficit"
+   ],
+   "official": "Fiscal Deficit",
+   "name": {
+    "en": "the fiscal deficit",
+    "te": "ద్రవ్య లోటు",
+    "hi": "राजकोषीय घाटा"
+   },
+   "words": {
+    "latin": "fiscal deficit",
+    "local": "ద్రవ్య లోటు|ఆర్థిక లోటు|राजकोषीय घाट"
+   }
+  },
+  {
+   "id": "revenueDeficit",
+   "department": "FIN",
+   "lines": [
+    "Revenue Deficit"
+   ],
+   "official": "Revenue Deficit",
+   "name": {
+    "en": "the revenue deficit",
+    "te": "రెవెన్యూ లోటు",
+    "hi": "राजस्व घाटा"
+   },
+   "words": {
+    "latin": "revenue deficit",
+    "local": "రెవెన్యూ లోటు|राजस्व घाट"
+   }
+  },
+  {
+   "id": "income",
+   "department": "FIN",
+   "lines": [
+    "Revenue Receipts"
+   ],
+   "official": "Revenue Receipts",
+   "name": {
+    "en": "the state's income (revenue receipts)",
+    "te": "రాష్ట్ర ఆదాయం",
+    "hi": "राज्य की आय"
+   },
+   "words": {
+    "latin": "revenue receipts|state(?:\\'s)? (?:income|revenue)|tax (?:income|collection)",
+    "local": "రాష్ట్ర ఆదాయ|రెవెన్యూ రాబడి|राज्य की आय|राजस्व प्राप्ति"
+   }
+  },
+  {
+   "id": "state",
+   "department": "FIN",
+   "lines": [
+    "Total Expenditure"
+   ],
+   "official": "Total Expenditure",
+   "name": {
+    "en": "all departments together",
+    "te": "అన్ని శాఖల పనులు",
+    "hi": "सभी विभागों को मिलाकर"
+   },
+   "words": {
+    "latin": "(?:state|ap|andhra pradesh|andhra|rashtra|government)(?:\\'s)? (?:government )?(?:budget|spending|expenditure|funds?)|(?:budget|spending) (?:of|for|in) (?:the |our )?(?:whole |entire )?(?:state|andhra|ap\\b)|(?:whole|entire|total) (?:state|budget)|did (?:andhra pradesh|the state|the government|ap) spend",
+    "local": "రాష్ట్ర (?:ప్రభుత్వ )?(?:బడ్జెట్|ఖర్చు|నిధు)|రాష్ట్రం (?:మొత్తం|ఎంత)|ప్రభుత్వం ఎంత|राज्य (?:सरकार )?(?:का|के|ने) ?(?:कुल )?(?:बजट|खर्च)|राज्य सरकार ने|पूरे राज्य"
+   }
+  }
+ ]
+}

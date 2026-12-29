@@ -38,6 +38,9 @@ Version 2 is committed and deployed to +91 79658 65447 (30 December). Call it fo
 
 ## 4. Knowledge base: things to decide or check
 
+- **Allow CAG's file server?** Its audit PDFs are on `d1jmc0u14z2tmp.cloudfront.net`, linked from cag.gov.in. The PRD allows only `.gov.in` and `.nic.in`. Without them we cannot explain single audit findings.
+- **Have someone read** the new Telugu and Hindi: `lib/answer/citizenWords.js`, `lib/reports/viewWords.js`, `data/terms.json`, `data/needs.json`, `data/explanations.json`, `data/budget_lines.json`, and `reportsTitle` to `whichOffice` in `src/lib/copy.ts`.
+- **Write explanations for more reports** (spends credit, 1 or 2 AI calls each): `npm run explain -- --count` shows how many wait, `npm run explain -- 10` does ten.
 - **Approve or reject the 8 scanned papers**: `npm run review`, read each against its PDF. Until then they are not used.
 - **Allow official sites outside `.gov.in`?** The two power companies, Transport, APIIC and Social Welfare publish useful papers, but the PRD rules them out.
 - **Turn on search by meaning** (about ₹1 of credit, once): `npm run embed`. Not run yet.

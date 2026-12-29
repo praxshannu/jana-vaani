@@ -52,11 +52,26 @@ export interface NextStep {
 // Sent back with the next question, so a place or matter named earlier still counts.
 export type Memory = Record<string, string | null>;
 
+export interface ReportFigure {
+  label: string;
+  stage: string;
+  stageLabel: string;
+  year: string;
+  crore: number;
+  until: string | null;
+  page: number;
+  url: string;
+}
+
 export interface Decision {
   mode: 'answer' | 'route' | 'clarify' | 'answer_and_route';
   departmentCode: string | null;
   secondary: string[];
   nextSteps: NextStep[];
+  // Figures of public money, each with its stage: planned, revised, really spent, released or paid.
+  figures?: ReportFigure[];
+  uncertainty?: string[];
+  evidence?: { type: string; id: string | null; page: number | null }[];
   memory: Memory;
 }
 
@@ -89,6 +104,9 @@ export interface ChatMessage {
   office?: OfficeItem | null;
   shareText?: string | null;
   nextSteps?: NextStep[];
+  figures?: ReportFigure[];
+  uncertainty?: string[];
+  reportId?: string | null;
   greeting?: boolean;
   // Set on a failed reply: the question to send again.
   retry?: string;
@@ -97,6 +115,11 @@ export interface ChatMessage {
 // The same fixed sentences the backend says (shared/sentences.json).
 export const FIXED_GREETING: Record<AppLanguage, string> = sentences.greeting;
 export const FIXED_ERROR: Record<AppLanguage, string> = sentences.error;
+
+// "₹19,306.04 crore", exactly as the report has it.
+const CRORE: Record<AppLanguage, string> = { te: 'కోట్లు', tenglish: 'కోట్లు', en: 'crore', hi: 'करोड़' };
+export const formatCrore = (crore: number, language: AppLanguage) =>
+  `${crore < 0 ? '-' : ''}₹${Math.abs(crore).toLocaleString('en-IN', { maximumFractionDigits: 2 })} ${CRORE[language]}`;
 
 /**
  * Formats an exact integer using Indian digit grouping (e.g. 500000 -> ₹5,00,000).
@@ -139,7 +162,7 @@ export function withoutExchange(messages: ChatMessage[], replyId: number): ChatM
 }
 
 // Safari before 16 has no AbortSignal.timeout.
-function giveUpAfter(ms: number): AbortSignal {
+export function giveUpAfter(ms: number): AbortSignal {
   if (AbortSignal.timeout) return AbortSignal.timeout(ms);
   const controller = new AbortController();
   setTimeout(() => controller.abort(), ms);

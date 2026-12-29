@@ -1,0 +1,132 @@
+{
+ "note": "What single reports say, in three languages. Used only while every quote is on the page, every figure is on a quoted page and the version is the same (lib/reports/view.js). Have someone read the Telugu and Hindi.",
+ "reports": {
+  "file-2eb1f0138c": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "The per capita income of Andhra Pradesh for 2024-25 is estimated at ₹2,68,653, higher than the national average of ₹2,00,162"
+   ],
+   "en": [
+    "Income in the state, divided by the number of people, is estimated at ₹2,68,653 for 2024-25. The figure for India is ₹2,00,162. This is an average, so it does not mean each person got that much."
+   ],
+   "te": [
+    "2024-25లో రాష్ట్ర తలసరి ఆదాయం ₹2,68,653 అని అంచనా. దేశ సగటు ₹2,00,162. ఇది సగటు మాత్రమే, ప్రతి ఒక్కరికీ అంత వచ్చిందని కాదు."
+   ],
+   "hi": [
+    "2024-25 में राज्य की प्रति व्यक्ति आय ₹2,68,653 रहने का अनुमान है। देश का औसत ₹2,00,162 है। यह औसत है, इसका मतलब यह नहीं कि हर व्यक्ति को इतना मिला।"
+   ]
+  },
+  "file-8927892c97": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "Tax Revenue , 38p",
+    "Interest & Principal Repayment, 18p Welfare, 17p Education, 11p"
+   ],
+   "en": [
+    "Of each rupee the state gets, 38 paise comes from its own taxes and 30 paise from loans and other liabilities. Of each rupee it plans to use, 18 paise goes to pay back loans and interest, 17 paise to welfare and 11 paise to education."
+   ],
+   "te": [
+    "రాష్ట్రానికి వచ్చే ప్రతి రూపాయిలో 38 పైసలు సొంత పన్నుల నుండి, 30 పైసలు అప్పులు, ఇతర బాధ్యతల నుండి వస్తాయి. వాడాలనుకున్న ప్రతి రూపాయిలో 18 పైసలు అప్పు, వడ్డీ చెల్లింపులకు, 17 పైసలు సంక్షేమానికి, 11 పైసలు విద్యకు."
+   ],
+   "hi": [
+    "राज्य को मिलने वाले हर रुपये में 38 पैसे अपने करों से और 30 पैसे कर्ज़ व अन्य देनदारियों से आते हैं। खर्च की योजना के हर रुपये में 18 पैसे कर्ज़ और ब्याज चुकाने में, 17 पैसे कल्याण में और 11 पैसे शिक्षा में जाते हैं।"
+   ]
+  },
+  "file-e1b96e3b98": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "CPI inflation increased to 7.2%, remaining above the national average of 6.1%, driven primarily by rising food prices",
+    "Reservoir storage stood at 451.1 TMC (38.8% of capacity) as of 7 December 2026, compared to 727.4 TMC (62.6% of capacity) a year earlier"
+   ],
+   "en": [
+    "Prices in the state were 7.2% higher than a year before, mainly because food cost more. For India the figure is 6.1%.",
+    "Reservoirs were 38.8% full on 7 December 2026. A year earlier they were 62.6% full, so water for crops may be short."
+   ],
+   "te": [
+    "ఏడాది క్రితంతో పోలిస్తే రాష్ట్రంలో ధరలు 7.2% పెరిగాయి, ముఖ్యంగా ఆహారం ధర పెరగడం వల్ల. దేశంలో ఇది 6.1%.",
+    "2026 డిసెంబర్ 7న జలాశయాలు 38.8% నిండి ఉన్నాయి. ఏడాది క్రితం 62.6% నిండి ఉన్నాయి, కాబట్టి పంటలకు నీరు తక్కువ కావచ్చు."
+   ],
+   "hi": [
+    "एक साल पहले के मुकाबले राज्य में दाम 7.2% बढ़े, मुख्य रूप से खाने की चीज़ें महँगी होने से। देश में यह 6.1% है।",
+    "7 दिसंबर 2026 को जलाशय 38.8% भरे थे। एक साल पहले 62.6% भरे थे, इसलिए फसलों के लिए पानी कम पड़ सकता है।"
+   ]
+  },
+  "page-b334fceb18": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "Chapter-II contains significant audit observations made during Performance Audit on ‘Solid Waste Management’",
+    "discussions have not taken place due to absence of separate standing committee for local government institutions"
+   ],
+   "en": [
+    "It covers how village and town bodies work, and how garbage is managed. It also says earlier reports on local bodies were not discussed in the legislature, because there was no separate committee for them."
+   ],
+   "te": [
+    "గ్రామ, పట్టణ సంస్థలు ఎలా పనిచేస్తాయో, చెత్త నిర్వహణ ఎలా ఉందో ఇది చూసింది. స్థానిక సంస్థల పాత రిపోర్టులపై ప్రత్యేక కమిటీ లేనందున శాసనసభలో చర్చ జరగలేదని కూడా చెబుతోంది."
+   ],
+   "hi": [
+    "इसमें गाँव और शहर की संस्थाओं के काम और कचरा प्रबंधन की जाँच है। यह भी लिखा है कि स्थानीय संस्थाओं की पुरानी रिपोर्टों पर विधानमंडल में चर्चा नहीं हुई, क्योंकि उनके लिए अलग समिति नहीं थी।"
+   ]
+  },
+  "page-945701438d": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "Performance Audit on Welfare of Building and other Construction Workers",
+    "Compliance Audit on the Scheme Mana Badi Nadu Nedu Phase-I"
+   ],
+   "en": [
+    "It covers the welfare of construction workers, the school repair scheme Mana Badi Nadu Nedu, the nutrition scheme Sampoorna Poshana, and the industrial infrastructure corporation."
+   ],
+   "te": [
+    "భవన నిర్మాణ కార్మికుల సంక్షేమం, బడుల మరమ్మతు పథకం మన బడి నాడు నేడు, పోషకాహార పథకం సంపూర్ణ పోషణ, పారిశ్రామిక మౌలిక వసతుల సంస్థ గురించి ఇది చూసింది."
+   ],
+   "hi": [
+    "इसमें निर्माण मज़दूरों के कल्याण, स्कूल मरम्मत योजना मन बडि नाडु नेडु, पोषण योजना संपूर्ण पोषण और औद्योगिक ढाँचा निगम की जाँच है।"
+   ]
+  },
+  "page-686f638871": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "drinking water supply to a population of 28.50 lakh in 540 villages",
+    "create an ultimate irrigation potential of 2.91 lakh hectare"
+   ],
+   "en": [
+    "The Polavaram project is planned to water 2.91 lakh hectares of land and to give drinking water to 28.50 lakh people in 540 villages. These are what the project is meant to do, not what is finished."
+   ],
+   "te": [
+    "పోలవరం ప్రాజెక్టుతో 2.91 లక్షల హెక్టార్లకు సాగునీరు, 540 గ్రామాల్లో 28.50 లక్షల మందికి తాగునీరు ఇవ్వాలనేది ప్రణాళిక. ఇవి ప్రాజెక్టు లక్ష్యాలు, పూర్తయిన పనులు కాదు."
+   ],
+   "hi": [
+    "पोलावरम परियोजना से 2.91 लाख हेक्टेयर में सिंचाई और 540 गाँवों के 28.50 लाख लोगों को पीने का पानी देने की योजना है। ये परियोजना के लक्ष्य हैं, पूरे हुए काम नहीं।"
+   ]
+  },
+  "page-ef3d7e297f": {
+   "version": 1,
+   "by": "written by hand, checked by code",
+   "on": "2026-12-30",
+   "quotes": [
+    "taken up to assess adequacy of funding, health infrastructure, human resources, availability of drugs and equipment"
+   ],
+   "en": [
+    "It checks whether government hospitals had enough money, buildings, staff, medicines and equipment."
+   ],
+   "te": [
+    "ప్రభుత్వ ఆసుపత్రులకు తగినంత డబ్బు, భవనాలు, సిబ్బంది, మందులు, పరికరాలు ఉన్నాయా అని ఇది చూసింది."
+   ],
+   "hi": [
+    "इसमें जाँचा गया कि सरकारी अस्पतालों में पैसा, भवन, कर्मचारी, दवाएँ और उपकरण पर्याप्त थे या नहीं।"
+   ]
+  }
+ }
+}

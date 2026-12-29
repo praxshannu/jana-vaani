@@ -1,0 +1,300 @@
+# Finance Department & Planning Department: budget volume, 2025-26
+
+- Source: https://apfinance.gov.in/...Bud@et25-26/documents/Volume-III-5.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Finance Department & Planning Department: budget volume, 2025-26, page 6
+
+IX DEMAND
+FISCAL ADMINISTRATION, PLANNING SURVEYS AND STATISTICS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+, FINANCE, SECRETARIAT
+Revenue
+2048 Appropriation for Reduction
+or Avoidance of Debt
+.. 500,00.00 100,00.00 500,00.00
+2049 Interest Payments 29433,47.66 28754,78.51 30896,22.50 34998,58.62
+- 2052 Secretariat - General
+Services
+4026,05.40 4028,90.72 3610,65.29 4008,75.88
+2070 Other Administrative
+Services
+2071 Pensions and other
+Retirement Benefits
+26187,25.51 29045,14.91 27611,53.47 28210,54.92
+2075 Miscellaneous General
+Services
+2.50 4.00 .. ..
+2235 Social Security and Welfare 1,90.00 2,20.00 2,00.00 2,20.00
+Gross Revenue 59648,71.07 62331,08.14 62220,41.26 67720,09.42
+Charged 29445,48.82 28913,77.34 30749,84.15 34970,21.59
+Voted 30203,22.25 33417,30.80 31470,57.11 32749,87.83
+- Deduct - Recoveries -4654,66.69 -7623,50.92 -7935,58.06 -6786,30.00
+Net Revenue 54994,04.38 54707,57.22 54284,83.20 60933,79.42
+Charged 29444,81.53 28913,30.34 30749,37.15 34969,74.59
+Voted 25549,22.85 25794,26.88 23535,46.05 25964,04.83
+Capital
+4070 Capital Outlay on Other
+Administrative Services
+.. 0.02 0.04 ..
+6003 Internal Debt of the State
+Government
+15664,87.49 23479,46.64 23717,27.61 22780,18.40
+6004 Loans and Advances from
+the Central Government
+1381,11.23 1019,51.63 1472,44.97 1649,98.29
+7610 Loans to Government
+Servants etc.
+9,05.68 97,15.00 39,92.20 158,15.00
+Total Capital 17055,04.40 24596,13.29 25229,64.82 24588,31.69
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+36144,71.99
+59400,38.28
+2025-26
+2025-26
+1
+
+## Finance Department & Planning Department: budget volume, 2025-26, page 7
+
+IX DEMAND
+FISCAL ADMINISTRATION, PLANNING SURVEYS AND STATISTICS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Charged 17045,98.72 24498,98.27 25189,72.58 24430,16.69
+Voted 9,05.68 97,15.02 39,92.24 158,15.00
+Gross Total FINANCE,
+SECRETARIAT
+76703,75.47 86927,21.43 87450,06.08 92308,41.11
+Charged 46491,47.54 53412,75.61 55939,56.73 59400,38.28
+Voted 30212,27.93 33514,45.82 31510,49.35 32908,02.83
+- Deduct - Recoveries -4654,66.69 -7623,50.92 -7935,58.06 -6786,30.00
+, Net Total FINANCE,
+SECRETARIAT
+72049,08.78 79303,70.51 79514,48.02 85522,11.11
+Charged 46490,80.25 53412,28.61 55939,09.73 59399,91.28
+Voted 25558,28.53 25891,41.90 23575,38.29 26122,19.83
+TREASURIES AND
+ACCOUNTS DEPARTMENT
+Revenue
+2054 Treasury and Accounts
+Administration
+196,88.83 232,40.91 206,74.96 221,29.91
+2059 Public Works 15.20 20.00 20.00 20.00
+Gross Revenue 197,04.03 232,60.91 206,94.96 221,49.91
+- Deduct - Recoveries -2.62 .. .. ..
+Net Revenue 197,01.41 232,60.91 206,94.96 221,49.91
+Capital
+g 4059 Capital Outlay on Public
+Works
+25,46.98 97,96.19 32,00.00 97,96.19
+Gross Total TREASURIES
+AND ACCOUNTS
+DEPARTMENT
+222,51.01 330,57.10 238,94.96 319,46.10
+- Deduct - Recoveries -2.62 .. .. ..
+Net Total TREASURIES
+AND ACCOUNTS
+DEPARTMENT
+222,48.39 330,57.10 238,94.96 319,46.10
+STATE AUDIT
+DEPARTMENT
+Revenue
+2054 Treasury and Accounts
+Administration
+112,41.82 125,80.81 123,81.55 128,72.39
+Total STATE AUDIT
+DEPARTMENT
+112,41.82 125,80.81 123,81.55 128,72.39
+LIFE INSURANCE
+DEPARTMENT
+2
+
+## Finance Department & Planning Department: budget volume, 2025-26, page 8
+
+IX DEMAND
+FISCAL ADMINISTRATION, PLANNING SURVEYS AND STATISTICS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Revenue
+2235 Social Security and Welfare 20,33.51 24,42.15 22,57.91 22,23.18
+Gross Revenue 20,33.51 24,42.15 22,57.91 22,23.18
+- Deduct - Recoveries -20,33.51 -24,42.15 -22,57.91 -22,23.18
+Net Revenue .. .. .. ..
+Gross Total LIFE
+INSURANCE DEPARTMENT
+20,33.51 24,42.15 22,57.91 22,23.18
+- Deduct - Recoveries -20,33.51 -24,42.15 -22,57.91 -22,23.18
+Net Total LIFE
+INSURANCE DEPARTMENT
+PAY AND ACCOUNTS
+OFFICER
+Revenue
+2054 Treasury and Accounts
+Administration
+14,78.18 18,09.89 15,93.92 15,98.09
+Total PAY AND ACCOUNTS
+OFFICER
+14,78.18 18,09.89 15,93.92 15,98.09
+WORKS ACCOUNTS
+DIRECTORATE
+Revenue
+2054 Treasury and Accounts
+Administration
+46,50.90 53,20.82 49,57.11 49,87.11
+Total WORKS ACCOUNTS
+DIRECTORATE
+46,50.90 53,20.82 49,57.11 49,87.11
+q q |
+z
+ANDHRA PRADESH STATE
+DIRECTORATE OF
+REVENUE INTELLIGENCE
+Revenue
+2040 Taxes on Sales, Trade etc. 5,79.80 7,60.80 4,84.29 4,73.67
+q
+q |
+z
+Total ANDHRA PRADESH
+STATE DIRECTORATE OF
+REVENUE INTELLIGENCE
+5,79.80 7,60.80 4,84.29 4,73.67
+, PLANNING, SECRETARIAT
+Revenue
+- 2052 Secretariat - General
+Services
+10,20.60 10,08.14 9,52.12 9,74.74
+- 3451 Secretariat - Economic
+Services
+206,02.78 350,71.15 234,42.14 297,14.87
+3475 Other General Economic
+Services
+.. .. .. 26,00.00
+3
+
+## Finance Department & Planning Department: budget volume, 2025-26, page 9
+
+IX DEMAND
+FISCAL ADMINISTRATION, PLANNING SURVEYS AND STATISTICS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Gross Revenue 216,23.38 360,79.29 243,94.26 332,89.61
+- Deduct - Recoveries -113,76.88 .. .. ..
+Net Revenue 102,46.50 360,79.29 243,94.26 332,89.61
+Capital
+5475 Capital Outlay on Other
+General Economic Services
+1902,13.13 404,25.19 264,04.01 2240,73.78
+Gross Capital 1902,13.13 404,25.19 264,04.01 2240,73.78
+- Deduct - Recoveries -1.06 .. .. ..
+Net Capital 1902,12.07 404,25.19 264,04.01 2240,73.78
+Gross Total PLANNING,
+SECRETARIAT
+2118,36.51 765,04.48 507,98.27 2573,63.39
+- Deduct - Recoveries -113,77.94 .. .. ..
+Net Total PLANNING,
+SECRETARIAT
+2004,58.57 765,04.48 507,98.27 2573,63.39
+ECONOMICS AND
+STATISTICS DEPARTMENT
+Revenue
+- 3451 Secretariat - Economic
+Services
+15,60.41 17,60.29 16,44.45 15,29.24
+3454 Census Surveys and
+Statistics
+98,20.12 116,36.14 109,50.52 106,75.99
+Total Revenue 113,80.53 133,96.43 125,94.97 122,05.23
+Total ECONOMICS AND
+STATISTICS DEPARTMENT
+113,80.53 133,96.43 125,94.97 122,05.23
+Gross Revenue DEMAND IX 60375,63.22 63287,59.24 63014,00.23 68618,08.61
+Charged 29445,48.82 28913,77.34 30749,84.15 34970,21.59
+Voted 30930,14.40 34373,81.90 32264,16.08 33647,87.02
+- Deduct - Recoveries -4788,79.70 -7647,93.07 -7958,15.97 -6808,53.18
+Net Revenue DEMAND IX 55586,83.52 55639,66.17 55055,84.26 61809,55.43
+Charged 29444,81.53 28913,30.34 30749,37.15 34969,74.59
+Voted 26142,01.99 26726,35.83 24306,47.11 26839,80.84
+Gross Capital DEMAND IX 18982,64.51 25098,34.67 25525,68.83 26927,01.66
+Charged 17045,98.72 24498,98.27 25189,72.58 24430,16.69
+4
+
+## Finance Department & Planning Department: budget volume, 2025-26, page 10
+
+IX DEMAND
+FISCAL ADMINISTRATION, PLANNING SURVEYS AND STATISTICS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Voted 1936,65.79 599,36.40 335,96.25 2496,84.97
+- Deduct - Recoveries -1.06 .. .. ..
+Net Capital DEMAND IX 18982,63.45 25098,34.67 25525,68.83 26927,01.66
+Charged 17045,98.72 24498,98.27 25189,72.58 24430,16.69
+Voted 1936,64.73 599,36.40 335,96.25 2496,84.97
+Gross Total DEMAND IX 79358,27.73 88385,93.91 88539,69.06 95545,10.27
+Charged 46491,47.54 53412,75.61 55939,56.73 59400,38.28
+Voted 32866,80.19 34973,18.30 32600,12.33 36144,71.99
+- Deduct - Recoveries -4788,80.76 -7647,93.07 -7958,15.97 -6808,53.18
+Net Total DEMAND IX 74569,46.97 80738,00.84 80581,53.09 88736,57.09
+Charged 46490,80.25 53412,28.61 55939,09.73 59399,91.28
+Voted 28078,66.72 27325,72.23 24642,43.36 29336,65.81
+5

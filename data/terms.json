@@ -1,0 +1,392 @@
+{
+ "note": "Words from government reports, explained simply. Written by hand: have someone read the Telugu and Hindi. \"official\" finds the government's own definition in the Budget in Brief, which is then shown as the source. \"senses\" are other meanings, chosen by the words around the term.",
+ "terms": [
+  {
+   "id": "sanctioned",
+   "words": {
+    "latin": "sanction(?:ed|s)?|manjuru?|manjoor\\w*",
+    "local": "మంజూరు|శాంక్షన్|मंज़?ूर|स्वीकृत|सैंक्शन"
+   },
+   "name": {
+    "en": "sanctioned",
+    "te": "మంజూరు",
+    "hi": "स्वीकृत (मंज़ूर)"
+   },
+   "meaning": {
+    "en": "\"Sanctioned\" means approved. The office has agreed to an amount or a work. For example, a sanctioned road budget does not mean the money was paid or the road is finished. Ask separately what was released and what was spent.",
+    "te": "\"మంజూరు\" అంటే ఆమోదించారు అని అర్థం. ఒక పనికి లేదా మొత్తానికి కార్యాలయం ఒప్పుకుంది. ఉదాహరణకు, రోడ్డుకు డబ్బు మంజూరైందంటే ఆ డబ్బు చెల్లించారని గానీ, రోడ్డు పూర్తయిందని గానీ కాదు. ఎంత విడుదలైంది, ఎంత ఖర్చయింది అని విడిగా అడగాలి.",
+    "hi": "\"स्वीकृत\" का मतलब है मंज़ूरी मिली। कार्यालय ने किसी काम या राशि के लिए हाँ कही है। उदाहरण: सड़क का पैसा स्वीकृत होने का मतलब यह नहीं कि पैसा दे दिया गया या सड़क बन गई। कितना जारी हुआ और कितना खर्च हुआ, यह अलग से पूछें।"
+   },
+   "senses": [
+    {
+     "words": {
+      "latin": "posts?\\b|strength|staff|vacanc",
+      "local": "పోస్టు|సిబ్బంది|पद |कर्मचारी"
+     },
+     "en": "Here \"sanctioned\" is about posts: it is the number of jobs the government has approved for an office. Some of those posts may be empty.",
+     "te": "ఇక్కడ \"మంజూరు\" అంటే ఆ కార్యాలయానికి ప్రభుత్వం ఆమోదించిన ఉద్యోగాల సంఖ్య. వాటిలో కొన్ని ఖాళీగా ఉండవచ్చు.",
+     "hi": "यहाँ \"स्वीकृत\" पदों के बारे में है: सरकार ने उस कार्यालय के लिए जितनी नौकरियाँ मंज़ूर की हैं। उनमें से कुछ खाली हो सकती हैं।"
+    }
+   ]
+  },
+  {
+   "id": "allocation",
+   "words": {
+    "latin": "allocat(?:ion|ed)|budget allocation|ketayimpu",
+    "local": "కేటాయింపు|కేటాయించ|आवंटन|आवंटित"
+   },
+   "name": {
+    "en": "allocation",
+    "te": "కేటాయింపు",
+    "hi": "आवंटन"
+   },
+   "meaning": {
+    "en": "An allocation is money set aside in a budget for a purpose. For example, if ₹100 is allocated, that does not show that ₹100 was spent. Spending is known only from the accounts.",
+    "te": "కేటాయింపు అంటే ఒక పని కోసం బడ్జెట్‌లో పక్కన పెట్టిన డబ్బు. ఉదాహరణకు, ₹100 కేటాయించారంటే ₹100 ఖర్చు చేశారని కాదు. ఖర్చు ఎంతో లెక్కల్లో మాత్రమే తెలుస్తుంది.",
+    "hi": "आवंटन यानी बजट में किसी काम के लिए अलग रखा गया पैसा। उदाहरण: ₹100 आवंटित होने का मतलब यह नहीं कि ₹100 खर्च हो गए। खर्च सिर्फ़ लेखों से पता चलता है।"
+   }
+  },
+  {
+   "id": "release",
+   "words": {
+    "latin": "funds? releas\\w+|releas(?:e|ed)(?: of funds)?|vidudala",
+    "local": "విడుదల|जारी (?:राशि|करना)|निधि जारी"
+   },
+   "name": {
+    "en": "release of funds",
+    "te": "నిధుల విడుదల",
+    "hi": "निधि जारी होना"
+   },
+   "meaning": {
+    "en": "A release is when money moves from the treasury to the office that will use it. It comes after approval and before spending. Released money may still be unspent.",
+    "te": "నిధుల విడుదల అంటే ఖజానా నుండి పని చేసే కార్యాలయానికి డబ్బు వెళ్ళడం. ఇది మంజూరు తర్వాత, ఖర్చుకు ముందు జరుగుతుంది. విడుదలైన డబ్బు ఇంకా ఖర్చు కాకపోవచ్చు.",
+    "hi": "निधि जारी होना यानी खज़ाने से पैसा उस कार्यालय तक पहुँचना जो काम करेगा। यह मंज़ूरी के बाद और खर्च से पहले होता है। जारी पैसा अभी बिना खर्च हुए भी हो सकता है।"
+   }
+  },
+  {
+   "id": "expenditure",
+   "words": {
+    "latin": "actual expenditure|expenditures?\\b|actuals?\\b",
+    "local": "వాస్తవ ఖర్చు|వ్యయం|वास्तविक व्यय|व्यय"
+   },
+   "name": {
+    "en": "expenditure",
+    "te": "వ్యయం (ఖర్చు)",
+    "hi": "व्यय (खर्च)"
+   },
+   "meaning": {
+    "en": "Expenditure is money really spent, as written in the accounts. \"Accounts\" or \"Actuals\" in a budget table is this figure. It comes out more than a year later, so last year usually has only an estimate.",
+    "te": "వ్యయం అంటే నిజంగా ఖర్చు చేసిన డబ్బు, లెక్కల్లో రాసినది. బడ్జెట్ పట్టికలో \"Accounts\" లేదా \"Actuals\" అంటే ఇదే. ఇది ఏడాది తర్వాతే వస్తుంది, కాబట్టి గత సంవత్సరానికి సాధారణంగా అంచనా మాత్రమే ఉంటుంది.",
+    "hi": "व्यय यानी सच में खर्च हुआ पैसा, जो लेखों में लिखा है। बजट की तालिका में \"Accounts\" या \"Actuals\" यही है। यह एक साल से ज़्यादा बाद आता है, इसलिए पिछले साल का आम तौर पर सिर्फ़ अनुमान होता है।"
+   },
+   "official": "Amount of receipts and disbursements for the financial year"
+  },
+  {
+   "id": "utilisation",
+   "words": {
+    "latin": "utili[sz]ation certificates?|\\bucs?\\b",
+    "local": "వినియోగ ధ్రువ|వినియోగ పత్ర|యూసీ|उपयोगिता प्रमाण|उपयोग प्रमाण"
+   },
+   "name": {
+    "en": "utilisation certificate",
+    "te": "వినియోగ ధ్రువపత్రం",
+    "hi": "उपयोगिता प्रमाणपत्र"
+   },
+   "meaning": {
+    "en": "A utilisation certificate is a paper in which an office states how it used a grant. If the paper is missing, the office has not yet shown how the money was used. That alone does not prove misuse.",
+    "te": "వినియోగ ధ్రువపత్రం అంటే ఇచ్చిన నిధులను ఎలా వాడారో కార్యాలయం రాసి ఇచ్చే పత్రం. అది లేకపోతే డబ్బు ఎలా వాడారో ఇంకా చూపలేదని అర్థం. అంత మాత్రాన దుర్వినియోగం జరిగిందని రుజువు కాదు.",
+    "hi": "उपयोगिता प्रमाणपत्र वह कागज़ है जिसमें कार्यालय बताता है कि अनुदान कैसे खर्च किया। यह न हो तो मतलब है कि कार्यालय ने अभी यह नहीं दिखाया कि पैसा कैसे इस्तेमाल हुआ। सिर्फ़ इससे दुरुपयोग साबित नहीं होता।"
+   }
+  },
+  {
+   "id": "fiscalDeficit",
+   "words": {
+    "latin": "fiscal deficit|dravya lotu",
+    "local": "ద్రవ్య లోటు|राजकोषीय घाट"
+   },
+   "name": {
+    "en": "fiscal deficit",
+    "te": "ద్రవ్య లోటు",
+    "hi": "राजकोषीय घाटा"
+   },
+   "meaning": {
+    "en": "Fiscal deficit is how much more the government spends than it takes in, without counting loans as income. For example, a family that earns ₹90 and spends ₹100 is short by ₹10 and must borrow it. A bigger deficit means more borrowing.",
+    "te": "ద్రవ్య లోటు అంటే అప్పులను లెక్కించకుండా, ప్రభుత్వానికి వచ్చిన దానికంటే ఎంత ఎక్కువ ఖర్చు చేసిందో ఆ తేడా. ఉదాహరణకు, ₹90 సంపాదించి ₹100 ఖర్చు చేసే కుటుంబానికి ₹10 తక్కువ, అది అప్పు తేవాలి. లోటు పెరిగితే అప్పు పెరుగుతుంది.",
+    "hi": "राजकोषीय घाटा यानी कर्ज़ को आय में गिने बिना, सरकार अपनी आय से कितना ज़्यादा खर्च करती है। उदाहरण: ₹90 कमाकर ₹100 खर्च करने वाले परिवार को ₹10 उधार लेने होंगे। घाटा बढ़ने का मतलब ज़्यादा कर्ज़।"
+   },
+   "official": "Fiscal Deficit / Surplus is the difference"
+  },
+  {
+   "id": "revenueDeficit",
+   "words": {
+    "latin": "revenue deficit",
+    "local": "రెవెన్యూ లోటు|राजस्व घाट"
+   },
+   "name": {
+    "en": "revenue deficit",
+    "te": "రెవెన్యూ లోటు",
+    "hi": "राजस्व घाटा"
+   },
+   "meaning": {
+    "en": "Revenue deficit means the day-to-day costs of the government, such as salaries and pensions, are more than its regular income. The gap has to be met by borrowing.",
+    "te": "రెవెన్యూ లోటు అంటే జీతాలు, పెన్షన్లు వంటి రోజువారీ ఖర్చులు ప్రభుత్వ సాధారణ ఆదాయం కంటే ఎక్కువగా ఉండటం. ఆ తేడాను అప్పుతో పూడ్చాలి.",
+    "hi": "राजस्व घाटा यानी वेतन और पेंशन जैसे रोज़ के खर्च सरकार की नियमित आय से ज़्यादा हैं। यह कमी कर्ज़ से पूरी होती है।"
+   },
+   "official": "Revenue Deficit / Surplus is the difference"
+  },
+  {
+   "id": "budgetEstimate",
+   "words": {
+    "latin": "budget estimates?|\\bb\\.?e\\.?\\b",
+    "local": "బడ్జెట్ అంచనా|बजट अनुमान"
+   },
+   "name": {
+    "en": "budget estimate (BE)",
+    "te": "బడ్జెట్ అంచనా (BE)",
+    "hi": "बजट अनुमान (BE)"
+   },
+   "meaning": {
+    "en": "A budget estimate is what the government plans to receive and spend in a year, made before the year starts. It is a plan, not a record of spending.",
+    "te": "బడ్జెట్ అంచనా అంటే సంవత్సరం మొదలవక ముందే, ఆ ఏడాది ఎంత వస్తుంది, ఎంత ఖర్చు చేయాలి అని ప్రభుత్వం వేసుకున్న ప్రణాళిక. అది ఖర్చు రికార్డు కాదు.",
+    "hi": "बजट अनुमान यानी साल शुरू होने से पहले बनाई गई योजना कि कितना आएगा और कितना खर्च होगा। यह योजना है, खर्च का रिकॉर्ड नहीं।"
+   },
+   "official": "Budget estimates are the detailed estimates"
+  },
+  {
+   "id": "revisedEstimate",
+   "words": {
+    "latin": "revised estimates?|\\br\\.?e\\.?\\b",
+    "local": "సవరించిన అంచనా|संशोधित अनुमान"
+   },
+   "name": {
+    "en": "revised estimate (RE)",
+    "te": "సవరించిన అంచనా (RE)",
+    "hi": "संशोधित अनुमान (RE)"
+   },
+   "meaning": {
+    "en": "A revised estimate is a corrected guess made near the end of the year, from what was spent so far. It is closer than the first plan but it is still not the final spending.",
+    "te": "సవరించిన అంచనా అంటే సంవత్సరం చివర్లో, అప్పటివరకు జరిగిన ఖర్చు చూసి సరిచేసిన అంచనా. ఇది మొదటి ప్రణాళిక కంటే దగ్గరగా ఉంటుంది, కానీ తుది ఖర్చు కాదు.",
+    "hi": "संशोधित अनुमान साल के अंत के पास, अब तक के खर्च को देखकर सुधारा गया अनुमान है। यह पहली योजना से ज़्यादा सही है, पर अंतिम खर्च नहीं है।"
+   },
+   "official": "It is a revision in the budget estimate"
+  },
+  {
+   "id": "provisional",
+   "words": {
+    "latin": "provisional (?:estimates?|figures?|data)?|advance estimates?",
+    "local": "తాత్కాలిక అంచనా|ప్రొవిజనల్|अनंतिम|अस्थायी अनुमान"
+   },
+   "name": {
+    "en": "provisional estimate",
+    "te": "తాత్కాలిక అంచనా",
+    "hi": "अनंतिम अनुमान"
+   },
+   "meaning": {
+    "en": "A provisional estimate is an early figure. It may change when all the data has come in, so check whether a later figure has been published.",
+    "te": "తాత్కాలిక అంచనా అంటే ముందుగా ఇచ్చిన లెక్క. మొత్తం సమాచారం వచ్చాక అది మారవచ్చు, కాబట్టి తర్వాత కొత్త లెక్క వచ్చిందేమో చూడండి.",
+    "hi": "अनंतिम अनुमान एक शुरुआती आँकड़ा है। पूरी जानकारी आने पर यह बदल सकता है, इसलिए देखें कि बाद का आँकड़ा आया है या नहीं।"
+   }
+  },
+  {
+   "id": "perCapita",
+   "words": {
+    "latin": "per capita(?: income)?|talasari",
+    "local": "తలసరి|प्रति व्यक्ति"
+   },
+   "name": {
+    "en": "per capita",
+    "te": "తలసరి",
+    "hi": "प्रति व्यक्ति"
+   },
+   "meaning": {
+    "en": "Per capita means the total divided by the number of people. For example, ₹1,000 among 10 people is ₹100 per capita. It does not mean each person received that much.",
+    "te": "తలసరి అంటే మొత్తాన్ని ప్రజల సంఖ్యతో భాగించినది. ఉదాహరణకు, 10 మందికి ₹1,000 అంటే తలసరి ₹100. ప్రతి ఒక్కరికీ అంత అందిందని కాదు.",
+    "hi": "प्रति व्यक्ति यानी कुल राशि को लोगों की संख्या से भाग देना। उदाहरण: 10 लोगों में ₹1,000 यानी प्रति व्यक्ति ₹100। इसका मतलब यह नहीं कि हर व्यक्ति को उतना मिला।"
+   }
+  },
+  {
+   "id": "auditObservation",
+   "words": {
+    "latin": "audit (?:observations?|findings?|paras?|paragraphs?|objections?)",
+    "local": "ఆడిట్ (?:పరిశీలన|అభ్యంతర|ఫలితం)|ऑडिट (?:आपत्ति|टिप्पणी|निष्कर्ष)|लेखा ?परीक्षा (?:आपत्ति|टिप्पणी)"
+   },
+   "name": {
+    "en": "audit observation",
+    "te": "ఆడిట్ పరిశీలన",
+    "hi": "ऑडिट टिप्पणी"
+   },
+   "meaning": {
+    "en": "An audit observation is something auditors noticed when they checked records, such as a missing paper, a delay or accounts that do not match. The department can reply to it. It is a question to be answered, not proof that anyone stole.",
+    "te": "ఆడిట్ పరిశీలన అంటే రికార్డులు తనిఖీ చేసినప్పుడు ఆడిటర్లు గమనించిన విషయం: లేని పత్రం, ఆలస్యం, సరిపోలని లెక్కలు వంటివి. దానికి శాఖ జవాబు ఇవ్వవచ్చు. అది జవాబు చెప్పాల్సిన ప్రశ్న, ఎవరో దొంగిలించారని రుజువు కాదు.",
+    "hi": "ऑडिट टिप्पणी वह बात है जो रिकॉर्ड जाँचते समय ऑडिटरों ने देखी: कोई कागज़ नहीं, देरी, या हिसाब का न मिलना। विभाग इसका जवाब दे सकता है। यह जवाब माँगने वाला सवाल है, किसी की चोरी का सबूत नहीं।"
+   }
+  },
+  {
+   "id": "gsdp",
+   "words": {
+    "latin": "\\bgsdp\\b|\\bgdp\\b|gross (?:state )?domestic product",
+    "local": "జీఎస్‌?డీపీ|జీడీపీ|స్థూల (?:రాష్ట్ర )?ఉత్పత్తి|जीएसडीपी|जीडीपी|सकल (?:राज्य )?घरेलू उत्पाद"
+   },
+   "name": {
+    "en": "GSDP",
+    "te": "జీఎస్డీపీ (GSDP)",
+    "hi": "जीएसडीपी (GSDP)"
+   },
+   "meaning": {
+    "en": "GSDP is the value of everything produced in the state in a year: crops, goods and services. If it grows, the state produced more. It does not show how the money was shared among people.",
+    "te": "జీఎస్డీపీ అంటే రాష్ట్రంలో ఒక ఏడాదిలో ఉత్పత్తి అయిన పంటలు, వస్తువులు, సేవల మొత్తం విలువ. అది పెరిగితే ఉత్పత్తి పెరిగిందని అర్థం. ఆ డబ్బు ప్రజలకు ఎలా పంచబడిందో అది చెప్పదు.",
+    "hi": "जीएसडीपी यानी राज्य में एक साल में बनी सभी फसलों, चीज़ों और सेवाओं की कुल कीमत। यह बढ़े तो उत्पादन बढ़ा। पैसा लोगों में कैसे बँटा, यह इससे पता नहीं चलता।"
+   }
+  },
+  {
+   "id": "capital",
+   "words": {
+    "latin": "capital (?:expenditure|spending|outlay)",
+    "local": "మూలధన (?:వ్యయం|ఖర్చు)|पूंजीगत (?:व्यय|खर्च)|पूँजीगत (?:व्यय|खर्च)"
+   },
+   "name": {
+    "en": "capital expenditure",
+    "te": "మూలధన వ్యయం",
+    "hi": "पूंजीगत व्यय"
+   },
+   "meaning": {
+    "en": "Capital expenditure is money spent on things that last, such as roads, school buildings, hospitals and canals.",
+    "te": "మూలధన వ్యయం అంటే ఎక్కువ కాలం ఉండే వాటిపై పెట్టే ఖర్చు: రోడ్లు, బడి భవనాలు, ఆసుపత్రులు, కాలువలు వంటివి.",
+    "hi": "पूंजीगत व्यय यानी लंबे समय तक रहने वाली चीज़ों पर खर्च: सड़क, स्कूल भवन, अस्पताल, नहर।"
+   },
+   "official": "Comprises expenditure on creation of assets"
+  },
+  {
+   "id": "revenueExpenditure",
+   "words": {
+    "latin": "revenue (?:expenditure|spending)",
+    "local": "రెవెన్యూ (?:వ్యయం|ఖర్చు)|राजस्व (?:व्यय|खर्च)"
+   },
+   "name": {
+    "en": "revenue expenditure",
+    "te": "రెవెన్యూ వ్యయం",
+    "hi": "राजस्व व्यय"
+   },
+   "meaning": {
+    "en": "Revenue expenditure is the running cost of the government, such as salaries, pensions, subsidies and repairs. It does not build anything new.",
+    "te": "రెవెన్యూ వ్యయం అంటే ప్రభుత్వం నడవడానికి అయ్యే ఖర్చు: జీతాలు, పెన్షన్లు, సబ్సిడీలు, మరమ్మతులు. దీనితో కొత్త నిర్మాణం జరగదు.",
+    "hi": "राजस्व व्यय यानी सरकार चलाने का खर्च: वेतन, पेंशन, सब्सिडी, मरम्मत। इससे कुछ नया नहीं बनता।"
+   },
+   "official": "It includes expenditure related to day-to-day"
+  },
+  {
+   "id": "demand",
+   "words": {
+    "latin": "demands? for grants?",
+    "local": "గ్రాంట్ల డిమాండ్|డిమాండ్ (?:ఫర్|ఫార్) గ్రాంట్|अनुदान(?:ों)? की माँग|अनुदान(?:ों)? की मांग"
+   },
+   "name": {
+    "en": "demand for grants",
+    "te": "గ్రాంట్ల డిమాండ్",
+    "hi": "अनुदान की माँग"
+   },
+   "meaning": {
+    "en": "A demand for grants is a department's request to the Assembly for money for the year. It becomes money the department may use only after the Assembly passes it.",
+    "te": "గ్రాంట్ల డిమాండ్ అంటే ఆ ఏడాదికి డబ్బు కావాలని ఒక శాఖ శాసనసభను అడగడం. శాసనసభ ఆమోదించిన తర్వాతే ఆ డబ్బు వాడే అనుమతి వస్తుంది.",
+    "hi": "अनुदान की माँग यानी साल भर के पैसे के लिए विभाग की विधानसभा से माँग। विधानसभा के पास करने के बाद ही विभाग वह पैसा इस्तेमाल कर सकता है।"
+   }
+  },
+  {
+   "id": "appropriation",
+   "words": {
+    "latin": "appropriation (?:accounts?|bill|act)",
+    "local": "వినియోగ (?:ఖాతా|బిల్లు)|विनियोग (?:लेखा|विधेयक)"
+   },
+   "name": {
+    "en": "appropriation accounts",
+    "te": "వినియోగ ఖాతాలు",
+    "hi": "विनियोग लेखा"
+   },
+   "meaning": {
+    "en": "Appropriation accounts put two figures side by side: the money the Assembly allowed a department, and the money it really spent.",
+    "te": "వినియోగ ఖాతాలు రెండు లెక్కలను పక్కపక్కన చూపిస్తాయి: శాసనసభ ఒక శాఖకు అనుమతించిన డబ్బు, ఆ శాఖ నిజంగా ఖర్చు చేసిన డబ్బు.",
+    "hi": "विनियोग लेखा दो आँकड़े साथ रखता है: विधानसभा ने विभाग को कितना पैसा मंज़ूर किया, और विभाग ने सच में कितना खर्च किया।"
+   }
+  },
+  {
+   "id": "go",
+   "words": {
+    "latin": "government orders?|\\bg\\.? ?o\\.? ?(?:ms|rt)?\\b",
+    "local": "ప్రభుత్వ ఉత్తర్వు|జీవో|జీఓ|सरकारी आदेश|शासनादेश"
+   },
+   "name": {
+    "en": "government order (G.O.)",
+    "te": "ప్రభుత్వ ఉత్తర్వు (జీవో)",
+    "hi": "सरकारी आदेश (G.O.)"
+   },
+   "meaning": {
+    "en": "A government order, or G.O., is a written decision of a department. It has a number and a date. A later order can change an earlier one, so always check the date.",
+    "te": "ప్రభుత్వ ఉత్తర్వు, అంటే జీవో, ఒక శాఖ రాతపూర్వక నిర్ణయం. దానికి నంబర్, తేదీ ఉంటాయి. తర్వాత వచ్చిన జీవో ముందుదాన్ని మార్చవచ్చు, కాబట్టి తేదీ చూడండి.",
+    "hi": "सरकारी आदेश यानी G.O. विभाग का लिखित फ़ैसला है। उसका नंबर और तारीख़ होती है। बाद का आदेश पहले वाले को बदल सकता है, इसलिए तारीख़ ज़रूर देखें।"
+   }
+  },
+  {
+   "id": "raddle",
+   "words": {
+    "latin": "raddle[ds]?|raddling",
+    "local": "రాడిల్|రాడల్|रैडल"
+   },
+   "name": {
+    "en": "raddle",
+    "te": "raddle (కొమ్మల అల్లిక)",
+    "hi": "raddle (टहनियों की बुनाई)"
+   },
+   "meaning": {
+    "en": "In fencing, \"raddle\" means weaving flexible sticks or brushwood between posts to make a fence or hurdle. For example, thin branches are woven between posts to keep animals out. If your sentence is not about a fence, send me the whole sentence, because the word can mean something else.",
+    "te": "కంచెల విషయంలో \"raddle\" అంటే గుంజల మధ్య వంగే కొమ్మలను అల్లి కంచె లేదా తడిక చేయడం. ఉదాహరణకు, పశువులు రాకుండా గుంజల మధ్య సన్న కొమ్మలు అల్లుతారు. మీ వాక్యం కంచె గురించి కాకపోతే, ఆ వాక్యం మొత్తం పంపండి, ఎందుకంటే ఈ మాటకు వేరే అర్థం కూడా ఉండవచ్చు.",
+    "hi": "बाड़ के मामले में \"raddle\" का मतलब है खंभों के बीच लचीली टहनियाँ बुनकर बाड़ या टट्टर बनाना। उदाहरण: जानवरों को रोकने के लिए खंभों के बीच पतली टहनियाँ बुनते हैं। आपका वाक्य बाड़ के बारे में नहीं है तो पूरा वाक्य भेजें, क्योंकि इस शब्द का दूसरा अर्थ भी हो सकता है।"
+   },
+   "senses": [
+    {
+     "words": {
+      "latin": "fenc\\w*|hurdle|posts?\\b|branch\\w*|sticks?\\b|weav\\w*|farm\\w*|brushwood|thatch",
+      "local": "కంచె|గుంజ|కొమ్మ|తడిక|बाड़|टहन|खंभ"
+     },
+     "en": "Here \"raddle\" means weaving flexible sticks or brushwood between the posts to make a fence or hurdle.",
+     "te": "ఇక్కడ \"raddle\" అంటే గుంజల మధ్య వంగే కొమ్మలను అల్లి కంచె లేదా తడిక చేయడం.",
+     "hi": "यहाँ \"raddle\" का मतलब है खंभों के बीच लचीली टहनियाँ बुनकर बाड़ या टट्टर बनाना।"
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "words": {
+    "latin": "budgets?\\b",
+    "local": "బడ్జెట్|बजट"
+   },
+   "name": {
+    "en": "budget",
+    "te": "బడ్జెట్",
+    "hi": "बजट"
+   },
+   "official": "Budget is an Annual Financial Statement",
+   "meaning": {
+    "en": "A budget is the government's plan for one year: how much money it expects to get, and how much it plans to spend on each kind of work. The Assembly has to pass it. It is a plan, so real spending can be less or more.",
+    "te": "బడ్జెట్ అంటే ఒక ఏడాదికి ప్రభుత్వ డబ్బు ప్రణాళిక: ఎంత డబ్బు వస్తుంది, ఏ పనికి ఎంత ఖర్చు చేయాలి అని. దాన్ని శాసనసభ ఆమోదించాలి. అది ప్రణాళిక మాత్రమే, నిజమైన ఖర్చు తక్కువ లేదా ఎక్కువ కావచ్చు.",
+    "hi": "बजट एक साल के लिए सरकार के पैसे की योजना है: कितना पैसा आएगा और किस काम पर कितना खर्च करना है। इसे विधानसभा पास करती है। यह योजना है, असली खर्च कम या ज़्यादा हो सकता है।"
+   }
+  },
+  {
+   "id": "cagReport",
+   "words": {
+    "latin": "(?:a |the )?(?:cag|audit)(?: audit)? reports?\\b|\\bcag\\b|comptroller",
+    "local": "(?:కాగ్|ఆడిట్) (?:రిపోర్ట్|నివేదిక)|కాగ్|(?:कैग|ऑडिट) रिपोर्ट|कैग"
+   },
+   "name": {
+    "en": "CAG audit report",
+    "te": "కాగ్ (CAG) ఆడిట్ రిపోర్ట్",
+    "hi": "कैग (CAG) ऑडिट रिपोर्ट"
+   },
+   "meaning": {
+    "en": "CAG is the Comptroller and Auditor General of India, who checks how the government used public money. A CAG report lists what the auditors noticed, such as delays, missing papers or accounts that do not match. The department must answer. A point in the report is not proof that anyone stole.",
+    "te": "CAG అంటే Comptroller and Auditor General of India. ప్రభుత్వం ప్రజల డబ్బును ఎలా వాడిందో తనిఖీ చేసే అధికారి. ఆలస్యం, లేని పత్రాలు, సరిపోలని లెక్కలు వంటి ఆడిటర్లు గమనించినవి ఆ రిపోర్ట్‌లో ఉంటాయి. దానికి శాఖ జవాబు ఇవ్వాలి. రిపోర్ట్‌లో ఒక విషయం ఉందంటే ఎవరో దొంగిలించారని రుజువు కాదు.",
+    "hi": "CAG यानी Comptroller and Auditor General of India, जो जाँचते हैं कि सरकार ने जनता का पैसा कैसे इस्तेमाल किया। रिपोर्ट में वे बातें होती हैं जो ऑडिटरों ने देखीं, जैसे देरी, कागज़ न होना या हिसाब न मिलना। विभाग को जवाब देना होता है। रिपोर्ट की कोई बात किसी की चोरी का सबूत नहीं है।"
+   }
+  }
+ ]
+}

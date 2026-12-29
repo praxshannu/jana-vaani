@@ -1,19 +1,21 @@
 // One chat bubble with the cards under it, in the order PRD section 9 gives.
-import { ExternalLink, FileText, MapPin, MessageCircle, Phone, RefreshCw, Square, Volume2 } from 'lucide-react';
-import { ChatMessage, Amounts, buildWhatsAppUrl, formatInr } from '../lib/janaVaani';
+import { BookOpenText, ExternalLink, FileText, MapPin, MessageCircle, Phone, RefreshCw, Square, Volume2 } from 'lucide-react';
+import { AppLanguage, ChatMessage, Amounts, ReportFigure, buildWhatsAppUrl, formatCrore, formatInr } from '../lib/janaVaani';
 import type { Copy } from '../lib/copy';
 import { fromEgramSwaraj } from '../lib/checked';
 
 interface Props {
   message: ChatMessage;
   copy: Copy;
+  language: AppLanguage;
+  onReport: (id: string) => void;
   playing: boolean;
   onListen: (message: ChatMessage) => void;
   onRetry?: (message: ChatMessage) => void;
 }
 
-export default function Message({ message, copy, playing, onListen, onRetry }: Props) {
-  const { role, text, amounts, sources, office, shareText, nextSteps, retry } = message;
+export default function Message({ message, copy, language, playing, onListen, onRetry, onReport }: Props) {
+  const { role, text, amounts, sources, office, shareText, nextSteps, retry, figures, uncertainty, reportId } = message;
   if (role === 'user') {
     return (
       <p className="rise ml-auto w-fit max-w-[85%] rounded-3xl rounded-br-md bg-brand px-4 py-2.5 break-words text-white">
@@ -44,6 +46,15 @@ export default function Message({ message, copy, playing, onListen, onRetry }: P
       )}
 
       {amounts && <AmountsCard amounts={amounts} copy={copy} checked={fromEgramSwaraj(sources)} />}
+
+      {!!figures?.length && <FiguresCard figures={figures} copy={copy} language={language} notes={uncertainty} />}
+
+      {reportId && (
+        <button type="button" onClick={() => onReport(reportId)} className="secondary w-full bg-white">
+          <BookOpenText size={20} className="shrink-0" aria-hidden />
+          {copy.seeReport}
+        </button>
+      )}
 
       {sources?.map((source) => (
         <div key={source.url + source.title} className="card break-words">
@@ -113,6 +124,33 @@ export default function Message({ message, copy, playing, onListen, onRetry }: P
           <MessageCircle size={20} aria-hidden />
           WhatsApp
         </a>
+      )}
+    </div>
+  );
+}
+
+// Each figure says what it is, so money planned is never read as money spent.
+function FiguresCard({ figures, copy, language, notes }: { figures: ReportFigure[]; copy: Copy; language: AppLanguage; notes?: string[] }) {
+  return (
+    <div className="card">
+      <p className="font-bold">{copy.figures}</p>
+      <ul className="mt-1 divide-y divide-line">
+        {figures.map((f) => (
+          <li key={`${f.label}${f.stage}${f.year}`} className="py-2">
+            <p className="leading-snug first-letter:uppercase">{f.label}</p>
+            <p className="flex flex-wrap items-baseline justify-between gap-x-3">
+              <span className="text-[16px] text-muted">
+                {f.year} · {f.stageLabel}
+              </span>
+              <span className="font-bold tabular-nums">{formatCrore(f.crore, language)}</span>
+            </p>
+          </li>
+        ))}
+      </ul>
+      {!!notes?.length && (
+        <p className="mt-1 text-[16px] leading-snug text-muted">
+          <strong>{copy.notCertain}:</strong> {notes.join(' ')}
+        </p>
       )}
     </div>
   );

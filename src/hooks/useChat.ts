@@ -44,6 +44,9 @@ export function useChat(language: AppLanguage, onLastUpdated: (when: string) => 
       office: answer.office,
       shareText: answer.shareText,
       nextSteps: answer.decision?.nextSteps,
+      figures: answer.decision?.figures,
+      uncertainty: answer.decision?.figures?.length ? answer.decision.uncertainty : undefined,
+      reportId: answer.decision?.evidence?.find((e) => e.type === 'document' && !e.id?.startsWith('live-'))?.id,
       retry: answer.status === 'error' ? question : undefined,
     };
     show([...latest.current, reply]);
@@ -52,7 +55,12 @@ export function useChat(language: AppLanguage, onLastUpdated: (when: string) => 
     return reply;
   };
 
+  // A question asked from a report is about that report, so the chat is told which one it is.
+  const about = (next: Memory) => {
+    memory.current = { ...memory.current, ...next };
+  };
+
   const retry = (failed: ChatMessage) => ask(failed.retry!, withoutExchange(latest.current, failed.id));
 
-  return { messages, busy, setBusy, ask, retry, clear, session };
+  return { messages, busy, setBusy, ask, about, retry, clear, session };
 }

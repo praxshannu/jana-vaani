@@ -26,6 +26,7 @@ interface Props {
   onMic: () => void;
   onListen: (message: ChatMessage) => void;
   onRetry: (message: ChatMessage) => void;
+  onReport: (id: string) => void;
   onNewChat: () => void;
   onVoiceReply: (on: boolean) => void;
 }
@@ -58,6 +59,8 @@ export default function ChatPanel(props: Props) {
             <Message
               message={message}
               copy={copy}
+              language={language}
+              onReport={props.onReport}
               playing={props.playing === message.id}
               onListen={props.onListen}
               onRetry={busy ? undefined : props.onRetry}

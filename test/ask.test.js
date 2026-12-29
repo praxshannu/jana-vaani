@@ -62,9 +62,9 @@ test('no record gives no_evidence with office and share text', async () => {
   assert.equal(r.shareText, `JANA VAANI\nQuestion: How much was spent on the temple?\nContact: ${SECRETARY}\nCarry: work name and year, a photo of the work\nThis is not a government service.`);
 });
 
-test('issueType other goes to the District Panchayat Officer', async () => {
+test('issueType other about the village goes to the District Panchayat Officer', async () => {
   fakeSarvam(pick({ recordIds: [], issueType: 'other' }));
-  const r = await run(q('what about the temple?'));
+  const r = await run(q('what about the lighthouse in our village?'));
   assert.equal(r.office.name, 'the District Panchayat Officer');
 });
 

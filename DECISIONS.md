@@ -25,6 +25,8 @@
 
 - `/api` allows 30 requests a minute per IP (HTTP 429 after that). It is counted in each server instance, because the Vercel connection had no permission to add a Firewall rule.
 
+- The update workflow commits as the repository owner (GitHub no-reply address): Vercel Hobby blocked the deploy of a bot's commit on this private repository.
+
 ## Sector and money answers
 
 - `lib/sectors.js` answers sector and money questions with a template and no AI call. A question about complaints, rules, contacts, politics, news or something with no record goes to the AI.

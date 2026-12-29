@@ -18,9 +18,9 @@
 - RTI seed text checked on 29 December 2026 against the two linked PDFs.
 - The number check also rejects "5 lakh" style words unless the evidence has them.
 - Sarvam voice APIs take `language_code` (checked in the Sarvam docs).
-- The update script remembers pages it has read (`seen`), so they are not paid for again. It leaves `publishedOn` null.
+- The update script remembers pages it has read (`seen`) and does not read them again.
 - `lastUpdated` is `null` until the update agent has read a page.
-- The watch list is empty: the District Court pages were removed at Praveen's request, and `guntur.ap.gov.in` has a certificate that expired on 8 December 2026 (TLS checks are not switched off). Until a page is added, no releases are read and `lastUpdated` stays `null`.
+- The District Court pages were removed from the watch list at Praveen's request. The pages now on it are listed under "Safer answers" below.
 - `updater/agent.py` (not in the PRD) mirrors `data/inbox/` into the Sarvam knowledge base. Nothing in the backend depends on it.
 
 - `/api` allows 30 requests a minute per IP (HTTP 429 after that). It is counted in each server instance, because the Vercel connection had no permission to add a Firewall rule.
@@ -58,14 +58,14 @@ Jana Vaani is not a roads bot. It informs, clears doubts and routes to any AP de
 
 ### Adding a new order (for Explain)
 
-Add one entry like this to `releases` in `data/updates.json`, then run `npm test`. Use only what the official page says.
+Add one entry like this to `releases` in `data/updates.json`, then run `npm test`. Use only what the official page says. The update script is the normal way; do not add summaries or advice.
 
 ```json
 {
   "id": "release-short-name",
   "type": "release",
   "title": { "te": null, "en": "Title from the order" },
-  "text": "What changed: ... Who it affects: ... What to do: ...",
+  "text": "Only what the page states.",
   "place": null, "year": null, "planned": null, "spent": null, "status": null, "agency": null,
   "publishedOn": "YYYY-MM-DD",
   "source": { "title": "Order title or number", "issuer": "Department name", "url": "https://....ap.gov.in/...", "checkedOn": "2026-12-29", "isDemo": false }
@@ -76,4 +76,32 @@ Add one entry like this to `releases` in `data/updates.json`, then run `npm test
 
 - Phone first message: the new Telugu greeting in `lib/constants.js`.
 - Phone prompt: replace "For every question about government works, money, schemes, rules, rights, offices or complaints" with "For every question about any Andhra Pradesh government matter, including bills, taxes, cards, certificates, loans, works, schemes, rules, rights, offices or complaints".
-- Android: `FixedSentences.kt` still has the old greeting and out of scope text (friend B's part, not changed here).
+- Android: `FixedSentences.kt` now has the same greeting and out of scope text as the backend (Praveen's request). It was not compiled.
+- **Other villages:** a village name is spotted by common Andhra endings (-palem, -pudi, -mudi, -puram and so on) or a capitalised word before "village". Such a question never gets Thotlapalem figures. A name with another ending, typed without the word "village", can still slip through. Sector replies now start with "Thotlapalem".
+
+## Safer answers (29 December 2026, Praveen's instruction)
+
+No API field was added.
+
+- **Greeting** changed everywhere. The English, Hindi and Tenglish versions are drafts. Out of scope now starts with an apology.
+- **Follow-up question:** "నేను మీకు ఏ విషయంలో సహాయం చేయగలను?" ends every answer from records, and is asked alone when the message is unclear. The AI is told to ask no question of its own.
+- **Order:** danger, OTP or Aadhaar, sick animal, politics, unclear, then records or routing (`lib/safety.js`). These use word lists, so an unusual phrasing can slip past to the AI.
+- **Danger** also covers self-harm. A question about insurance, compensation or a scheme is not treated as danger.
+- **Secrets:** spoken digits are removed too. A question containing `[removed]` gets the stop sentence, because the voice route removes the digits before `/api/ask`. The stop sentence replaces the answer, even if the message also asked something.
+- **Unclear place:** "another village" with no name gets "which village?". A road question that names no village is about Thotlapalem.
+- **Notes on works:** code adds missing approvals, "spending not recorded" and the village name, so they do not depend on the AI.
+- **Telugu road titles** are our translation: eGramSwaraj gives English only. Someone should read them.
+- **RTI letter:** `shareText` is now also set, with no office, for work that has not started. It lists at most 3 works, carries no rupee figure, and says it has not been sent. The wording is a draft.
+- **Releases** (Praveen's request): only the title, publish date and link a page states. The updater uses no AI, so it needs no key or credits. A page without both, or a PDF, is not saved. It no longer filters for usefulness.
+- **Watch list:** `panchayat.gov.in` only, tested with `robots.txt` obeyed. `depwd.gov.in` was removed at Praveen's request.
+- **Not added:** `guntur`, `krishna` and `visakhapatnam` district sites (expired certificates), `bapatla` (old scanned files), Prakasam recruitment (lists applicants' names and addresses), PIB (redirects to general Hindi news).
+- **Phone agent:** the draft has the new greeting, the danger rules, one question at a time, and "the letter is available on the website" in place of WhatsApp. It is not committed or deployed, and call transfer has no number yet.
+- **Preview builds:** `vercel.json` turns off Vercel builds for the `safer-answers` branch, so pushing it deploys nothing.
+
+## Website redesign (29 December 2026, Praveen's instruction, overrides PRD section 9 where they differ)
+
+- The chat screen keeps the PRD elements and order. Added: example questions under the greeting, and two pages, Explore and How it works. A wide screen shows the chat beside them.
+- Explore reads `data/records.json`, `updates.json` and `departments.json` at build time. No API field or endpoint was added. It adds up planned and spent; `test/explore.test.js` checks these against the chat.
+- The footer shows `lastUpdated` as a date in India time, not the raw ISO text.
+- New Telugu and Hindi wording in `src/lib/copy.ts` is a draft: have someone read it.
+- The footer and secondary text are 16px, below the PRD's 18, to leave room for the chat on a phone. Chat text, buttons and inputs stay 18px and 48px.

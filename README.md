@@ -8,6 +8,6 @@ Ask about any Andhra Pradesh government department, by voice or text. It routes 
 
 ## Run
 
-- Set `SARVAM_API_KEY` in `.env.local` (local), in Vercel settings, and in GitHub Actions secrets.
+- Set `SARVAM_API_KEY` in `.env.local` (local), and in Vercel settings.
 - `npm install`, then `npm test` (fake Sarvam, no credits) and `npm run build`.
-- `.github/workflows/update.yml` refreshes `data/updates.json` every 6 hours.
+- `.github/workflows/update.yml` refreshes `data/updates.json` every 6 hours. It uses no AI and needs no key.

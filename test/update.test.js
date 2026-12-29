@@ -9,9 +9,11 @@ const rss = (...links) => `<rss><channel>${links.map((l) => `<item><title>T</tit
 const web = (pages) => async (url) => {
   const body = pages[url];
   if (body === undefined) return new Response('', { status: 404 });
-  return new Response(body, { headers: { 'content-type': 'text/html' } });
+  return new Response(body, { headers: { 'content-type': url.endsWith('.pdf') ? 'application/pdf' : 'text/html' } });
 };
-const ai = (over = {}) => JSON.stringify({ useful: true, title: 'Road grant', summary: '40 roads approved.', ...over });
+// The shape of a panchayat.gov.in notice page.
+const page = (title = 'Road grant &amp; rules', date = '29/10/2026') =>
+  `<title>${title} | Ministry | India</title><p>Publish Date</p><table><tr><td>${title}</td><td>${date}</td></tr></table><p>Lots of other words.</p>`;
 const empty = () => ({ lastUpdated: null, releases: [] });
 
 test('only https gov.in and nic.in hosts are allowed', () => {
@@ -22,33 +24,41 @@ test('only https gov.in and nic.in hosts are allowed', () => {
   assert.equal(allowed('https://evilgov.in/a'), false);
 });
 
-test('a new release is saved with its link, and not read again', async () => {
-  const pages = { [SITE]: rss('https://x.gov.in/r1', 'https://evil.com/r2'), 'https://x.gov.in/r1': '<p>We approved 40 roads.</p>' };
-  const calls = fakeSarvam(ai());
+test('a release keeps only the title, date and link the page states, with no AI', async () => {
+  const pages = { [SITE]: rss('https://x.gov.in/r1', 'https://evil.com/r2'), 'https://x.gov.in/r1': page() };
+  const calls = fakeSarvam();
   const out = await update(empty(), [SITE], { get: web(pages), now: NOW });
+  assert.equal(calls.length, 0);
   assert.equal(out.releases.length, 1);
-  assert.equal(out.releases[0].type, 'release');
-  assert.equal(out.releases[0].source.url, 'https://x.gov.in/r1');
-  assert.equal(out.releases[0].source.isDemo, false);
+  const [r] = out.releases;
+  assert.equal(r.type, 'release');
+  assert.equal(r.title.en, 'Road grant & rules');
+  assert.equal(r.text, 'Road grant & rules. Published on 29/10/2026.');
+  assert.equal(r.publishedOn, '2026-10-29');
+  assert.equal(r.source.url, 'https://x.gov.in/r1');
+  assert.equal(r.source.isDemo, false);
   assert.equal(out.lastUpdated, '2026-12-29T15:00:00Z');
-  await update(out, [SITE], { get: web(pages), now: NOW });
-  assert.equal(calls.length, 1);
+  const again = await update(out, [SITE], { get: web(pages), now: NOW });
+  assert.equal(again.releases.length, 1);
 });
 
-test('a summary with a number not in the original is dropped', async () => {
-  fakeSarvam(ai({ summary: '400 roads approved.' }));
-  const pages = { [SITE]: rss('https://x.gov.in/r1'), 'https://x.gov.in/r1': 'We approved 40 roads.' };
+test('a date inside the title is not taken as the publish date', async () => {
+  const pages = { [SITE]: rss('https://x.gov.in/r1'), 'https://x.gov.in/r1': page('Order dated 01/08/2025', '28/12/2026') };
+  const out = await update(empty(), [SITE], { get: web(pages), now: NOW });
+  assert.equal(out.releases[0].publishedOn, '2026-12-28');
+});
+
+test('a page that states no publish date, or a PDF, is not saved', async () => {
+  const pages = { [SITE]: rss('https://x.gov.in/r1', 'https://x.gov.in/a.pdf'), 'https://x.gov.in/r1': '<title>About us</title>', 'https://x.gov.in/a.pdf': '%PDF' };
   const out = await update(empty(), [SITE], { get: web(pages), now: NOW });
   assert.equal(out.releases.length, 0);
 });
 
 test('at most 5 new pages per site and 60 releases kept', async () => {
   const links = Array.from({ length: 9 }, (_, i) => `https://x.gov.in/r${i}`);
-  const pages = { [SITE]: rss(...links), ...Object.fromEntries(links.map((l) => [l, '40 roads'])) };
-  const calls = fakeSarvam(...Array(5).fill(ai()));
+  const pages = { [SITE]: rss(...links), ...Object.fromEntries(links.map((l) => [l, page()])) };
   const old = Array.from({ length: 60 }, (_, i) => ({ id: `o${i}`, publishedOn: null, source: { url: `u${i}`, checkedOn: '2026-01-01' } }));
   const out = await update({ lastUpdated: null, releases: old }, [SITE], { get: web(pages), now: NOW });
-  assert.equal(calls.length, 5);
   assert.equal(out.releases.length, 60);
   assert.equal(out.releases.filter((r) => r.id.startsWith('release-')).length, 5);
 });

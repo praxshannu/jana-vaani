@@ -78,10 +78,10 @@ export interface ChatMessage {
 
 // The same fixed sentences as lib/constants.js.
 export const FIXED_GREETING: Record<AppLanguage, string> = {
-  te: 'నమస్తే! నేను జనవాణి. బిల్లులు, కార్డులు, పథకాలు, గ్రామ పనులు లేదా ఫిర్యాదులు, ఏ ఆంధ్రప్రదేశ్ ప్రభుత్వ శాఖ గురించైనా అడగండి.',
-  en: 'Namaste! I am Jana Vaani. Ask me about any Andhra Pradesh government department: bills, cards, schemes, village works or complaints.',
-  hi: 'नमस्ते! मैं जन वाणी हूँ। बिल, कार्ड, योजना, गाँव के काम या शिकायत, आंध्र प्रदेश के किसी भी सरकारी विभाग के बारे में पूछिए।',
-  tenglish: 'నమస్తే! నేను Jana Vaani. Bills, cards, schemes, village works లేదా complaints, ఏ AP government department గురించైనా అడగండి.',
+  te: 'నమస్కారం! నేను మీ జనవాణి. చెప్పండి, మీకు ఏ సహాయం కావాలి?',
+  en: 'Namaste! I am your Jana Vaani. Tell me, what help do you need?',
+  hi: 'नमस्कार! मैं आपकी जन वाणी हूँ। बताइए, आपको क्या मदद चाहिए?',
+  tenglish: 'నమస్కారం! నేను మీ Jana Vaani. చెప్పండి, మీకు ఏ help కావాలి?',
 };
 
 export const FIXED_ERROR: Record<AppLanguage, string> = {

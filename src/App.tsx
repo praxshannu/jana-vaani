@@ -1,6 +1,11 @@
-// The one page in PRD section 9. It shows what the backend returns and never answers by itself.
-import { useEffect, useRef, useState } from 'react';
-import { Mic, Square } from 'lucide-react';
+// The chat from PRD section 9, plus Explore and How it works. The chat shows what the backend
+// returns and never answers by itself.
+import { Suspense, lazy, useEffect, useRef, useState } from 'react';
+import { BookOpen, Compass, MessageCircle, Mic, SendHorizontal, Square } from 'lucide-react';
+import Message from './components/Message';
+import { COPY } from './lib/copy';
+import { SUGGESTIONS } from './lib/examples';
+import { formatWhen } from './lib/when';
 import {
   AppLanguage,
   ChatMessage,
@@ -12,10 +17,19 @@ import {
   apiHealth,
   apiSpeak,
   apiTranscribe,
-  buildWhatsAppUrl,
-  formatInr,
   historyFrom,
 } from './lib/janaVaani';
+
+// The village records come with these two pages, so the chat loads without them.
+const Explore = lazy(() => import('./components/Explore'));
+const HowItWorks = lazy(() => import('./components/HowItWorks'));
+
+const TABS = [
+  { id: 'ask', Icon: MessageCircle },
+  { id: 'explore', Icon: Compass },
+  { id: 'how', Icon: BookOpen },
+] as const;
+type Tab = (typeof TABS)[number]['id'];
 
 const greeting = (language: AppLanguage): ChatMessage => ({
   id: 0,
@@ -36,13 +50,16 @@ export default function App() {
   const [recording, setRecording] = useState(false);
   const [notice, setNotice] = useState('');
   const [lastUpdated, setLastUpdated] = useState<string | null>(null);
+  const [tab, setTab] = useState<Tab>('ask');
+  const copy = COPY[language];
 
   const nextId = useRef(1);
   const chat = useRef(0); // changes when the chat is cleared, so late replies are dropped
   const recorder = useRef<MediaRecorder | null>(null);
   const stopTimer = useRef(0);
   const player = useRef<HTMLAudioElement | null>(null);
-  const end = useRef<HTMLDivElement>(null);
+  const chatBox = useRef<HTMLElement>(null);
+  const input = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     apiHealth()
@@ -50,9 +67,15 @@ export default function App() {
       .catch(() => {});
   }, []);
 
+  // Scrolls only the chat, never the whole page. Runs again when the chat tab is shown.
   useEffect(() => {
-    end.current?.scrollIntoView({ block: 'end' });
-  }, [messages, busy]);
+    const box = chatBox.current;
+    if (box) box.scrollTop = messages.length > 1 ? box.scrollHeight : 0;
+  }, [messages, busy, tab]);
+
+  useEffect(() => {
+    document.documentElement.lang = language === 'tenglish' ? 'te' : language;
+  }, [language]);
 
   const unlockAudio = () => {
     player.current ??= new Audio();
@@ -122,6 +145,23 @@ export default function App() {
     void ask(text);
   };
 
+  // A question tapped on another page, or under the greeting.
+  const askNow = (question: string) => {
+    setTab('ask');
+    if (busy || recording) {
+      setText(question);
+      return;
+    }
+    unlockAudio();
+    void ask(question);
+  };
+
+  const draft = (words: string) => {
+    setTab('ask');
+    setText(words);
+    window.setTimeout(() => input.current?.focus(), 0);
+  };
+
   const toggleMic = async () => {
     if (recording) {
       unlockAudio();
@@ -164,157 +204,150 @@ export default function App() {
   };
 
   return (
-    <div className="mx-auto flex h-dvh max-w-[480px] flex-col bg-white text-[18px]">
-      <header className="shrink-0 bg-brand px-4 py-3 text-white">
-        <h1 className="text-[22px] font-bold">జనవాణి · Jana Vaani</h1>
+    <div className="relative flex h-dvh flex-col overflow-clip bg-page text-[18px]">
+      <header className="muggu shrink-0 bg-brand-deep px-4 pt-3 pb-3 text-white lg:flex lg:items-center lg:justify-between lg:px-8">
+        <div>
+          <h1 className="display text-[24px] leading-tight">జనవాణి · Jana Vaani</h1>
+          <p className="text-[16px] leading-snug text-white/85 max-sm:hidden">{copy.tagline}</p>
+        </div>
+        <div className="mt-2 grid grid-cols-4 gap-1 rounded-2xl bg-black/25 p-1 lg:mt-0 lg:w-[440px]" role="group" aria-label="Language">
+          {LANGUAGES.map(({ code, label }) => (
+            <button
+              key={code}
+              type="button"
+              aria-pressed={language === code}
+              onClick={() => changeLanguage(code)}
+              className="min-h-12 rounded-xl aria-pressed:bg-white aria-pressed:font-bold aria-pressed:text-brand"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </header>
 
-      <div className="grid shrink-0 grid-cols-4 gap-1 border-b border-line p-2" role="group" aria-label="Language">
-        {LANGUAGES.map(({ code, label }) => (
+      <nav className="grid shrink-0 grid-cols-3 border-b border-line bg-white lg:flex lg:px-6" aria-label="Pages">
+        {TABS.map(({ id, Icon }) => (
           <button
-            key={code}
+            key={id}
             type="button"
-            aria-pressed={language === code}
-            onClick={() => changeLanguage(code)}
-            className={`min-h-12 rounded-lg border text-[18px] ${
-              language === code ? 'border-brand bg-brand font-bold text-white' : 'border-line bg-white'
-            }`}
+            aria-current={tab === id ? 'page' : undefined}
+            onClick={() => setTab(id)}
+            className={`flex min-h-12 items-center justify-center gap-1.5 border-b-4 px-2 leading-tight lg:px-5 ${
+              tab === id ? 'border-brand font-bold text-brand' : 'border-transparent text-muted'
+            } ${id === 'ask' ? 'lg:hidden' : ''} ${id === 'how' && tab === 'ask' ? 'lg:border-brand lg:font-bold lg:text-brand' : ''}`}
           >
-            {label}
+            <Icon size={20} className="shrink-0 max-sm:hidden" aria-hidden />
+            {copy.tabs[id]}
           </button>
         ))}
-      </div>
+      </nav>
 
-      <main className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4" aria-live="polite">
-        {messages.map((message) => (
-          <Message key={message.id} message={message} />
-        ))}
-        {busy && <p aria-label="Waiting for the reply">…</p>}
-        <div ref={end} />
-      </main>
+      {/* On a wide screen the chat stays beside the other pages. */}
+      <div className="flex min-h-0 flex-1 justify-center">
+        <div className={`relative min-w-0 flex-1 overflow-y-auto ${tab === 'ask' ? 'hidden lg:block' : ''}`}>
+          <div className="mx-auto max-w-[880px]">
+            <Suspense fallback={<Typing />}>
+              {tab === 'explore' ? (
+                <Explore language={language} copy={copy} onAsk={askNow} onDraft={draft} />
+              ) : (
+                <HowItWorks copy={copy} lastUpdated={lastUpdated} onStart={() => setTab('ask')} />
+              )}
+            </Suspense>
+          </div>
+        </div>
 
-      <div className="shrink-0 space-y-2 border-t border-line p-3">
-        {notice && (
-          <p role="alert" className="text-demo">
-            {notice}
-          </p>
-        )}
-        <form
-          className="flex items-center gap-2"
-          onSubmit={(event) => {
-            event.preventDefault();
-            send();
-          }}
+        <div
+          className={`min-h-0 w-full max-w-[560px] flex-col bg-white lg:flex lg:w-[460px] lg:shrink-0 lg:border-l lg:border-line ${
+            tab === 'ask' ? 'flex' : 'hidden'
+          }`}
         >
-          <button
-            type="button"
-            onClick={toggleMic}
-            disabled={busy && !recording}
-            aria-label={recording ? 'Stop recording' : 'Record a question'}
-            className={`flex size-14 shrink-0 items-center justify-center rounded-full text-white disabled:opacity-40 ${
-              recording ? 'animate-pulse bg-demo' : 'bg-brand'
-            }`}
-          >
-            {recording ? <Square size={28} /> : <Mic size={30} />}
-          </button>
-          <input
-            value={text}
-            onChange={(event) => setText(event.target.value)}
-            maxLength={500}
-            aria-label="Your question"
-            className="min-h-12 min-w-0 flex-1 rounded-lg border border-line px-3 text-[18px]"
-          />
-          <button type="submit" disabled={busy || recording} className="min-h-12 rounded-lg bg-brand px-4 font-bold text-white disabled:opacity-40">
-            Send
-          </button>
-        </form>
-        <label className="flex min-h-12 items-center justify-between">
-          Voice reply
-          <input
-            type="checkbox"
-            role="switch"
-            checked={voiceReply}
-            onChange={(event) => {
-              setVoiceReply(event.target.checked);
-              if (!event.target.checked) player.current?.pause();
-            }}
-            className="size-7 accent-brand"
-          />
-        </label>
+          <main ref={chatBox} className="min-h-0 flex-1 space-y-3 overflow-y-auto bg-page p-4" aria-live="polite">
+            {messages.map((message) => (
+              <Message key={message.id} message={message} copy={copy} />
+            ))}
+            {messages.length === 1 && !busy && (
+              <div className="rise pt-2">
+                <p className="mb-2 text-[16px] text-muted">{copy.tryAsking}</p>
+                <div className="flex flex-col items-start gap-2">
+                  {SUGGESTIONS[language].map((question) => (
+                    <button key={question} type="button" onClick={() => askNow(question)} className="chip text-left text-[18px]!">
+                      {question}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+            {busy && <Typing />}
+          </main>
+
+          <div className="shrink-0 space-y-1 border-t border-line p-3">
+            {notice && (
+              <p role="alert" className="text-demo">
+                {notice}
+              </p>
+            )}
+            <form
+              className="flex items-center gap-2"
+              onSubmit={(event) => {
+                event.preventDefault();
+                send();
+              }}
+            >
+              <button
+                type="button"
+                onClick={toggleMic}
+                disabled={busy && !recording}
+                aria-label={recording ? 'Stop recording' : 'Record a question'}
+                className={`flex size-14 shrink-0 items-center justify-center rounded-full text-white shadow-card disabled:opacity-40 ${
+                  recording ? 'ringing bg-demo' : 'bg-brand'
+                }`}
+              >
+                {recording ? <Square size={28} /> : <Mic size={30} />}
+              </button>
+              <input
+                ref={input}
+                value={text}
+                onChange={(event) => setText(event.target.value)}
+                maxLength={500}
+                aria-label="Your question"
+                placeholder={copy.placeholder}
+                className="min-h-12 min-w-0 flex-1 rounded-full border border-line px-4"
+              />
+              <button type="submit" disabled={busy || recording} aria-label={copy.send} className="flex size-12 shrink-0 items-center justify-center rounded-full bg-brand text-white disabled:opacity-40">
+                <SendHorizontal size={22} aria-hidden />
+              </button>
+            </form>
+            <label className="flex min-h-12 items-center justify-between px-1">
+              {copy.voice}
+              <input
+                type="checkbox"
+                role="switch"
+                checked={voiceReply}
+                onChange={(event) => {
+                  setVoiceReply(event.target.checked);
+                  if (!event.target.checked) player.current?.pause();
+                }}
+                className="switch"
+              />
+            </label>
+          </div>
+        </div>
       </div>
 
-      <footer className="shrink-0 border-t border-line px-3 py-2 text-center text-[18px] leading-snug text-muted">
-        <p>Records last updated: {lastUpdated ?? 'not yet'}</p>
+      <footer className="shrink-0 border-t border-line bg-white px-3 py-1.5 text-center text-[16px] leading-tight text-muted">
+        <p>Records last updated: {lastUpdated ? formatWhen(lastUpdated) : 'not yet'}</p>
         <p>Independent student prototype. Not a government service and not linked to any party. Do not share OTP or Aadhaar.</p>
       </footer>
     </div>
   );
 }
 
-function Message({ message }: { message: ChatMessage }) {
-  const { role, text, amounts, sources, office, shareText } = message;
-  if (role === 'user') {
-    return <p className="ml-auto w-fit max-w-[85%] rounded-2xl bg-brand-soft px-4 py-2 break-words">{text}</p>;
-  }
+function Typing() {
   return (
-    <div className="max-w-[92%] space-y-2">
-      <p className="w-fit rounded-2xl border border-line px-4 py-2 break-words">{text}</p>
-
-      {amounts && (
-        <dl className="rounded-xl border border-line p-3">
-          {(
-            [
-              ['Planned', amounts.planned],
-              ['Spent', amounts.spent],
-              ['Balance', amounts.balance],
-            ] as const
-          ).map(([label, value]) => (
-            <div key={label} className="flex justify-between gap-3">
-              <dt>{label}</dt>
-              <dd className="font-bold">{formatInr(value)}</dd>
-            </div>
-          ))}
-        </dl>
-      )}
-
-      {sources?.map((source) => (
-        <div key={source.url + source.title} className="rounded-xl border border-line p-3 break-words">
-          {source.isDemo && <p className="font-bold text-demo">DEMO DATA</p>}
-          <p className="font-bold">{source.title}</p>
-          <p>{source.issuer}</p>
-          <p className="text-muted">Last checked {source.checkedOn}</p>
-          <a href={source.url} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center text-brand underline">
-            Open source
-          </a>
-        </div>
+    <p aria-label="Waiting for the reply" className="flex w-fit gap-1.5 rounded-3xl border border-line bg-white px-4 py-4">
+      {[0, 150, 300].map((delay) => (
+        <i key={delay} className="dot size-2 rounded-full bg-brand" style={{ animationDelay: `${delay}ms` }} />
       ))}
-
-      {office && (
-        <div className="rounded-xl border border-brand p-3">
-          <p className="font-bold">{office.name}</p>
-          <ul className="list-disc pl-5">
-            {office.carry.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-          {office.phone && (
-            <a href={`tel:${office.phone}`} className="mt-2 flex min-h-12 items-center justify-center rounded-lg bg-brand font-bold text-white">
-              Call {office.phone}
-            </a>
-          )}
-        </div>
-      )}
-
-      {shareText && (
-        <a
-          href={buildWhatsAppUrl(shareText)}
-          target="_blank"
-          rel="noreferrer"
-          className="flex min-h-12 items-center justify-center rounded-lg bg-whatsapp font-bold text-white"
-        >
-          WhatsApp
-        </a>
-      )}
-    </div>
+    </p>
   );
 }

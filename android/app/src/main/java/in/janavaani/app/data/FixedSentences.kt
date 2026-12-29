@@ -1,21 +1,21 @@
 package in.janavaani.app.data
 
 /**
- * Exact fixed sentences from PRD section 5. Do not edit wording.
+ * Exact fixed sentences from PRD section 5 and lib/constants.js. Do not edit wording.
  */
 object FixedSentences {
     fun greeting(language: AppLanguage): String = when (language) {
-        AppLanguage.TE -> "నమస్తే! నేను జనవాణి. ప్రభుత్వ పనులు, నిధులు, పథకాలు లేదా సమాచార హక్కు గురించి అడగండి."
-        AppLanguage.EN -> "Namaste! I am Jana Vaani. Ask me about government works, money, schemes or your right to information."
-        AppLanguage.HI -> "नमस्ते! मैं जन वाणी हूँ। सरकारी काम, खर्च, योजनाओं या सूचना के अधिकार के बारे में पूछिए।"
-        AppLanguage.TENGLISH -> "నమస్తే! నేను Jana Vaani. Government works, funds, schemes లేదా RTI గురించి అడగండి."
+        AppLanguage.TE -> "నమస్కారం! నేను మీ జనవాణి. చెప్పండి, మీకు ఏ సహాయం కావాలి?"
+        AppLanguage.EN -> "Namaste! I am your Jana Vaani. Tell me, what help do you need?"
+        AppLanguage.HI -> "नमस्कार! मैं आपकी जन वाणी हूँ। बताइए, आपको क्या मदद चाहिए?"
+        AppLanguage.TENGLISH -> "నమస్కారం! నేను మీ Jana Vaani. చెప్పండి, మీకు ఏ help కావాలి?"
     }
 
     fun outOfScope(language: AppLanguage): String = when (language) {
-        AppLanguage.TE -> "నేను ప్రభుత్వ రికార్డులు, పనులు, పథకాలు, సమాచార హక్కు విషయాల్లో మాత్రమే సహాయం చేస్తాను."
-        AppLanguage.EN -> "I can only help with government records, works, schemes and the right to information."
-        AppLanguage.HI -> "मैं केवल सरकारी रिकॉर्ड, काम, योजनाओं और सूचना के अधिकार में मदद करती हूँ।"
-        AppLanguage.TENGLISH -> "నేను government records, works, schemes, RTI విషయాల్లో మాత్రమే help చేస్తాను."
+        AppLanguage.TE -> "క్షమించండి, దీనిలో సహాయం చేయలేను. నేను ఆంధ్రప్రదేశ్ ప్రభుత్వ శాఖలు, సేవలు, రికార్డుల విషయాల్లో మాత్రమే సహాయం చేస్తాను."
+        AppLanguage.EN -> "Sorry, I cannot help with that. I can only help with Andhra Pradesh government departments, services and records."
+        AppLanguage.HI -> "माफ़ कीजिए, इसमें मैं मदद नहीं कर सकती। मैं केवल आंध्र प्रदेश सरकार के विभागों, सेवाओं और रिकॉर्ड में मदद करती हूँ।"
+        AppLanguage.TENGLISH -> "Sorry, దీనిలో help చేయలేను. నేను AP government departments, services, records విషయాల్లో మాత్రమే help చేస్తాను."
     }
 
     fun error(language: AppLanguage): String = when (language) {

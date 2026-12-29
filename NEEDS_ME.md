@@ -2,6 +2,12 @@
 
 Nothing here stops the website from working. Never paste a key into chat or commit it.
 
+## 0. The `upgrade` branch
+
+It is not live. To try it first: `git checkout upgrade`, then `npm run dev`. To put it live, merge it into `main` and push.
+
+Have someone read the new Telugu and Hindi labels in `src/lib/copy.ts` (from `card:` to `reload:` in each language).
+
 ## 1. Voice Agents key, so GitHub can fill the Sarvam knowledge bases (about 3 minutes)
 
 The key in `.env.local` works for answers and voice. The knowledge base API refuses it ("Invalid API key format"): it needs a different key.
@@ -40,7 +46,7 @@ The live agent (version 1) already answers from the new documents, because it as
 - Confirm the planned village figures against eGramSwaraj. Until then they stay marked DEMO DATA.
 - Call the offices before adding any phone number.
 - Try the microphone on a real phone.
-- `API_BASE_URL` in the Android app is empty, so it shows mock answers until your friend sets it to `https://jana-vaani-chi.vercel.app`.
+- The Android app now points at the live site and its build is fixed, but nobody has run it. Build it on GitHub (Actions → Android app) and try the APK on a phone.
 
 ## 5. The file I could not find
 

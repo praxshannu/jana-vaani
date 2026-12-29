@@ -1,6 +1,6 @@
 # DECISIONS.md
 
-1. `API_BASE_URL` is configured as a single `BuildConfig.API_BASE_URL` string in `app/build.gradle.kts` (default `""` for mock mode) so switching to a live backend requires changing one line without adding extra UI controls outside section 9.
+1. `API_BASE_URL` is one `BuildConfig` string. It defaults to the live site; the Gradle property `apiBaseUrl` overrides it, and an empty value gives mock mode (changed 30 December 2026).
 2. In mock mode (`API_BASE_URL` blank), Example C returns the fixed `out_of_scope` sentence in the currently selected language (`te`, `en`, `hi`, or `tenglish`) with `lastUpdated = "2026-12-29T12:00:00Z"`, matching Example A and B.
 3. In mock mode, tapping the mic still requests `RECORD_AUDIO` and records AAC/MP4 (max 25 s) to verify Android recording, then asks the user to type or set `API_BASE_URL` because `/api/transcribe` requires the backend.
 4. `AudioRecorder` uses AAC-LC at 44.1 kHz, 64 kbps mono in an `.mp4` container (~200 KB for 25 s, well below the 4 MB upload limit).

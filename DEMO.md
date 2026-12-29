@@ -15,7 +15,7 @@ Open https://jana-vaani-chi.vercel.app on a phone-width window. Pick the languag
 
 **If asked**
 
-- *All government data?* No. Seven sources and 35 documents today. Adding a source is one entry in `data/watchlist.json`.
+- *All government data?* No. 35 documents today, from a watch list of official pages. Adding a source is one entry in `data/watchlist.json`.
 - *Fully automatic?* Four sources are. Three open only from India, so we refresh those from a laptop.
 - *Phone?* The phone agent asks the same backend. Say it is live only if you have tested the call that day.
 - *Backup:* record this once in advance, in case the network fails.

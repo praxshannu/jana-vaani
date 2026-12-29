@@ -1,4 +1,17 @@
-# Status, 29 December 2026, late evening IST
+# Status
+
+## Upgrade branch, 30 December 2026 (not merged, not live)
+
+| Item | State | How it was checked, or why not |
+|---|---|---|
+| Restructure and place data | Working | 1,424 replies, AI prompts and page strings identical before and after |
+| Safety and API fixes | Working | New tests; no live AI call was made |
+| Website changes | See the last line of this table | Unit tests, type check and build |
+| Developer setup and CI | Partial | Checks pass on this Mac. The GitHub workflows have not run |
+| Android fixes | Not compiled | No Android SDK on this Mac. `.github/workflows/android.yml` builds it on the first push |
+
+The sections below describe the live site as of 29 December.
+
 
 Live: https://jana-vaani-chi.vercel.app. **Working** means it was run, and how is stated. Steps only Praveen can do are in `NEEDS_ME.md`.
 

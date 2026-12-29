@@ -15,20 +15,16 @@ Kotlin and Jetpack Compose client for **Jana Vaani**, implementing **PART = ANDR
 1. Open the `android/` directory in Android Studio (Ladybug or newer recommended).
 2. Let Gradle sync.
 3. Run on an Android device or emulator (API 26+).
-4. The app starts in **mock mode** (`API_BASE_URL = ""`):
+4. The app talks to the live site by default. For **mock mode** build with an empty address (`gradle assembleDebug -PapiBaseUrl=`):
    - Contains `"road"` or `"రోడ్"` → Example A (`answered`, ₹5,00,000 / ₹3,20,000 / ₹1,80,000, DEMO source)
    - Contains `"bridge"` or `"వంతెన"` → Example B (`no_evidence`, Panchayat Secretary, WhatsApp share text)
    - Anything else → Example C (`out_of_scope`, fixed sentence)
 
-## Connecting to the Live Backend
+## Using another backend
 
-Set the single `API_BASE_URL` value in `app/build.gradle.kts` (no trailing slash):
+The default is `https://jana-vaani-chi.vercel.app`. Pass `-PapiBaseUrl=https://your-backend` (no trailing slash) to Gradle, or add `apiBaseUrl=...` to `gradle.properties`.
 
-```kotlin
-buildConfigField("String", "API_BASE_URL", "\"https://your-jana-vaani-backend.vercel.app\"")
-```
-
-Rebuild and run. Voice transcription (`/api/transcribe`), grounded answers (`/api/ask`), voice replies (`/api/speak`), and footer freshness (`/api/health`) will automatically switch to the live backend.
+There is no Gradle wrapper in the repository. Android Studio creates one; GitHub builds with Gradle 8.11.1 (`.github/workflows/android.yml`).
 
 ## Testing Checklist (PRD Section 10)
 

@@ -111,7 +111,8 @@ test('with no record the reply names the department, what to carry and 1100', as
     assert.match(r.reply, /1100/, language);
     assert.match(r.office.name, department, language);
     assert.equal(r.office.phone, null);
-    assert.deepEqual(r.office.carry, ['any bill, card, receipt or earlier application about this']);
+    assert.equal(r.office.carry.length, 1);
+    assert.match(r.office.carry[0], carry, language);
     assert.match(r.shareText, /1100/, language);
     assert.deepEqual(Object.keys(r.office), ['name', 'phone', 'carry']);
   }

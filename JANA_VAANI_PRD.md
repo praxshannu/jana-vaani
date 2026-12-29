@@ -87,10 +87,10 @@ Approaches considered: (a) one backend, three screens: **chosen**, because facts
 | no_evidence | en | I cannot find evidence for that in the government records I have. Please contact {office}. |
 | no_evidence | hi | मेरे पास के सरकारी रिकॉर्ड में इसका प्रमाण नहीं मिला। कृपया इनसे संपर्क करें: {office}. |
 | no_evidence | tenglish | నా దగ్గర ఉన్న government records లో దీనికి evidence దొరకలేదు. Please వీరిని contact చేయండి: {office}. |
-| out_of_scope | te | క్షమించండి, దీనిలో సహాయం చేయలేను. నేను ఆంధ్రప్రదేశ్ ప్రభుత్వ శాఖలు, సేవలు, రికార్డుల విషయాల్లో మాత్రమే సహాయం చేస్తాను. |
-| out_of_scope | en | Sorry, I cannot help with that. I can only help with Andhra Pradesh government departments, services and records. |
-| out_of_scope | hi | माफ़ कीजिए, इसमें मैं मदद नहीं कर सकती। मैं केवल आंध्र प्रदेश सरकार के विभागों, सेवाओं और रिकॉर्ड में मदद करती हूँ। |
-| out_of_scope | tenglish | Sorry, దీనిలో help చేయలేను. నేను AP government departments, services, records విషయాల్లో మాత్రమే help చేస్తాను. |
+| out_of_scope | te | క్షమించండి, దీనిలో సహాయం చేయలేను. నేను ఆంధ్రప్రదేశ్, కేంద్ర ప్రభుత్వ శాఖలు, సేవలు, రికార్డుల విషయాల్లో మాత్రమే సహాయం చేస్తాను. |
+| out_of_scope | en | Sorry, I cannot help with that. I can only help with Andhra Pradesh government departments, and with central government services and records. |
+| out_of_scope | hi | माफ़ कीजिए, इसमें मैं मदद नहीं कर सकती। मैं केवल आंध्र प्रदेश और केंद्र सरकार के विभागों, सेवाओं और रिकॉर्ड में मदद करती हूँ। |
+| out_of_scope | tenglish | Sorry, దీనిలో help చేయలేను. నేను AP, central government departments, services, records విషయాల్లో మాత్రమే help చేస్తాను. |
 | follow_up | te | నేను మీకు ఏ విషయంలో సహాయం చేయగలను? |
 | follow_up | en | What can I help you with? |
 | follow_up | hi | मैं आपकी किस विषय में मदद कर सकती हूँ? |

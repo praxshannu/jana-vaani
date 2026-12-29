@@ -67,7 +67,7 @@
    "code": "FIN",
    "name": "Finance",
    "name_te": "ఆర్థిక శాఖ",
-   "handles": "state budget, treasury, government pension payments to retired staff"
+   "handles": "state budget, treasury, pension of retired government staff only"
   },
   {
    "code": "GAD",
@@ -169,7 +169,7 @@
    "code": "PRR",
    "name": "Panchayat Raj and Rural Development",
    "name_te": "పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి",
-   "handles": "village roads, village drinking water, street lights, drains, MGNREGA job card, social pensions, self help groups"
+   "handles": "village roads, village drinking water, street lights, drains, MGNREGA job card, monthly pension for old, widowed or disabled people, self help groups"
   },
   {
    "code": "REV",

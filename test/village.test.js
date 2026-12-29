@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import ask from '../api/ask.js';
+import { otherVillage } from '../lib/sectors.js';
 import { fakeSarvam, pick, post } from './helpers.js';
 
 const send = async (question, language, history = [], ...replies) => {
@@ -58,4 +59,9 @@ test('on the AI path too, work records are dropped for another village', async (
   const ours = await send('roads in our village', 'en', [], pick({ recordIds: ['work-road-122284576'] }), 'A road work is planned.');
   assert.equal(ours.r.status, 'answered');
   assert.match(ours.calls[1].body.messages[0].content, /Thotlapalem village/);
+});
+
+test('a central scheme named Gram something is not taken as another village', () => {
+  for (const q of ['What is the Viksit Gram Swaraj Yojana?', 'When is the next Gram Sabha?', 'Pradhan Mantri Gram Sadak Yojana']) assert.equal(otherVillage(q), false, q);
+  assert.equal(otherVillage('roads in Kothuru Gram'), true);
 });

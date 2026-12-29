@@ -15,7 +15,7 @@ export function fakeSarvam(...replies) {
 const chat = (content) => ({ choices: [{ message: { role: 'assistant', content } }] });
 
 export const pick = (over = {}) => ({
-  pick: { inScope: true, isGreeting: false, recordIds: ['work-122298769'], wantsContact: false, issueType: 'moneyQuestion', departmentCode: 'none', ...over },
+  pick: { inScope: true, isGreeting: false, recordIds: ['work-122298769'], wantsContact: false, issueType: 'moneyQuestion', departmentCode: 'none', level: 'state', searchWords: '', ...over },
 });
 
 export const post = (route, body) =>

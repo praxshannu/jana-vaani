@@ -26,5 +26,19 @@
     "kb": "national",
     "department": "PRR",
     "match": "Guide_Line_Sanitation"
-  }
+  },
+  {
+    "url": "https://uidai.gov.in/",
+    "kb": "national",
+    "department": "UID",
+    "match": "Charter|FAQ",
+    "max": 3
+  },
+  { "url": "https://www.epfo.gov.in/employee-documents/", "kb": "national", "department": "LAB", "max": 3 },
+  { "url": "https://www.epfo.gov.in/employer-documents/", "kb": "national", "department": "LAB", "max": 3 },
+  { "url": "https://lokayukta.ap.gov.in/downloads.html", "kb": "ap", "department": "LOK", "max": 3 },
+  { "url": "https://lokayukta.ap.gov.in/rti.html", "kb": "ap", "department": "LOK", "max": 3 },
+  { "url": "https://pmay-urban.gov.in/bookpublications", "kb": "national", "department": "HOU", "max": 3 },
+  { "url": "https://pmay-urban.gov.in/credit-linked-subsidy-scheme", "kb": "national", "department": "HOU", "max": 3 },
+  { "url": "https://www.mha.gov.in/downloads", "kb": "national", "department": "MHA", "max": 3 }
 ]

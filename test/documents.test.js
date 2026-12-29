@@ -65,7 +65,7 @@ test('a document answer names the page, the office and what to carry, and warns 
   assert.match(r.sources[0].url, /RegistrationFees\.pdf#page=3$/);
   assert.equal(r.office.carry.length, 1);
   assert.match(r.shareText, /Source: https:\/\/registration\.ap\.gov\.in\//);
-  assert.deepEqual(Object.keys(r), ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated']);
+  assert.deepEqual(Object.keys(r), ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated', 'decision']);
 });
 
 test('a number or quote that is not in the document is refused, then there is no record', async () => {

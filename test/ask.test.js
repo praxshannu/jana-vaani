@@ -21,7 +21,7 @@ test('a work with spending returns amounts, source and no office', async () => {
   assert.equal(r.office, null);
   assert.equal(r.shareText, null);
   assert.ok('lastUpdated' in r);
-  assert.deepEqual(Object.keys(r), ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated']);
+  assert.deepEqual(Object.keys(r), ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated', 'decision']);
 });
 
 test('LLM calls use the PRD model settings', async () => {

@@ -109,7 +109,9 @@ test('the PDF behind a notice page is read, and an undated PDF says so', async (
     'https://x.gov.in/document/n1/': page() + '<a href="https://cdn.s3waas.gov.in/n1.pdf">PDF</a>',
     'https://cdn.s3waas.gov.in/n1.pdf': '%PDF n1', 'https://x.gov.in/files/LandFees.pdf': '%PDF fees',
   };
-  const out = await update(empty(), [AP], { get: web(pages), now: NOW, read });
+  // Two files with the same words would be one document, so each has its own.
+  const own = async (bytes) => [TEXT + Buffer.from(bytes)];
+  const out = await update(empty(), [AP], { get: web(pages), now: NOW, read: own });
   const notice = out.documents.find((d) => d.publishedOn);
   assert.deepEqual([notice.title, notice.publishedOn, notice.issuer], ['Road grant & rules', '2026-10-29', 'x.gov.in']);
   const fees = out.documents.find((d) => !d.publishedOn);

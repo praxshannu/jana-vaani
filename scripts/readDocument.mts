@@ -1,5 +1,8 @@
 // Turns an official PDF into page texts, or says why it must not be kept.
 import { extractText, getDocumentProxy } from 'unpdf';
+import { readable } from '../lib/extract.js';
+
+export { readable };
 
 export type Page = { page: number; text: string };
 
@@ -19,14 +22,6 @@ export function listsPeople(title: string, text: string): boolean {
     count(text, /\b(?:Sri|Shri|Smt|Kum|Mr|Mrs|Dr|Ms(?!\.? ?No))\b\.? ?[A-Z]/g) >= 6 || // "G.O.Ms.No." is not a person
     count(text, /seniority list|list of (?:candidates|beneficiaries|applicants|employees)|father'?s name|name of the (?:candidate|employee|beneficiary)/gi) >= 2
   );
-}
-
-// Scans read by a machine, and Indian language PDFs whose letters come out broken, are not usable text.
-const COMMON = /^(?:the|of|and|to|in|is|for|or|a|by|be|on|as|with|any|at|from|not|shall|per|under|fee|fees)$/i;
-export function readable(text: string): boolean {
-  const tokens = text.split(/\s+/).filter(Boolean);
-  const plain = tokens.filter((t) => /^[\x20-\x7e\u2010-\u2026\u20b9]+$/.test(t)).length;
-  return tokens.length >= 20 && plain / tokens.length > 0.9 && tokens.filter((t) => COMMON.test(t)).length / tokens.length > 0.05;
 }
 
 // One person's mobile number or email can sit in a document that is otherwise fine.
@@ -53,7 +48,7 @@ export async function readBytes(res: Response): Promise<Uint8Array> {
 }
 
 export async function readPdf(bytes: Uint8Array): Promise<string[]> {
-  const pdf = await getDocumentProxy(bytes);
+  const pdf = await getDocumentProxy(new Uint8Array(bytes)); // a copy: the reader takes the bytes away
   if (pdf.numPages > MAX_PAGES) throw new Error(`Too long: ${pdf.numPages} pages`);
   return (await extractText(pdf, { mergePages: false })).text;
 }
@@ -63,5 +58,5 @@ export function usablePages(title: string, texts: string[]): { pages: Page[] } |
   if (texts.join('').replace(/\s/g, '').length < 200) return { skip: 'No text in it (scanned)' };
   if (listsPeople(title, texts.join('\n'))) return { skip: 'Lists people' };
   const pages = texts.map((text, i) => ({ page: i + 1, text: withoutContacts(tidy(text)) })).filter((p) => readable(p.text));
-  return pages.length ? { pages } : { skip: 'Text is not readable English' };
+  return pages.length ? { pages } : { skip: 'Text is not readable (letters broken in the file)' };
 }

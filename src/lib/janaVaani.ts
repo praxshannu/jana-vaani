@@ -44,6 +44,22 @@ export interface OfficeItem {
   carry: string[];
 }
 
+export interface NextStep {
+  text: string;
+  url: string | null;
+}
+
+// Sent back with the next question, so a place or matter named earlier still counts.
+export type Memory = Record<string, string | null>;
+
+export interface Decision {
+  mode: 'answer' | 'route' | 'clarify' | 'answer_and_route';
+  departmentCode: string | null;
+  secondary: string[];
+  nextSteps: NextStep[];
+  memory: Memory;
+}
+
 export interface AskResponse {
   status: 'answered' | 'no_evidence' | 'out_of_scope' | 'error';
   reply: string;
@@ -52,6 +68,7 @@ export interface AskResponse {
   office: OfficeItem | null;
   shareText: string | null;
   lastUpdated: string | null;
+  decision?: Decision | null;
 }
 
 export interface TranscribeResponse {
@@ -71,6 +88,7 @@ export interface ChatMessage {
   sources?: SourceItem[];
   office?: OfficeItem | null;
   shareText?: string | null;
+  nextSteps?: NextStep[];
   greeting?: boolean;
   // Set on a failed reply: the question to send again.
   retry?: string;
@@ -153,11 +171,12 @@ export const apiHealth = () => request<HealthResponse>('/api/health', undefined,
 export async function apiAsk(
   question: string,
   language: AppLanguage,
-  history: HistoryItem[]
+  history: HistoryItem[],
+  memory?: Memory | null
 ): Promise<AskResponse> {
   try {
     // Longer than the others: a document answer can take several AI calls.
-    return await request<AskResponse>('/api/ask', { question, language, history }, 60_000);
+    return await request<AskResponse>('/api/ask', { question, language, history, ...(memory && { memory }) }, 60_000);
   } catch {
     return {
       status: 'error',

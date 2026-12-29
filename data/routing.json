@@ -1,0 +1,313 @@
+{
+  "note": "Routing words written by hand from the 'handles' hints in departments.json. They choose where to send a question. They are never shown to a citizen as a fact. '~' marks a weak word that counts half. See docs/KNOWLEDGE_BASE.md to add a department.",
+  "departments": {
+    "AGC": {
+      "en": "market yard, sell crop, sell crops, selling crops, crop price, crop prices, crop loan, rythu bazar, rythu bazaar, raithu bazar, cooperative society, cooperative bank, agriculture, farming, ~farmer, ~farmers, fertilizer, fertiliser, pesticide, seeds, crop insurance, horticulture, sericulture, crop damage, support price, tractor subsidy, drip irrigation subsidy, rythu, raitu, panta ammali, pantalu ammali, panta, ~pantalu, eruvulu, vittanalu, annadata sukhibhava, pm kisan, soil test, godown, enam, kisan, fasal, khad, yard, mirchi yard, cotton yard, subsidised seeds, remunerative price, msp",
+      "te": "మార్కెట్ యార్డ్, రైతు బజార్, రైతు, పంట, ఎరువు, విత్తన, సహకార సంఘ, వ్యవసాయ, పురుగు మందు, అన్నదాత, మద్దతు ధర, గిట్టుబాటు ధర, మార్కెట్లో, మిర్చి యార్డ్, సబ్సిడీ విత్తన",
+      "hi": "मंडी, रैतु बाज़ार, किसान, फसल, फ़सल, खाद, बीज, सहकारी समिति, कृषि, खेती, कीटनाशक, समर्थन मूल्य"
+    },
+    "AHF": {
+      "en": "veterinary, veterinary doctor, vet doctor, animal husbandry, cattle, livestock, dairy, milk society, fish farming, fisheries, fishermen, fisherman, fish pond, aquaculture, shrimp, prawn, poultry farm, poultry, goat farming, sheep farming, buffalo loan, fodder, pasuvu, pasuvula, pasuvula doctor, pasuvaidyudu, chepala, chepalu, royyalu, matsyakara, gede, gedelu, aavu, palu, pashu, machli palan, boat subsidy, livestock insurance, buffalo, buffaloes, cow, cows, goat, goats, animal vaccine, goats and sheep, sheep, sheeps",
+      "te": "పశువ, పశువైద్య, పాడి, డెయిరీ, చేప, మత్స్య, రొయ్య, గేదె, ఆవు, గొర్రె, మేక, కోళ్ల, పశుగ్రాస, పశువుల డాక్టర్, పశువుల ఆసుపత్రి, పశు వైద్య",
+      "hi": "पशु, पशु चिकित्स, डेयरी, मछली, मत्स्य, मछुआर, गाय, भैंस, बकरी, मुर्गी पालन, चारा, पशु अस्पताल, जानवरों का डॉक्टर"
+    },
+    "BCW": {
+      "en": "bc scholarship, bc hostel, bc corporation, bc loan, bc welfare, bc student, backward class, backward classes, obc, bc study circle, bc caste loan, bc community, kapu corporation, ~bc, bc certificate for scholarship, adarana, bc vidyarthi",
+      "te": "బీసీ, బి.సి, వెనుకబడిన తరగత, కాపు కార్పొరేషన్, ఆదరణ",
+      "hi": "बीसी, ओबीसी, पिछड़ा वर्ग, पिछड़े वर्ग"
+    },
+    "EFS": {
+      "en": "pollution, polluting, factory smoke, smoke from factory, industrial waste, chemical waste, chemical smell, dirty water from factory, factory waste, factory dirty water, noise pollution, loudspeaker noise, forest, forest officer, wildlife, tree cutting, cutting trees, trees cut, cut down trees, cut a tree, sandalwood, red sanders, wild animals, elephant, monkeys, snake catcher, environment, plastic ban, kalushyam, adavi, chetlu kotte, chettu kotte, chetlu narik, chetlu, pradushan, jungle, van vibhag, dirty water, wild boar, wild boars, wild pigs, bears, peddha chettu, chettu",
+      "te": "కాలుష్య, అడవి, అటవీ, చెట్లు నరిక, చెట్లు కొట్ట, చెట్టు, చెట్లు, వన్యప్రాణ, ఏనుగు, పొగ, పర్యావరణ, ఎర్రచందన, అడవి పంది, మురికి నీరు",
+      "hi": "प्रदूषण, जंगल, वन विभाग, वन्यजीव, पेड़, धुआँ, धुआं, पर्यावरण, हाथी, कारखाने का गंदा पानी, गंदा पानी, जंगली सूअर"
+    },
+    "EHE": {
+      "en": "college, degree college, engineering college, university, fee reimbursement, college fee, college fees, degree admission, engineering admission, eapcet, eamcet, ecet, icet, polytechnic, degree certificate, tuition fee reimbursement, vidya deevena, jnanabhumi, jnana bhumi, intermediate college, junior college, btech, b tech, pg admission, counselling seat, kalasala, vishwavidyalaya, college lo seat, phd, research scholar",
+      "te": "కళాశాల, కాలేజీ, కాలేజ్, విశ్వవిద్యాలయ, యూనివర్సిటీ, డిగ్రీ, ఇంజనీరింగ్, ఫీజు రీయింబర్స్, జ్ఞానభూమి, ఉన్నత విద్య",
+      "hi": "कॉलेज, कालेज, विश्वविद्यालय, यूनिवर्सिटी, डिग्री, इंजीनियरिंग, फीस प्रतिपूर्ति, फीस रीइंबर्स, उच्च शिक्षा"
+    },
+    "ENE": {
+      "en": "electricity, electricity bill, power cut, power cuts, no power, no current, current bill, current cut, current ledu, current poyindi, current ravatledu, new power connection, new electricity connection, transformer, electric pole, electric wire, hanging wire, low voltage, voltage, meter reading, power supply, rooftop solar, solar panel, solar pump, power bill, line man, lineman, discom, apspdcl, apepdcl, apcpdcl, vidyut, karentu, bijli, bijli bill, bijli nahi, load shedding, current meter, electricity meter, electricity pole, electric shock pole, power pole, light bill",
+      "te": "కరెంట్, కరెంటు, విద్యుత్, ట్రాన్స్‌ఫార్మర్, ట్రాన్స్ఫార్మర్, లైన్ మ్యాన్, లైన్‌మ్యాన్, వోల్టేజ్, సోలార్",
+      "hi": "बिजली, करंट, ट्रांसफार्मर, ट्रांसफॉर्मर, वोल्टेज, लाइनमैन, सोलर"
+    },
+    "ESE": {
+      "en": "school, schools, government school, school admission, enroll a child, enrol child, child in school, admission for my child, teacher, teachers, mid day meal, midday meal, school building, school toilet, school uniform, school books, textbooks, tenth class, 10th class, ssc certificate, ssc marks, ssc exam, right to education, rte admission, transfer certificate, headmaster, badi, badilo, pillalni badilo, paatashala, patasala, thalliki vandanam, dokka seethamma, vidyalaya, vidya kanuka, bachon ka school, tc from school",
+      "te": "పాఠశాల, బడి, బడిలో, స్కూల్, స్కూలు, టీచర్, ఉపాధ్యాయ, మధ్యాహ్న భోజన, పదో తరగతి, తల్లికి వందనం, యూనిఫాం, పాఠ్యపుస్తక",
+      "hi": "स्कूल, विद्यालय, पाठशाला, शिक्षक, टीचर, मिड डे मील, मध्याह्न भोजन, दसवीं, पाठ्यपुस्तक, हेडमास्टर"
+    },
+    "EWS": {
+      "en": "ews, ews certificate, ews loan, ews scheme, ews reservation, economically weaker, economically weaker section, brahmin corporation, arya vysya corporation, kshatriya corporation, reddy corporation, kamma corporation, upper caste poor, oc poor, ews quota",
+      "te": "ఈడబ్ల్యూఎస్, ఆర్థికంగా వెనుకబడిన, బ్రాహ్మణ కార్పొరేషన్, ఆర్థికంగా బలహీన",
+      "hi": "ईडब्ल्यूएस, आर्थिक रूप से कमज़ोर, आर्थिक रूप से कमजोर, ब्राह्मण निगम"
+    },
+    "FCS": {
+      "en": "ration, ration card, ration shop, ration dealer, ration rice, rice card, white card, gas cylinder, free gas, deepam, gas connection, gas subsidy, paddy procurement, sell paddy, paddy money, paddy payment, civil supplies, rice not given, ration biyyam, biyyam, karthi, dhanyam, dhanyam dabbulu, kirana ration, dealer not giving, add name in ration card, ration kaard, cylinder, vadlu, vari dhanyam, fair price shop, rashan, rashan card, sold paddy, paddy, paddy procurement money",
+      "te": "రేషన్, రేషన్ కార్డు, బియ్యం, గ్యాస్ సిలిండర్, దీపం, ధాన్యం, పౌర సరఫరా, రేషన్ డీలర్, సిలిండర్",
+      "hi": "राशन, राशन कार्ड, गैस सिलेंडर, सिलेंडर, धान, चावल, राशन दुकान, राशन डीलर, दीपम"
+    },
+    "FIN": {
+      "en": "state budget, budget of the state, treasury, treasury office, retired government employee, retired employee pension, government employee pension, retired teacher pension, retired from government, family pension of government, gpf, pay slip, dearness allowance, da arrears, prc, pay revision, retired government, service pension, retirement benefits, gratuity, pensioner of government, salary bill, retire ayyanu, retire ayina, ap budget, commercial tax arrears, cfms, sarkari naukri se retire",
+      "te": "రాష్ట్ర బడ్జెట్, ఖజానా, ట్రెజరీ, రిటైర్డ్, రిటైర్, పదవీ విరమణ, విశ్రాంత ఉద్యోగ, పీఆర్సీ, ఆర్థిక శాఖ, గ్రాట్యుటీ",
+      "hi": "राज्य बजट, राज्य का बजट, कोषागार, ट्रेजरी, रिटायर, सेवानिवृत्त, महंगाई भत्ता, ग्रेच्युटी, वित्त विभाग"
+    },
+    "GAD": {
+      "en": "government order, government orders, g o copy, go number, go copy, appsc, group 1, group 2, group two, appsc exam, public service commission, anti corruption, acb, bribe, asking bribe, asking money for work, lancham, lancham adugutunnaru, lokayukta, information department, protocol, rishwat, official gazette, secretariat general administration, group exams, corrupt official, g.o., g.o. issued, download g.o., goir",
+      "te": "ప్రభుత్వ ఉత్తర్వు, జీవో, జీఓ, ఏపీపీఎస్సీ, గ్రూప్ 1, గ్రూప్ 2, అవినీతి నిరోధక, లంచం, లోకాయుక్త, సాధారణ పరిపాలన",
+      "hi": "सरकारी आदेश, शासनादेश, एपीपीएससी, रिश्वत, भ्रष्टाचार निरोधक, लोकायुक्त, घूस, सामान्य प्रशासन"
+    },
+    "GWS": {
+      "en": "village secretariat, ward secretariat, grama sachivalayam, sachivalayam, secretariat timings, secretariat services, ward volunteer, volunteer, volunteers, digital assistant, secretariat staff, secretariat closed, village volunteer, welfare assistant, sachivalayam lo, gram sachivalay, meeseva, mee seva",
+      "te": "సచివాలయ, గ్రామ సచివాలయ, వార్డు సచివాలయ, వాలంటీర్, మీసేవ, మీ సేవ, డిజిటల్ అసిస్టెంట్",
+      "hi": "सचिवालय, ग्राम सचिवालय, वार्ड सचिवालय, वॉलंटियर, वालंटियर, मीसेवा"
+    },
+    "HMF": {
+      "en": "hospital, government hospital, health card, aarogyasri, arogyasri, vaidya seva, ntr vaidya seva, medicine, medicines, ambulance, vaccination, vaccine, vaccination centre, primary health centre, phc, doctor not, no doctor, doctor, nurse, operation free, free surgery, surgery, cancer treatment, dialysis, kidney, pregnant, delivery hospital, asha worker, health camp, dengue, malaria, fever survey, aasupatri, asupatri, aspatri, mandulu, vaidyam, dawa, dawai, aspatal, blood bank, food poisoning, treatment",
+      "te": "ఆసుపత్రి, ఆస్పత్రి, హాస్పిటల్, ఆరోగ్యశ్రీ, ఆరోగ్య, వైద్య సేవ, వైద్యం, మందులు, టీకా, అంబులెన్స్, డాక్టర్, గర్భిణి, శస్త్రచికిత్స, డయాలసిస్",
+      "hi": "अस्पताल, हॉस्पिटल, आरोग्यश्री, स्वास्थ्य, दवा, टीका, एम्बुलेंस, एंबुलेंस, डॉक्टर, इलाज, गर्भवती, डायलिसिस, ऑपरेशन"
+    },
+    "HOM": {
+      "en": "police, police station, fir, stolen, theft, thief, robbery, missing person, missing, cyber fraud, cyber crime, online fraud, online cheating, money cheated online, traffic, traffic challan, challan, fire service, fire station, fire noc, passport verification police, harassment, eve teasing, drugs, ganja, cheating case, lost phone, phone lost, phone stolen, dongatanam, dongilincharu, dongalu, donga, chori, police complaint, gambling, rowdy, jail, prisoner, domestic violence, drunk drivers, hacked, upi fraud, took money online, online mosam, mosam, cheated, fraud, otp fraud",
+      "te": "పోలీసు, పోలీస్, ఎఫ్ఐఆర్, దొంగ, దొంగతన, సైబర్, ట్రాఫిక్, చలానా, అగ్నిమాపక, వేధింపు, గంజాయి, మోసం, తప్పిపోయ",
+      "hi": "पुलिस, थाना, एफआईआर, चोरी, चोर, साइबर, ट्रैफिक, चालान, दमकल, लापता, ठगी, धोखाधड़ी, उत्पीड़न, गांजा"
+    },
+    "HOU": {
+      "en": "housing scheme, government house, house site, house patta, house construction bill, house bill amount, own house, build a house, build house, housing loan scheme, ntr housing, pmay, pmay house, indiramma house, jagananna colony, housing colony, tidco, tidco house, free house, illa sthalam, illu kattukodaniki, illu kattu, illu kaavali, illu kavali, house for poor, basement bill, ghar banane, makaan, sarkari ghar, home for the poor, housing, illu kattukovadaniki bill, own home",
+      "te": "ఇంటి స్థలం, ఇళ్ల స్థల, ఇల్లు కట్టు, ఇల్లు కావాలి, ఇంటి నిర్మాణ, గృహ నిర్మాణ, పక్కా ఇల్లు, టిడ్కో, ఇళ్ల పట్టా, హౌసింగ్, సొంత ఇల్లు, ఇల్లు ఇస్తు, ఇల్లు కట్టు, ఇంటి బిల్లు",
+      "hi": "आवास, मकान, घर बनाने, घर बनवाने, आवास योजना, पक्का घर, मकान की जगह, घर की जगह"
+    },
+    "ICD": {
+      "en": "irrigation, irrigation canal, canal, canal water, dam, reservoir, project water, ground water, groundwater, borewell permission, bore well permission, borewell, lift irrigation, polavaram, field channel, water for fields, water for crops, tail end, flood bank, river bund, kaluva, kaluva neellu, polaniki neellu, saagu neeru, sagu neeru, cheruvu gandi, tank bund, nahar, sinchai, barrage, sluice, canal breach, cheruvu katta, tank breach, cheruvu, lake bund",
+      "te": "సాగునీ, సాగు నీ, కాలువ, కాల్వ, ఆనకట్ట, డ్యామ్, జలాశయ, రిజర్వాయర్, భూగర్భ జల, బోరు, పోలవరం, పొలానికి నీ, నీటిపారుదల, జల వనరుల, చెరువు కట్ట, చెరువు గండి",
+      "hi": "सिंचाई, नहर, बांध, बाँध, जलाशय, भूजल, बोरवेल, खेत में पानी, खेतों के लिए पानी, खेत के लिए पानी"
+    },
+    "IID": {
+      "en": "port, port project, ports, seaport, harbour, fishing harbour project, airport, airports, new airport, bhogapuram, investment project, infrastructure project, industrial corridor, gas grid, land for port, port land, machilipatnam port, ramayapatnam port, vimanasrayam, odarevu, hawai adda, bandargah, airport land",
+      "te": "పోర్టు, పోర్ట్, ఓడరేవు, విమానాశ్రయ, ఎయిర్‌పోర్ట్, ఎయిర్ పోర్ట్, మౌలిక వసతుల, పెట్టుబడుల",
+      "hi": "बंदरगाह, पोर्ट, हवाई अड्डा, हवाईअड्डा, एयरपोर्ट, निवेश परियोजना, बुनियादी ढांचा, बंदरगाह के लिए"
+    },
+    "INC": {
+      "en": "start a business, starting a business, start business, small factory, start a factory, start factory, small business, small business loan, business loan, msme, udyam, industrial licence, industrial license, factory permission, industry permission, single desk, industrial subsidy, handloom, handlooms, weaver, weavers, weaver subsidy, textile, startup, start up, food processing unit, factory pettali, business pettali, vyaparam, parishrama, chinna business, dukan kholna, vyapar, industrial park, plot in industrial estate, pmegp, mudra, shop loan, mining lease, sand permit, sand",
+      "te": "పరిశ్రమ, వ్యాపారం, ఫ్యాక్టరీ పెట్ట, చిన్న వ్యాపార, చేనేత, నేత కార్మిక, ఎంఎస్ఎంఈ, పారిశ్రామిక, ఇసుక",
+      "hi": "उद्योग, व्यापार, कारोबार, फैक्ट्री लगा, फैक्टरी लगा, छोटा कारखाना, बुनकर, हथकरघा, एमएसएमई, बिज़नेस, बिजनेस, रेत"
+    },
+    "ITC": {
+      "en": "digital government service, digital service, digital services, online government service, internet, internet connection, fibernet, fiber net, ap fiber, fibre connection, it policy, it company, it park, software company, broadband, wifi, tv box fibernet, mobile tower, mobile signal, no network, net connection, electronics manufacturing, website not opening, government website, government app, digital seva, internet ravatledu, net ravatledu",
+      "te": "ఫైబర్‌నెట్, ఫైబర్ నెట్, ఇంటర్నెట్, ఐటీ, ఐటీ పాలసీ, డిజిటల్ సేవ, వైఫై, బ్రాడ్‌బ్యాండ్, సిగ్నల్, సాఫ్ట్‌వేర్",
+      "hi": "इंटरनेट, फाइबरनेट, फाइबर, आईटी, डिजिटल सेवा, डिजिटल सरकारी सेवा, ब्रॉडबैंड, नेटवर्क, सॉफ्टवेयर"
+    },
+    "LAE": {
+      "en": "unpaid wages, wages, wages not paid, salary not paid, salary not given, not paid my salary, not paying salary, minimum wage, minimum wages, labour, labor, labour office, labour card, construction worker, building worker, worker welfare, workers rights, factory accident, factory safety, boiler, esi, esi hospital, esi card, epf, pf money, child labour, contractor not paying, employer, company not giving, removed from job, jeetam ivvaledu, jeetam, kuli dabbulu, kooli, karmika, majdoor, mazdoor, bhavana nirmana karmikulu, shop act, gig worker, bonded labour, factory owner, factory worker, workers",
+      "te": "జీతం ఇవ్వ, జీతం, కార్మిక, కూలీ, కూలి డబ్బు, వేతన, ఈఎస్ఐ, భవన నిర్మాణ కార్మిక, కనీస వేతన, లేబర్, బాల కార్మిక, యజమాని",
+      "hi": "मज़दूरी, मजदूरी, मज़दूर, मजदूर, वेतन, तनख्वाह, तनख़्वाह, श्रम, श्रमिक, ईएसआई, न्यूनतम वेतन, मालिक, बाल श्रम"
+    },
+    "LAW": {
+      "en": "legal aid, free lawyer, free legal, lawyer, advocate, legal help, legal services authority, lok adalat, court case, court, government pleader, notary, legal advice, public prosecutor, nyaya sahayam, vakil, vakeelu, nyaya, kanooni sahayata, kanuni madad, mediation, legal notice",
+      "te": "న్యాయ సహాయ, న్యాయ సలహా, ఉచిత న్యాయ, న్యాయవాది, లాయర్, వకీలు, కోర్టు, లోక్ అదాలత్, న్యాయ శాఖ, నోటరీ",
+      "hi": "कानूनी सहायता, क़ानूनी सहायता, कानूनी मदद, वकील, अदालत, कोर्ट, लोक अदालत, मुफ्त वकील, नोटरी, कानूनी सलाह"
+    },
+    "LEG": {
+      "en": "assembly, assembly proceedings, legislative assembly, legislative council, council proceedings, assembly session, assembly questions, assembly debate, assembly debates, assembly bill, mla attendance, speaker, assembly live, question hour, bill passed, sasana sabha, shasana sabha, vidhan sabha, sasanasabha, legislature",
+      "te": "శాసనసభ, శాసన సభ, అసెంబ్లీ, శాసనమండలి, శాసన మండలి, స్పీకర్",
+      "hi": "विधानसभा, विधान सभा, विधान परिषद, असेंबली, विधायिका"
+    },
+    "MAU": {
+      "en": "municipal, municipality, municipal corporation, city drain, city road, town road, garbage in city, town planning, building permission, building plan, building plan approval, layout approval, property tax, anna canteen, trade licence, trade license, mepma, street vendor, street vendors, urban, town water supply, public toilet, municipal park, stray dogs, underground drainage, septic tank, puraseva, purapalaka, nagar nigam, nagar palika, municipal tap, crda, amaravati capital, illegal construction, street dogs, dogs biting, dog menace, kukkalu",
+      "te": "మున్సిపల్, మునిసిపల్, పురపాలక, మున్సిపాలిటీ, కార్పొరేషన్ కార్యాలయ, భవన అనుమతి, బిల్డింగ్ ప్లాన్, అన్న క్యాంటీన్, ఆస్తి పన్ను, వీధి కుక్క, మెప్మా, ట్రేడ్ లైసెన్స్",
+      "hi": "नगर पालिका, नगरपालिका, नगर निगम, भवन अनुमति, नक्शा पास, अन्ना कैंटीन, संपत्ति कर, आवारा कुत्त, ट्रेड लाइसेंस, म्युनिसिपल"
+    },
+    "MNW": {
+      "en": "minority, minorities, minority scholarship, minority loan, minority corporation, minority hostel, muslim, christian, sikh, haj, hajj, haj yatra, waqf, wakf, imam, pastor honorarium, jerusalem, church repair, masjid, mosque, urdu, urdu school, minority students, minority vidyarthi, dulhan, shaadi mubarak, minority finance",
+      "te": "మైనారిటీ, మైనార్టీ, ముస్లిం, క్రైస్తవ, హజ్, వక్ఫ్, ఉర్దూ, మసీదు, ఇమామ్, పాస్టర్",
+      "hi": "अल्पसंख्यक, मुस्लिम, मुसलमान, ईसाई, हज, वक्फ, वक़्फ़, उर्दू, मस्जिद, इमाम"
+    },
+    "PBE": {
+      "en": "state corporation, state owned corporation, government corporation, public enterprise, public enterprises, public sector undertaking, state psu, state owned company, government company, corporation chairman, corporation annual report, loss making corporation, prabhutva samstha, prabhutva samsthalu, sarkari nigam, government owned company, prabhutva rangam samsthalu, state corporations, list of corporations",
+      "te": "ప్రభుత్వ రంగ సంస్థ, ప్రభుత్వ సంస్థల, రాష్ట్ర కార్పొరేషన్, ప్రభుత్వ కార్పొరేషన్, ప్రభుత్వ కార్పొరేషన్ల",
+      "hi": "सार्वजनिक उपक्रम, सार्वजनिक क्षेत्र, राज्य निगम, सरकारी निगम, सरकारी कंपनी, सरकारी कंपनियों, सरकारी कंपनि"
+    },
+    "PLG": {
+      "en": "statistics, district statistics, district population, population of, population data, census data, state plan, planning department, per capita income, gsdp, gddp, economic survey, socio economic survey, crop area statistics, swarna andhra, vision 2047, p4 scheme, zero poverty, ganankalu, janabha, sankhyiki, aankde, rainfall data, statistical handbook, growth rate",
+      "te": "గణాంక, జనాభా, ప్రణాళిక శాఖ, స్వర్ణాంధ్ర, తలసరి ఆదాయ, ఆర్థిక సర్వే, వర్షపాతం వివర",
+      "hi": "आँकड़े, आंकड़े, सांख्यिकी, जनसंख्या, आबादी, योजना विभाग, आर्थिक सर्वेक्षण, प्रति व्यक्ति आय"
+    },
+    "PRR": {
+      "en": "village road, panchayat, gram panchayat, panchayat raj, village drain, village street light, village water tank, mgnrega, nrega, nregs, job card, upadhi hami, upadi hami, 100 days work, hundred days work, widow pension, old age pension, disabled pension, disability pension, monthly pension, single women pension, pension, pinchan, penshan, ntr bharosa, self help group, self help groups, dwcra, dwakra, velugu, serp, shg loan, sthree nidhi, stree nidhi, grama sabha, gram sabha, rural development, village development, vantari mahila, vruddhapya, vitantu, swachh bharat toilet, individual toilet, janman road, sarpanch, vidhwa pension, vridha pension, gaon ki sadak",
+      "te": "పంచాయతీ, పంచాయితీ, ఉపాధి హామీ, జాబ్ కార్డు, పెన్షన్, పింఛన్, పింఛను, వృద్ధాప్య, వితంతు, డ్వాక్రా, పొదుపు సంఘ, స్త్రీ నిధి, గ్రామ సభ, ఎన్టీఆర్ భరోసా, ఊరి రోడ్డు, గ్రామీణాభివృద్ధి, ఉపాధి హామీ కూలి, వితంతు పెన్షన్",
+      "hi": "पंचायत, ग्राम पंचायत, मनरेगा, नरेगा, जॉब कार्ड, पेंशन, विधवा पेंशन, वृद्धावस्था, बुढ़ापा पेंशन, स्वयं सहायता समूह, ग्राम सभा, गाँव की सड़क, गांव की सड़क, डवाकरा"
+    },
+    "REV": {
+      "en": "income certificate, caste certificate, residence certificate, legal heir certificate, family member certificate, land, land record, land records, land dispute, land survey, pattadar, pattadar passbook, passbook, patta land, adangal, 1b, encroachment, encumbrance, encumbrance certificate, ec, registration, sale deed, gift deed, stamp duty, property registration, marriage registration, mutation, webland, meebhoomi, mee bhoomi, tahsildar, mro, mro office, vro, flood relief, flood compensation, cyclone relief, disaster relief, temple, endowments, temple land, d patta, assigned land, will registration, birth certificate, death certificate, bhoomi, polam passbook, polam, adaya dhruvapatram, kula dhruvapatram, aadayam, kula certificate, income certificat, jati praman, aay praman, zameen, varada sahayam, devasthanam, gudi, late birth registration, nativity certificate, ews income",
+      "te": "ఆదాయ ధ్రువ, ఆదాయ సర్టిఫికెట్, కుల ధ్రువ, కుల సర్టిఫికెట్, నివాస ధ్రువ, భూమి, భూ రికార్డ, పట్టాదార్, పాస్ బుక్, పాస్‌బుక్, పాసుపుస్తక, అడంగల్, రిజిస్ట్రేషన్, తహసీల్దార్, ఎమ్మార్వో, వీఆర్వో, వరద, తుఫాను, దేవాలయ, గుడి, సర్వే, మ్యుటేషన్, వారసత్వ, ఆక్రమణ, జనన ధ్రువ, మరణ ధ్రువ, పట్టాదారు, పాస్ పుస్తక, పట్టాదారు పాస్ పుస్తక",
+      "hi": "आय प्रमाण, जाति प्रमाण, निवास प्रमाण, ज़मीन, जमीन, भूमि, पट्टा, पासबुक, रजिस्ट्री, रजिस्ट्रेशन, तहसीलदार, बाढ़, तूफान, मंदिर, स्टाम्प, वारिस प्रमाण, जन्म प्रमाण, मृत्यु प्रमाण, दाखिल खारिज, अतिक्रमण"
+    },
+    "RTG": {
+      "en": "track a grievance, grievance status, grievance number, complaint status, status of my complaint, track my complaint, meekosam, spandana, pgrs, whatsapp governance, mana mitra, manamitra, real time governance, rtgs, grievance not solved, grievance closed, complaint closed without, grievance tracking, dashboard, complaint number, firyadu status, shikayat ki sthiti, shikayat number, grievance, petition status, arji status",
+      "te": "ఫిర్యాదు స్థితి, ఫిర్యాదు స్టేటస్, ఫిర్యాదు నంబర్, అర్జీ స్థితి, అర్జీ స్టేటస్, మీ కోసం, మీకోసం, స్పందన, మన మిత్ర, మనమిత్ర, రియల్ టైమ్, వాట్సాప్ గవర్నెన్స్, గ్రీవెన్స్, ఫిర్యాదు ఏమైంది, ఇచ్చిన ఫిర్యాదు, ఇచ్చిన అర్జీ",
+      "hi": "शिकायत की स्थिति, शिकायत का स्टेटस, शिकायत नंबर, शिकायत की क्या स्थिति, मीकोसम, व्हाट्सएप गवर्नेंस, मन मित्र, रियल टाइम गवर्नेंस, शिकायत का क्या हुआ"
+    },
+    "SEI": {
+      "en": "skill training, skills training, skill development, skill centre, training course, iti, iti admission, job fair, job mela, jobmela, apprenticeship, placement training, computer course free, free training, tailoring training, electrician course, driving training free, naipunya, naipunyam, nirudyoga, udyoga mela, unemployed youth training, sikshana, rozgar mela, kaushal, apssdc, skill hub, coaching for jobs, employment exchange, unemployment, electrician training, free training for",
+      "te": "నైపుణ్య, నైపుణ్య శిక్షణ, ఐటీఐ, జాబ్ మేళా, ఉద్యోగ మేళా, శిక్షణ, స్కిల్, నిరుద్యోగ, అప్రెంటిస్",
+      "hi": "कौशल, कौशल प्रशिक्षण, आईटीआई, रोजगार मेला, रोज़गार मेला, जॉब मेला, प्रशिक्षण, ट्रेनिंग, स्किल, बेरोज़गार, बेरोजगार, आईटीआई में दाखिला"
+    },
+    "SOW": {
+      "en": "sc hostel, sc scholarship, sc welfare, sc corporation, sc loan, sc student, sc students, scheduled caste, dalit, sc colony, social welfare, social welfare hostel, ambedkar gurukulam, sc st atrocity, sc sub plan, ~sc, inter caste marriage incentive, sc vidyarthi, burial ground sc, ambedkar overseas",
+      "te": "ఎస్సీ, ఎస్.సి, దళిత, సాంఘిక సంక్షేమ, షెడ్యూల్డ్ కుల, అంబేద్కర్ గురుకుల",
+      "hi": "एससी, अनुसूचित जाति, दलित, समाज कल्याण"
+    },
+    "TBW": {
+      "en": "tribal, tribal school, tribal hostel, tribal welfare, tribal area, st hostel, st scholarship, st loan, st student, st students, st corporation, scheduled tribe, forest rights, forest rights patta, podu land, podu, itda, girijan, girijana, adivasi, agency area, gcc, ashram school, ~st caste, tanda, ekalavya, eklavya school, tribal village road, giri putrika, podu bhoomi, podu bhumi, podu patta",
+      "te": "గిరిజన, ఎస్టీ, ఎస్.టి, పోడు భూమి, పోడు, ఐటీడీఏ, అటవీ హక్కు, ఆశ్రమ పాఠశాల, ఏకలవ్య, తండా, షెడ్యూల్డ్ తెగ, ఆదివాసీ",
+      "hi": "आदिवासी, जनजाति, एसटी, अनुसूचित जनजाति, वन अधिकार, आश्रम स्कूल, आश्रम विद्यालय, एकलव्य, जनजातीय"
+    },
+    "TRB": {
+      "en": "driving licence, driving license, driving licence renewal, learner licence, learners license, llr, vehicle registration, rc book, rc transfer, rto, rta, rta office, bus, bus pass, bus stop, bus depot, bus timings, rtc, rtc bus, apsrtc, free bus, state highway, national highway, highway, highway road, r and b, r&b, roads and buildings, bridge on highway, fancy number, vehicle tax, transport office, fitness certificate vehicle, driving licens, bassu, bandi registration, gaadi registration, auto permit, permit, licence renewal, speed breaker highway, two wheeler licence",
+      "te": "డ్రైవింగ్ లైసెన్స్, లైసెన్స్, ఆర్టీసీ, బస్సు, బస్ పాస్, బస్టాండ్, వాహన రిజిస్ట్రేషన్, బండి రిజిస్ట్రేషన్, హైవే, జాతీయ రహదారి, రాష్ట్ర రహదారి, ఆర్టీఓ, ఆర్టీఏ, రవాణా",
+      "hi": "ड्राइविंग लाइसेंस, लाइसेंस, बस, बस पास, गाड़ी का रजिस्ट्रेशन, वाहन, हाईवे, राजमार्ग, आरटीओ, परिवहन, एपीएसआरटीसी"
+    },
+    "WDC": {
+      "en": "anganwadi, anganvadi, anganwadi centre, anganwadi teacher, disabled person, disability, disability certificate, disability aid, tricycle for disabled, wheelchair, hearing aid, handicapped, differently abled, divyang, sadarem, women safety, women helpline, one stop centre, child marriage, child adoption, adoption, old age home, senior citizen, senior citizens, senior citizen card, orphan, orphanage, icds, nutrition for pregnant, balamrutham, vikalangula, vikalangulu, divyangulu, eggs and milk for children, child care, creche, transgender, hostel for working women, working women hostel, dowry, wheel chair, vikalangudu",
+      "te": "అంగన్‌వాడీ, అంగన్వాడీ, అంగన్ వాడీ, దివ్యాంగ, వికలాంగ, వీల్ చైర్, వీల్‌చైర్, మహిళా భద్రత, బాల్య వివాహ, వృద్ధాశ్రమ, సీనియర్ సిటిజన్, సదరం, అనాథ, దత్తత, ట్రైసైకిల్, శిశు సంక్షేమ",
+      "hi": "आंगनवाड़ी, आंगनबाड़ी, दिव्यांग, विकलांग, व्हीलचेयर, महिला सुरक्षा, बाल विवाह, वृद्धाश्रम, वरिष्ठ नागरिक, अनाथ, गोद लेना, ट्राइसाइकिल"
+    },
+    "YTC": {
+      "en": "sports, sports programme, sports academy, sports coaching, sports quota, stadium, playground, tourism, tourist, tourist places, tourism boat, tourism hotel, culture, cultural programme, cultural programmes, artist pension, folk artist, kala utsav, dance academy, museum, archaeology, monument, youth club, youth festival, nehru yuva, kreedalu, aatalu, khel, paryatan, papikondalu tour, araku tour, film shooting permission, library culture, sports kit, homestay, kabaddi, cricket coaching, volleyball",
+      "te": "క్రీడ, క్రీడా, ఆటల, పర్యాటక, టూరిజం, సాంస్కృతిక, స్టేడియం, యువజన, మ్యూజియం, కళాకార, క్రీడాకార, కబడ్డీ, క్రికెట్, వాలీబాల్, కోచింగ్",
+      "hi": "खेल, खेल कार्यक्रम, पर्यटन, सांस्कृतिक, स्टेडियम, युवा, संग्रहालय, कलाकार, खिलाड़ी"
+    }
+  },
+  "schemes": {
+    "NTR Bharosa Pension": "ntr bharosa|ఎన్టీఆర్ భరోసా",
+    "Deepam gas cylinders": "\\bdeepam\\b|దీపం",
+    "MGNREGA": "mgnrega|nregs|mahatma gandhi national rural employment|ఉపాధి హామీ|मनरेगा",
+    "PMAY Urban": "pmay|pradhan mantri awas",
+    "PM Vishwakarma": "pm vishwakarma",
+    "National Scholarship Portal": "national scholarship portal|\\bnsp\\b",
+    "Jal Jeevan Mission": "jal jeevan",
+    "NTR Vaidya Seva": "vaidya ?seva|aarogyasri|ఆరోగ్యశ్రీ",
+    "e-NAM": "\\be-?nam\\b",
+    "Free legal aid": "legal services authorit|free legal (?:aid|services)",
+    "Right to Education": "right to education|free and compulsory education",
+    "RTI": "right to information"
+  },
+  "sites": {
+    "AGC": {
+      "name": "e-NAM",
+      "url": "https://enam.gov.in/web/",
+      "checkedOn": "2026-12-30"
+    },
+    "AHF": {
+      "name": "AP Animal Husbandry",
+      "url": "https://ahd.aptonline.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "BCW": {
+      "name": "Jnanabhumi",
+      "url": "https://jnanabhumi.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "EFS": {
+      "name": "AP Pollution Control Board",
+      "url": "https://pcb.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "EHE": {
+      "name": "AP Council of Higher Education",
+      "url": "https://apsche.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "ESE": {
+      "name": "AP School Education",
+      "url": "https://cse.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "FIN": {
+      "name": "AP Finance",
+      "url": "https://apfinance.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "GAD": {
+      "name": "Government Orders",
+      "url": "https://goir.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "HOM": {
+      "name": "AP Police citizen portal",
+      "url": "https://citizen.appolice.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "ICD": {
+      "name": "AP Water Resources",
+      "url": "https://apwrims.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "INC": {
+      "name": "AP Industries",
+      "url": "https://www.apindustries.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "ITC": {
+      "name": "AP IT Department",
+      "url": "https://apit.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "LAE": {
+      "name": "AP Labour Department",
+      "url": "https://labour.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "LAW": {
+      "name": "National Legal Services Authority",
+      "url": "https://nalsa.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "MAU": {
+      "name": "AP Municipal Administration",
+      "url": "https://cdma.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "PLG": {
+      "name": "Directorate of Economics and Statistics",
+      "url": "https://des.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "REV": {
+      "name": "Meebhoomi land records",
+      "url": "https://meebhoomi.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "RTG": {
+      "name": "PGRS (Meekosam)",
+      "url": "https://meekosam.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "SOW": {
+      "name": "AP Social Welfare",
+      "url": "https://socialwelfare.apcfss.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "TBW": {
+      "name": "AP Tribal Welfare",
+      "url": "https://aptribes.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "TRB": {
+      "name": "AP Transport Department",
+      "url": "https://aptransport.org/",
+      "checkedOn": "2026-12-30"
+    },
+    "WDC": {
+      "name": "AP Differently Abled and Senior Citizens Corporation",
+      "url": "https://apdascac.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    },
+    "YTC": {
+      "name": "Sports Authority of AP",
+      "url": "https://sports.ap.gov.in/",
+      "checkedOn": "2026-12-30"
+    }
+  },
+  "formerSchemes": "ysr (?:pension|aa?sara|cheyutha|sunna|rythu|bh?ima|kapu|law|vahana|matsya|nethanna|kalyana|aa?rogya|jagananna)|jagananna|rythu ?bh?arosa|navaratnalu|amma ?vodi|gorumudda|vidya ?deevena|vasath?i ?deevena|spandana|వైఎస్సార్ (?:పెన్షన్|ఆసరా|చేయూత|రైతు)|జగనన్న|(?:kapu|ebc|nethanna|matsyakara) ?(?:nestham|bh?arosa)|chedodu|vahana ?mitra|cheyutha|amma ?vadi|vasath?i ?deevana|vidya ?deevana",
+  "formerSchemesNote": "Scheme names used by the state before the change of government in June 2024. Pages that still use them are flagged, and those passages are not used in answers."
+}

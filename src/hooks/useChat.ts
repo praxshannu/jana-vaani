@@ -1,7 +1,7 @@
 // The messages and the question being answered. The chat shows what the backend returns and never
 // answers by itself.
 import { useRef, useState } from 'react';
-import { AppLanguage, ChatMessage, FIXED_GREETING, apiAsk, historyFrom, withoutExchange } from '../lib/janaVaani';
+import { AppLanguage, ChatMessage, FIXED_GREETING, Memory, apiAsk, historyFrom, withoutExchange } from '../lib/janaVaani';
 
 const greeting = (language: AppLanguage): ChatMessage => ({ id: 0, role: 'assistant', text: FIXED_GREETING[language], greeting: true });
 
@@ -10,6 +10,7 @@ export function useChat(language: AppLanguage, onLastUpdated: (when: string) => 
   const [busy, setBusy] = useState(false);
   const latest = useRef(messages);
   const nextId = useRef(1);
+  const memory = useRef<Memory | null>(null); // kept in this page only, and gone with the chat
   const session = useRef(0); // changes when the chat is cleared, so late replies are dropped
 
   const show = (next: ChatMessage[]) => {
@@ -19,6 +20,7 @@ export function useChat(language: AppLanguage, onLastUpdated: (when: string) => 
 
   const clear = (next: AppLanguage) => {
     session.current += 1;
+    memory.current = null;
     show([greeting(next)]);
     setBusy(false);
   };
@@ -30,8 +32,9 @@ export function useChat(language: AppLanguage, onLastUpdated: (when: string) => 
     show([...before, { id: nextId.current++, role: 'user', text: question }]);
     setBusy(true);
 
-    const answer = await apiAsk(question, language, history);
+    const answer = await apiAsk(question, language, history, memory.current);
     if (mine !== session.current) return null;
+    if (answer.decision) memory.current = answer.decision.memory;
     const reply: ChatMessage = {
       id: nextId.current++,
       role: 'assistant',
@@ -40,6 +43,7 @@ export function useChat(language: AppLanguage, onLastUpdated: (when: string) => 
       sources: answer.sources,
       office: answer.office,
       shareText: answer.shareText,
+      nextSteps: answer.decision?.nextSteps,
       retry: answer.status === 'error' ? question : undefined,
     };
     show([...latest.current, reply]);

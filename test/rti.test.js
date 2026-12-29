@@ -10,7 +10,7 @@ const send = async (question, language = 'en', ...replies) => {
   const r = await (await post(ask, { question, language })).json();
   return { r, calls };
 };
-const FIELDS = ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated'];
+const FIELDS = ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated', 'decision'];
 
 test('a not-started work offers a letter in shareText, with no new field and no office', async () => {
   for (const [question, language, heading, title] of [

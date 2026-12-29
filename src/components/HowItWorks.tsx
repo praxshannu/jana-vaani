@@ -1,13 +1,13 @@
 // Explains the answering steps. The examples are checked against the backend in test/explore.test.js.
 import { useState } from 'react';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, ListChecks } from 'lucide-react';
 import watchlist from '../../data/watchlist.json';
 import { AI_STEPS, JOURNEYS, STEPS, Step } from '../lib/examples';
 import type { Copy } from '../lib/copy';
 import { siteCount } from '../lib/sites';
 import { formatWhen } from '../lib/when';
 
-export default function HowItWorks({ copy, lastUpdated, onStart }: { copy: Copy; lastUpdated: string | null; onStart: () => void }) {
+export default function HowItWorks({ copy, lastUpdated, onStart, onSources }: { copy: Copy; lastUpdated: string | null; onStart: () => void; onSources: () => void }) {
   const [id, setId] = useState<(typeof JOURNEYS)[number]['id']>('road');
   const journey = JOURNEYS.find((j) => j.id === id)!;
   const path: readonly Step[] = journey.path;
@@ -74,6 +74,10 @@ export default function HowItWorks({ copy, lastUpdated, onStart }: { copy: Copy;
           <p className="mt-2 text-muted">
             {copy.updated}: {lastUpdated ? formatWhen(lastUpdated) : copy.notYet}
           </p>
+          <button type="button" onClick={onSources} className="secondary mt-3">
+            <ListChecks size={20} aria-hidden />
+            {copy.seeSources}
+          </button>
         </section>
         <section className="card" aria-labelledby="limits">
           <h2 id="limits" className="heading">{copy.limitsTitle}</h2>

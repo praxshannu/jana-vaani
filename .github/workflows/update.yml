@@ -16,10 +16,24 @@ jobs:
         with:
           node-version: 24
       - run: npm install --no-audit --no-fund
+      # Reads scanned Telugu, Hindi and English papers. Without it they only wait for a person.
+      - name: Install the scan reader
+        continue-on-error: true
+        run: sudo apt-get update -q && sudo apt-get install -yq tesseract-ocr tesseract-ocr-tel tesseract-ocr-hin
       - name: Read the official sites
         run: node scripts/updateReleases.mts
-      - name: Check that the answers still work with the new data
-        run: npm test
+      # Off until the repository variable EMBED_DOCUMENTS is "on": it spends a little Sarvam credit.
+      - name: Make vectors for new and changed text
+        if: vars.EMBED_DOCUMENTS == 'on'
+        continue-on-error: true
+        env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+        run: node scripts/embedDocuments.mjs
+      - name: Compare our departments with the official list
+        continue-on-error: true
+        run: node scripts/checkDepartments.mts
+      - name: Check the data and that the answers still work with it
+        run: npm run check:data && npm test
       - name: Upload new text to the Sarvam knowledge bases
         id: upload
         continue-on-error: true
@@ -40,7 +54,7 @@ jobs:
           git config user.name "praxshannu"
           git config user.email "127713471+praxshannu@users.noreply.github.com"
           mkdir -p updater/state
-          git add data/updates.json data/documents.json data/inbox updater/state
+          git add data/updates.json data/documents.json data/versions data/hods.json data/inbox $(ls data/vectors.json 2>/dev/null) updater/state
           git diff --cached --quiet && exit 0
           git commit -m "Update releases (automated)"
           git pull --rebase

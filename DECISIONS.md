@@ -97,6 +97,7 @@ No API field was added.
 - **Not added:** `guntur`, `krishna` and `visakhapatnam` district sites (expired certificates), `bapatla` (old scanned files), Prakasam recruitment (lists applicants' names and addresses), PIB (redirects to general Hindi news).
 - **Phone agent:** the draft has the new greeting, the danger rules, one question at a time, and "the letter is available on the website" in place of WhatsApp. It is not committed or deployed, and call transfer has no number yet.
 - **Preview builds:** `vercel.json` turns off Vercel builds for the `safer-answers` branch, so pushing it deploys nothing.
+- **Phone prompt review (30 December):** the draft now describes the waiting, 112 and connect lines in English instead of quoting Telugu (differs from PRD section 8), has call transfer on, and adds off-topic and wrap-up rules. Tested by text chat only (call transfer failed there, as there is no phone line). Committed as version 2 and deployed to +91 79658 65447 on 30 December. No phone call placed yet.
 
 ## Website redesign (29 December 2026, Praveen's instruction, overrides PRD section 9 where they differ)
 
@@ -159,6 +160,22 @@ No API field was added.
 - The reply says it cannot transfer or send. `shareText` holds the question before it, the office it just named and what to carry.
 - The RTI draft is added for work that has not started, or when we had no record. Not for a person's own bill, nor for a question already answered.
 - The carry list is now in Telugu and Hindi too (this replaces "English in every language" above).
+
+## Knowledge collection and routing (30 December 2026, Praveen's instruction, overrides the PRD where they differ)
+
+Details: `docs/KNOWLEDGE_BASE.md`.
+
+- **API:** `/api/ask` replies gain one field, `decision`, and accept an optional `memory`. `GET /api/sources` is new. Nothing else changed, so Android and the phone agent keep working.
+- **AI prompts are unchanged.** Routing, clarifying, conflicts and next steps are code, so what was tested live before still holds.
+- **After the first real AI test:** a removed name or cancelled card is routed and not answered from a list of services, state budget questions never get village figures, ACB goes to General Administration as in the official list, and a hostel, scholarship, loan or pension question uses only passages mostly about that subject. When the words settle the office, only that office's documents may answer.
+- **Storage stays in files** in the repository. Versions, reviews and failures are data files too, and Git keeps every change. A database would need an account and a bill for a few megabytes.
+- **`data/watchlist.json` is the registry** (the PRD's file name is kept).
+- **Asks village or town** for a broken road, drain, light, garbage or tap with no place given. Before, these were taken as our own village. Money questions still mean our village.
+- **Department list checked:** all 35 codes match the Finance Department's list of 191 offices (`data/hods.json`). None were missing.
+- **Scanned text is never used** until a person approves it: a machine can misread a figure.
+- **Old scheme names** (before June 2024) are kept out of answers, passage by passage.
+- **Sites outside `.gov.in` and `.nic.in`** (APSPDCL, APCPDCL, Transport, APIIC, Social Welfare and others) are official but stay manual, as the PRD allows only those two. Praveen can approve a change.
+- **The admin page is public and read only.** It shows facts about public websites. Approving is done in the repository, so no login was needed.
 
 ## Upgrade (30 December 2026, Praveen's instruction)
 

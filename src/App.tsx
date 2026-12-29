@@ -16,6 +16,7 @@ import { formatWhen } from './lib/when';
 // The village records come with these two pages, so the chat loads without them.
 const Explore = lazy(() => import('./components/Explore'));
 const HowItWorks = lazy(() => import('./components/HowItWorks'));
+const Admin = lazy(() => import('./components/Admin'));
 
 export default function App() {
   const [language, setLanguage] = useState<AppLanguage>('te');
@@ -142,12 +143,14 @@ export default function App() {
       <div className="flex min-h-0 flex-1 justify-center">
         <div className={`relative min-w-0 flex-1 overflow-y-auto ${tab === 'ask' ? 'hidden lg:block' : ''}`}>
           <div className="mx-auto max-w-[880px]">
-            <ErrorBoundary key={tab === 'explore' ? 'explore' : 'how'} message={copy.loadFailed} action={copy.reload}>
+            <ErrorBoundary key={tab === 'ask' ? 'how' : tab} message={copy.loadFailed} action={copy.reload}>
               <Suspense fallback={<Typing label={copy.waiting} />}>
                 {tab === 'explore' ? (
                   <Explore language={language} copy={copy} onAsk={askNow} onDraft={draft} />
+                ) : tab === 'admin' ? (
+                  <Admin />
                 ) : (
-                  <HowItWorks copy={copy} lastUpdated={lastUpdated} onStart={() => setTab('ask')} />
+                  <HowItWorks copy={copy} lastUpdated={lastUpdated} onStart={() => setTab('ask')} onSources={() => setTab('admin')} />
                 )}
               </Suspense>
             </ErrorBoundary>

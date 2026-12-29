@@ -1,0 +1,448 @@
+[
+  {
+    "id": "namedOffice",
+    "about": "The Anti-Corruption Bureau and APPSC are under General Administration in the Finance Department's official list (data/hods.json).",
+    "topic": {
+      "latin": "acb\\b|a\\.c\\.b|anti ?-?corruption|appsc",
+      "local": "ఏసీబీ|అవినీతి నిరోధక|ఏపీపీఎస్సీ|एसीबी|भ्रष्टाचार निरोधक|एपीपीएससी"
+    },
+    "options": [],
+    "otherwise": "GAD"
+  },
+  {
+    "id": "pollution",
+    "about": "Dust, smoke and waste from a factory, quarry or crusher go to the Pollution Control Board's department, even when crops or homes suffer.",
+    "topic": {
+      "latin": "(?:quarry|crusher|factory|industry|industrial|kiln|plant).{0,25}(?:dust|smoke|waste|smell|pollut|chemical|noise)|(?:dust|smoke|waste|smell|chemicals?|noise).{0,20}(?:quarry|crusher|factory|industry|kiln)",
+      "local": "(?:క్వారీ|క్రషర్|ఫ్యాక్టరీ|పరిశ్రమ|బట్టీ).{0,20}(?:దుమ్ము|పొగ|వ్యర్థ|వాసన|కాలుష్య|శబ్ద)|(?:खदान|क्रशर|फैक्ट्री|कारखान|भट्ठ).{0,20}(?:धूल|धुआँ|धुआं|कचरा|बदबू|प्रदूषण|गंदा)"
+    },
+    "options": [],
+    "otherwise": "EFS"
+  },
+  {
+    "id": "civic",
+    "about": "Roads, drains, garbage, street lights and drinking water: the panchayat in a village, the municipality in a town.",
+    "topic": {
+      "latin": "roads?\\b|roddu|rodlu|potholes?|drain(?:s|age)?\\b|gutter|garbage|trash|rubbish|sewage|sewer|street ?lights?|streetlights?|tap water|drinking water|water tank|water supply|water pipe|house tax|muru?gu|chetta\\b|veedh?i (?:lights?|deepalu)|manchi ?ne+(?:llu|ru)|taagu ?ne+(?:llu|ru)|tagu ?ne+(?:llu|ru)|kulayi|nalla neellu|sada[kr]|naali|kooda\\b|kachra|peene ka pa+ni|inti pannu",
+      "local": "రోడ్డు|రోడ్లు|రోడ్ |వీధి ?(?:దీప|లైట్)|స్ట్రీట్ ?లైట్|డ్రైన|డ్రెయిన|మురుగు|మురికి కాలువ|చెత్త|మంచి ?నీ|తాగు ?నీ|త్రాగు ?నీ|కుళాయి|ఇంటి పన్ను|सड़क|नाली|नाला|कूड़ा|कचरा|स्ट्रीट ?लाइट|पीने का पानी|पीने के पानी|पेयजल|नल (?:का|में)|गृह कर|हाउस टैक्स"
+    },
+    "unless": {
+      "latin": "rti\\b|right to information|road (?:safety|tax)|works?\\b|panulu|complete|finish|ayipo(?:le|ye)du|avvaledu|kaledu|status|total|sector",
+      "local": "సమాచార హక్కు|పనులు|పూర్తి|అవ్వలేదు|కాలేదు|మొత్తం|काम|पूरा|अधूर|कुल|सूचना का अधिकार"
+    },
+    "actionOnly": true,
+    "options": [
+      {
+        "code": "TRB",
+        "when": {
+          "latin": "high ?way|national road|state road|r ?(?:and|&) ?b\\b|bypass",
+          "local": "హైవే|జాతీయ రహదారి|రాష్ట్ర రహదారి|हाईवे|राजमार्ग"
+        }
+      },
+      {
+        "code": "MAU",
+        "area": "urban"
+      },
+      {
+        "code": "PRR",
+        "area": "rural"
+      }
+    ],
+    "both": [
+      "PRR",
+      "MAU"
+    ],
+    "ask": {
+      "te": "ఇది గ్రామంలోనా, లేక పట్టణం లేదా నగరంలోనా?",
+      "en": "Is this in a village, or in a town or city?",
+      "hi": "यह गाँव में है, या शहर या कस्बे में?",
+      "tenglish": "ఇది village లోనా, లేక town లేదా city లోనా?"
+    }
+  },
+  {
+    "id": "water",
+    "about": "Water for fields goes to Water Resources. Drinking water goes to the panchayat or the municipality.",
+    "topic": {
+      "latin": "water\\b|ne+llu\\b|ne+ru\\b|neeti\\b|pa+ni\\b",
+      "local": "నీళ్ళు|నీళ్లు|నీరు|నీటి|నీళ్ల|पानी"
+    },
+    "unless": {
+      "latin": "rti\\b|bill|bottle|flood|factory|dirty water from|pollut|drinking water|tap water|manchi ?ne+(?:llu|ru)|taagu ?ne+(?:llu|ru)|peene ka|panulu|works?\\b",
+      "local": "వరద|బిల్|కాలుష్య|ఫ్యాక్టరీ|बाढ़|बिल|प्रदूष|फैक्ट्री|తాగు ?నీ|త్రాగు ?నీ|మంచి ?నీ|పనులు|पीने|पेयजल|काम|कारखाने"
+    },
+    "options": [
+      {
+        "code": "ICD",
+        "when": {
+          "latin": "fields?\\b|crops?\\b|farm|canal|irrigat|dam\\b|polam|polani|pantal?a|kaluva|sa+gu|khet|nahar|sinchai|bore ?wells?",
+          "local": "పొల|పంట|కాలువ|సాగు|చేను|खेत|नहर|सिंचाई|फसल|बोरवेल|బోరు"
+        }
+      },
+      {
+        "code": "EFS",
+        "when": {
+          "latin": "dirty|smell|colou?r|foam|muriki|ganda",
+          "local": "మురికి|వాసన|రంగు మార|गंदा|बदबू"
+        }
+      }
+    ],
+    "both": [
+      "PRR",
+      "ICD"
+    ],
+    "ask": {
+      "te": "ఇది తాగే నీళ్ల గురించా, లేక పొలానికి నీళ్ల గురించా?",
+      "en": "Is this about drinking water, or water for fields?",
+      "hi": "यह पीने के पानी के बारे में है, या खेत के पानी के बारे में?",
+      "tenglish": "ఇది drinking water గురించా, లేక పొలానికి water గురించా?"
+    },
+    "actionOnly": true
+  },
+  {
+    "id": "scholarship",
+    "about": "Each welfare department has its own scholarship.",
+    "topic": {
+      "latin": "scholar ?ships?|skalarship|upakara vetanam|chhatravritti|chatravritti",
+      "local": "స్కాలర్|ఉపకార వేతన|छात्रवृत्ति|स्कॉलरशिप"
+    },
+    "unless": {
+      "latin": "national scholarship portal|nsp\\b",
+      "local": ""
+    },
+    "options": [
+      {
+        "code": "BCW",
+        "when": {
+          "latin": "b\\.?c\\b|obc|backward",
+          "local": "బీసీ|బి\\.?సి|బీ\\.సీ|వెనుకబడిన|बीसी|ओबीसी|पिछड़"
+        }
+      },
+      {
+        "code": "SOW",
+        "when": {
+          "latin": "s\\.?c\\b|scheduled caste|dalit",
+          "local": "ఎస్సీ|ఎస్\\.?సి|దళిత|एससी|अनुसूचित जाति|दलित"
+        }
+      },
+      {
+        "code": "TBW",
+        "when": {
+          "latin": "s\\.?t\\b|scheduled tribe|tribal|girijan",
+          "local": "ఎస్టీ|ఎస్\\.?టి|గిరిజన|एसटी|जनजाति|आदिवासी"
+        }
+      },
+      {
+        "code": "MNW",
+        "when": {
+          "latin": "minorit|muslim|christian|sikh",
+          "local": "మైనారిటీ|మైనార్టీ|ముస్లిం|క్రైస్తవ|अल्पसंख्यक|मुस्लिम|ईसाई"
+        }
+      },
+      {
+        "code": "EWS",
+        "when": {
+          "latin": "ews\\b|economically weaker|o\\.?c\\b",
+          "local": "ఈడబ్ల్యూఎస్|ఓసీ|ईडब्ल्यूएस|आर्थिक रूप से कम"
+        }
+      },
+      {
+        "code": "EHE",
+        "when": {
+          "latin": "college|degree|engineering|b\\.? ?tech|polytechnic|inter\\b|university|general",
+          "local": "కాలేజ|కళాశాల|డిగ్రీ|ఇంజనీరింగ్|कॉलेज|डिग्री|इंजीनियरिंग"
+        }
+      },
+      {
+        "code": "ESE",
+        "when": {
+          "latin": "school|(?:9|10)th|tenth",
+          "local": "స్కూల్|బడి|పాఠశాల|स्कूल|विद्यालय"
+        }
+      }
+    ],
+    "both": [
+      "EHE",
+      "GWS"
+    ],
+    "ask": {
+      "te": "ఈ స్కాలర్‌షిప్ ఎవరి కోసం: బీసీ, ఎస్సీ, ఎస్టీ, మైనారిటీ, ఈడబ్ల్యూఎస్, లేక మరేదైనా?",
+      "en": "Which scholarship is it: BC, SC, ST, minority, EWS or another?",
+      "hi": "यह कौन सी छात्रवृत्ति है: बीसी, एससी, एसटी, अल्पसंख्यक, ईडब्ल्यूएस या कोई और?",
+      "tenglish": "ఇది ఏ scholarship: BC, SC, ST, minority, EWS, లేక వేరేదా?"
+    }
+  },
+  {
+    "id": "hostel",
+    "about": "Welfare hostels belong to the department of the student's group.",
+    "topic": {
+      "latin": "hostels?\\b|vasati gruham",
+      "local": "హాస్టల్|వసతి గృహ|हॉस्टल|छात्रावास"
+    },
+    "options": [
+      {
+        "code": "WDC",
+        "when": {
+          "latin": "working wom[ae]n",
+          "local": "ఉద్యోగ మహిళ|कामकाजी महिला"
+        }
+      },
+      {
+        "code": "BCW",
+        "when": {
+          "latin": "b\\.?c\\b|obc|backward",
+          "local": "బీసీ|బి\\.?సి|వెనుకబడిన|बीसी|ओबीसी|पिछड़"
+        }
+      },
+      {
+        "code": "SOW",
+        "when": {
+          "latin": "s\\.?c\\b|scheduled caste|dalit|social welfare|ambedkar",
+          "local": "ఎస్సీ|ఎస్\\.?సి|దళిత|సాంఘిక సంక్షేమ|एससी|अनुसूचित जाति|दलित|समाज कल्याण"
+        }
+      },
+      {
+        "code": "TBW",
+        "when": {
+          "latin": "s\\.?t\\b|scheduled tribe|tribal|girijan|ashram",
+          "local": "ఎస్టీ|ఎస్\\.?టి|గిరిజన|एसटी|जनजाति|आदिवासी"
+        }
+      },
+      {
+        "code": "MNW",
+        "when": {
+          "latin": "minorit|muslim|christian",
+          "local": "మైనారిటీ|మైనార్టీ|ముస్లిం|अल्पसंख्यक|मुस्लिम"
+        }
+      },
+      {
+        "code": "EHE",
+        "when": {
+          "latin": "college|degree|engineering|university",
+          "local": "కాలేజ|కళాశాల|డిగ్రీ|కॉलेज|कॉलेज|डिग्री|విశ్వవిద్యాలయ"
+        }
+      }
+    ],
+    "both": [
+      "SOW",
+      "BCW"
+    ],
+    "ask": {
+      "te": "ఇది ఏ హాస్టల్: బీసీ, ఎస్సీ, ఎస్టీ, మైనారిటీ, లేక కాలేజీ హాస్టల్?",
+      "en": "Which hostel is it: BC, SC, ST, minority or a college hostel?",
+      "hi": "यह कौन सा हॉस्टल है: बीसी, एससी, एसटी, अल्पसंख्यक या कॉलेज का?",
+      "tenglish": "ఇది ఏ hostel: BC, SC, ST, minority, లేక college hostel?"
+    }
+  },
+  {
+    "id": "loan",
+    "about": "The purpose of a loan decides the department.",
+    "topic": {
+      "latin": "loans?\\b|runam\\b|runalu",
+      "local": "రుణం|రుణాలు|లోన్|लोन|ऋण|कर्ज"
+    },
+    "unless": {
+      "latin": "bank loan|waiver|mafi|app\\b|harass",
+      "local": "మాఫీ|माफ"
+    },
+    "options": [
+      {
+        "code": "BCW",
+        "when": {
+          "latin": "b\\.?c\\b|obc|backward",
+          "local": "బీసీ|బి\\.?సి|వెనుకబడిన|बीसी|ओबीसी|पिछड़"
+        }
+      },
+      {
+        "code": "SOW",
+        "when": {
+          "latin": "s\\.?c\\b|scheduled caste|dalit",
+          "local": "ఎస్సీ|ఎస్\\.?సి|దళిత|एससी|अनुसूचित जाति|दलित"
+        }
+      },
+      {
+        "code": "TBW",
+        "when": {
+          "latin": "s\\.?t\\b|scheduled tribe|tribal|girijan",
+          "local": "ఎస్టీ|ఎస్\\.?టి|గిరిజన|एसटी|जनजाति|आदिवासी"
+        }
+      },
+      {
+        "code": "MNW",
+        "when": {
+          "latin": "minorit|muslim|christian",
+          "local": "మైనారిటీ|మైనార్టీ|ముస్లిం|अल्पसंख्यक|मुस्लिम"
+        }
+      },
+      {
+        "code": "EWS",
+        "when": {
+          "latin": "ews\\b|economically weaker|brahmin|kapu\\b",
+          "local": "ఈడబ్ల్యూఎస్|బ్రాహ్మణ|ईडब्ल्यूएस|ब्राह्मण"
+        }
+      },
+      {
+        "code": "AHF",
+        "when": {
+          "latin": "cows?\\b|buffalo|dairy|goats?|sheep|fish|poultry|animals?|gede|aavu|chepa|bhains",
+          "local": "ఆవు|గేదె|పాడి|మేక|గొర్రె|చేప|కోళ్ల|गाय|भैंस|डेयरी|बकरी|मछली|पशु"
+        }
+      },
+      {
+        "code": "AGC",
+        "when": {
+          "latin": "crop|farm|agricultur|tractor|polam|panta|kheti|fasal|raitu|rythu|kisan",
+          "local": "పంట|వ్యవసాయ|ట్రాక్టర్|పొల|खेती|फसल|कृषि|ट्रैक्टर|రైతు|किसान"
+        }
+      },
+      {
+        "code": "HOU",
+        "when": {
+          "latin": "house|housing|home\\b|illu\\b|ghar\\b|makan",
+          "local": "ఇల్లు|ఇంటి|गृह|मकान|घर"
+        }
+      },
+      {
+        "code": "PRR",
+        "when": {
+          "latin": "dwcra|dwakra|self help|shg|wom[ae]n'?s? group|mahila|velugu|stree ?nidhi",
+          "local": "డ్వాక్రా|పొదుపు|మహిళా సంఘ|స్త్రీ నిధి|स्वयं सहायता|महिला समूह"
+        }
+      },
+      {
+        "code": "INC",
+        "when": {
+          "latin": "business|shop|factory|msme|weav|tailor|vyapar|dukan|startup",
+          "local": "వ్యాపార|షాపు|దుకాణ|ఫ్యాక్టరీ|చేనేత|व्यापार|दुकान|कारोबार|उद्योग|बिजनेस"
+        }
+      },
+      {
+        "code": "EHE",
+        "when": {
+          "latin": "education|stud(?:y|ies)|college|abroad",
+          "local": "చదువు|విద్య|पढ़ाई|शिक्षा"
+        }
+      }
+    ],
+    "both": [
+      "GWS"
+    ],
+    "ask": {
+      "te": "రుణం దేనికోసం: వ్యవసాయం, పశువులు, వ్యాపారం, ఇల్లు, లేక మహిళా సంఘం?",
+      "en": "What is the loan for: farming, animals, business, a house or a women's group?",
+      "hi": "लोन किसलिए चाहिए: खेती, पशु, व्यापार, घर या महिला समूह?",
+      "tenglish": "Loan దేనికోసం: farming, animals, business, house, లేక women's group?"
+    }
+  },
+  {
+    "id": "certificate",
+    "about": "Most certificates are given by Revenue and applied for at the secretariat.",
+    "topic": {
+      "latin": "certificates?\\b|certificat\\b|sertificate|dh?ruva ?(?:pa|pat)|praman",
+      "local": "సర్టిఫికెట్|సర్టిఫికేట్|ధ్రువపత్ర|ధృవపత్ర|ధ్రువీకరణ|ధృవీకరణ|प्रमाण ?पत्र|सर्टिफिकेट"
+    },
+    "options": [
+      {
+        "code": "REV",
+        "also": [
+          "EWS"
+        ],
+        "when": {
+          "latin": "ews\\b",
+          "local": "ఈడబ్ల్యూఎస్|ईडब्ल्यूएस"
+        }
+      },
+      {
+        "code": "WDC",
+        "when": {
+          "latin": "disab|handicap|sadarem|vikalang|divyang",
+          "local": "దివ్యాంగ|వికలాంగ|సదరం|दिव्यांग|विकलांग"
+        }
+      },
+      {
+        "code": "REV",
+        "also": [
+          "GWS"
+        ],
+        "when": {
+          "latin": "caste|kula\\b|kulam|income|aa?dayam?|residen|recidence|nativity|nivasa|jat[ih]\\b|a+y praman|niwas",
+          "local": "కుల|ఆదాయ|నివాస|జాతి|आय|जाति|निवास"
+        }
+      },
+      {
+        "code": "REV",
+        "when": {
+          "latin": "birth|death|heir|family member|marriage|encumbrance|janana|marana|janm|mrityu|land",
+          "local": "జనన|మరణ|వారస|కుటుంబ|వివాహ|పెళ్లి|जन्म|मृत्यु|वारिस|विवाह|शादी"
+        }
+      },
+      {
+        "code": "ESE",
+        "when": {
+          "latin": "ssc|10th|tenth|school|transfer|study|tc\\b",
+          "local": "పదో|స్కూల్|బడి|టీసీ|स्कूल|दसवीं|టెన్త్"
+        }
+      },
+      {
+        "code": "EHE",
+        "when": {
+          "latin": "degree|college|university|provisional",
+          "local": "డిగ్రీ|కాలేజ|యూనివర్సిటీ|डिग्री|कॉलेज"
+        }
+      }
+    ],
+    "both": [
+      "GWS",
+      "REV"
+    ],
+    "ask": {
+      "te": "మీకు ఏ సర్టిఫికెట్ కావాలి: కుల, ఆదాయ, నివాస, జనన, లేక మరొకటి?",
+      "en": "Which certificate do you need: caste, income, residence, birth or another?",
+      "hi": "आपको कौन सा प्रमाण पत्र चाहिए: जाति, आय, निवास, जन्म या कोई और?",
+      "tenglish": "మీకు ఏ certificate కావాలి: caste, income, residence, birth, లేక వేరేదా?"
+    },
+    "unless": {
+      "latin": "aa?dh?aa?r|passport|pan card|voter|licen[cs]e",
+      "local": "ఆధార్|పాస్‌పోర్ట్|పాస్పోర్ట్|ఓటరు|లైసెన్స్|आधार|पासपोर्ट|वोटर|लाइसेंस"
+    }
+  },
+  {
+    "id": "pension",
+    "about": "A pension means the monthly welfare pension unless the person retired from a government job.",
+    "topic": {
+      "latin": "pensions?\\b|pinchan|penshan|penchan",
+      "local": "పెన్షన్|పింఛన్|పింఛను|पेंशन"
+    },
+    "options": [
+      {
+        "code": "LAE",
+        "when": {
+          "latin": "epf|eps\\b|pf\\b|private company",
+          "local": "పీఎఫ్|ఈపీఎఫ్|पीएफ|ईपीएफ"
+        }
+      },
+      {
+        "code": "FIN",
+        "when": {
+          "latin": "retire|government (?:employee|servant|teacher|job|service)|govt\\.? (?:employee|servant|teacher|job|service)|ex ?-?employee|service pension|treasury|udyogi|naukri|sarkari karmchari",
+          "local": "రిటైర్|పదవీ విరమణ|విశ్రాంత|ప్రభుత్వ ఉద్యోగి|ట్రెజరీ|सेवानिवृत्त|रिटायर|सरकारी (?:कर्मचारी|नौकरी)|कोषागार"
+        }
+      }
+    ],
+    "otherwise": "PRR"
+  },
+  {
+    "id": "building",
+    "about": "Building permission: the municipality in a town, the panchayat in a village.",
+    "topic": {
+      "latin": "building (?:permission|plan|approval|permit)|house plan (?:approval|permission)|permission to build|plan approval",
+      "local": "భవన అనుమతి|ఇంటి అనుమతి|ఇంటి ప్లాన్|బిల్డింగ్ (?:ప్లాన్|పర్మిషన్)|भवन (?:अनुमति|निर्माण की अनुमति)|नक्शा पास"
+    },
+    "options": [
+      {
+        "code": "PRR",
+        "area": "rural"
+      }
+    ],
+    "otherwise": "MAU"
+  }
+]

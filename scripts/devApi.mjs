@@ -2,7 +2,7 @@
 // Vercel runs the same files in production. Restart `npm run dev` after editing api/ or lib/.
 import { loadEnv } from 'vite';
 
-const ROUTES = new Set(['health', 'ask', 'transcribe', 'speak']);
+const ROUTES = new Set(['health', 'ask', 'transcribe', 'speak', 'sources']);
 
 export async function apiMiddleware(req, res, next) {
   const name = req.url.match(/^\/api\/(\w+)(?:\?|$)/)?.[1];

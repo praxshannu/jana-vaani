@@ -13,7 +13,7 @@ interface Props {
 }
 
 export default function Message({ message, copy, playing, onListen, onRetry }: Props) {
-  const { role, text, amounts, sources, office, shareText, retry } = message;
+  const { role, text, amounts, sources, office, shareText, nextSteps, retry } = message;
   if (role === 'user') {
     return (
       <p className="rise ml-auto w-fit max-w-[85%] rounded-3xl rounded-br-md bg-brand px-4 py-2.5 break-words text-white">
@@ -80,6 +80,26 @@ export default function Message({ message, copy, playing, onListen, onRetry }: P
               {copy.call} {office.phone}
             </a>
           )}
+        </div>
+      )}
+
+      {!!nextSteps?.length && (
+        <div className="card">
+          <p className="font-bold">{copy.nextSteps}</p>
+          <ul className="mt-1 list-disc space-y-1 pl-6">
+            {nextSteps.map((step) => (
+              <li key={step.text}>
+                {step.url ? (
+                  <a href={step.url} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-1.5 font-bold text-brand underline">
+                    {step.text}
+                    <ExternalLink size={18} className="shrink-0" aria-hidden />
+                  </a>
+                ) : (
+                  step.text
+                )}
+              </li>
+            ))}
+          </ul>
         </div>
       )}
 

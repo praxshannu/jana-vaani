@@ -1,0 +1,14 @@
+{
+  "note": "Towns and districts written by hand. They only help choose between a village and a town office, and are never shown as a fact. Kavali is left out: \"kavali\" also means \"want\" in Telugu.",
+  "towns": {
+    "en": "visakhapatnam, vizag, vijayawada, guntur, nellore, kurnool, kadapa, rajahmundry, rajamahendravaram, tirupati, kakinada, anantapur, eluru, vizianagaram, srikakulam, ongole, machilipatnam, chittoor, mangalagiri, tadepalli, tenali, proddatur, hindupur, adoni, madanapalle, bhimavaram, nandyal, narasaraopet, chilakaluripet, tadepalligudem, gudivada, dharmavaram, guntakal, tadipatri, amalapuram, palakollu, bapatla, chirala, gudur, srikalahasti, sattenapalle, ponnur, repalle, narsipatnam, anakapalle, parvathipuram, bobbili, rayachoti, puttaparthi, markapur, kandukur, nuzvid, jaggayyapeta, amaravati",
+    "te": "విశాఖపట్నం, విశాఖ, వైజాగ్, విజయవాడ, గుంటూరు, నెల్లూరు, కర్నూలు, కడప, రాజమండ్రి, రాజమహేంద్రవరం, తిరుపతి, కాకినాడ, అనంతపురం, ఏలూరు, విజయనగరం, శ్రీకాకుళం, ఒంగోలు, మచిలీపట్నం, చిత్తూరు, మంగళగిరి, తాడేపల్లి, తెనాలి, ప్రొద్దుటూరు, హిందూపురం, ఆదోని, మదనపల్లె, భీమవరం, నంద్యాల, నరసరావుపేట, చిలకలూరిపేట, తాడేపల్లిగూడెం, గుడివాడ, బాపట్ల, చీరాల",
+    "hi": "विशाखापत्तनम, विशाखापट्टनम, विजाग, विजयवाड़ा, गुंटूर, नेल्लोर, कुरनूल, कडप्पा, राजमुंदरी, तिरुपति, काकीनाडा, अनंतपुर, एलुरु, ओंगोल, चित्तूर, तेनाली"
+  },
+  "districts": [
+    ["Srikakulam", "శ్రీకాకుళం"], ["Vizianagaram", "విజయనగరం"], ["Parvathipuram Manyam", "పార్వతీపురం మన్యం"], ["Alluri Sitharama Raju", "అల్లూరి సీతారామరాజు"],
+    ["Visakhapatnam", "విశాఖపట్నం"], ["Anakapalli", "అనకాపల్లి"], ["Kakinada", "కాకినాడ"], ["Konaseema", "కోనసీమ"], ["East Godavari", "తూర్పు గోదావరి"], ["West Godavari", "పశ్చిమ గోదావరి"],
+    ["Eluru", "ఏలూరు"], ["Krishna", "కృష్ణా"], ["NTR", "ఎన్టీఆర్"], ["Guntur", "గుంటూరు"], ["Palnadu", "పల్నాడు"], ["Bapatla", "బాపట్ల"], ["Prakasam", "ప్రకాశం"], ["Nellore", "నెల్లూరు"],
+    ["Kurnool", "కర్నూలు"], ["Nandyal", "నంద్యాల"], ["Anantapur", "అనంతపురం"], ["Sri Sathya Sai", "శ్రీ సత్యసాయి"], ["Kadapa", "కడప"], ["Annamayya", "అన్నమయ్య"], ["Tirupati", "తిరుపతి"], ["Chittoor", "చిత్తూరు"]
+  ]
+}

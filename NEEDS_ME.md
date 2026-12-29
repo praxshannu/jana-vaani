@@ -36,7 +36,16 @@ npm run update && npm test && git add data && git commit -m "Update documents fr
 Version 2 is committed and deployed to +91 79658 65447 (30 December). Call it for under a minute from a phone other than +91 62814 76340, and check that the transfer reaches that number. No phone call has been placed by Claude.
 
 
-## 4. Checks only a person can do
+## 4. Knowledge base: things to decide or check
+
+- **Approve or reject the 8 scanned papers**: `npm run review`, read each against its PDF. Until then they are not used.
+- **Allow official sites outside `.gov.in`?** The two power companies, Transport, APIIC and Social Welfare publish useful papers, but the PRD rules them out.
+- **Turn on search by meaning** (about ₹1 of credit, once): `npm run embed`. Not run yet.
+- **Try new questions with the real AI**, mainly ones a document should answer (fees, papers, eligibility): `node --env-file=.env.local scripts/liveCheck.mjs local` asks 25 of them.
+- **Which department handles Kapu schemes?** EWS or BC Welfare.
+- **Have someone read** the new Telugu and Hindi sentences: `lib/constants.js` from `BECAUSE` down, and the questions in `data/boundaries.json`.
+
+## 5. Checks only a person can do
 
 - Read the new Telugu and Hindi sentences: `lib/constants.js` (from `CHECK_FIRST` down), `lib/national.js`, `lib/rti.js`, `carryIn` in `lib/departments.js`.
 - Confirm the planned village figures against eGramSwaraj. Until then they stay marked DEMO DATA.
@@ -44,6 +53,6 @@ Version 2 is committed and deployed to +91 79658 65447 (30 December). Call it fo
 - Try the microphone on a real phone.
 - The Android app now points at the live site and its build is fixed, and GitHub builds it, but nobody has run it. Download the APK from GitHub (Actions → Android app → latest run → Artifacts) and try it on a phone.
 
-## 5. The file I could not find
+## 6. The file I could not find
 
 `~/Downloads/jana-vaani-national.patch` is not on this laptop, so I wrote `lib/national.js` myself. If you have the patch, compare it before applying: both change the same files.

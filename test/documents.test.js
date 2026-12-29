@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import askRoute from '../api/ask.js';
 import { answer } from '../lib/ask.js';
-import { allDocuments, buildIndex, findPassages, passageWith, sourceOf } from '../lib/documents.js';
+import { allDocuments, buildIndex, feeOrders, findPassages, passageWith, sourceOf, terms } from '../lib/documents.js';
 import * as C from '../lib/constants.js';
 import { NO_NATIONAL_RECORD } from '../lib/national.js';
 import { fakeSarvam, pick, post } from './helpers.js';
@@ -68,10 +68,11 @@ test('a document answer names the page, the office and what to carry, and warns 
   assert.deepEqual(Object.keys(r), ['status', 'reply', 'amounts', 'sources', 'office', 'shareText', 'lastUpdated']);
 });
 
-test('a number or quote that is not in the document is retried once, then there is no record', async () => {
-  const calls = fakeSarvam(fee, said({ reply: 'It costs Rs 250.' }), said({ quote: 'the fee is two hundred and fifty rupees' }));
+test('a number or quote that is not in the document is refused, then there is no record', async () => {
+  const wrong = [said({ reply: 'It costs Rs 250.' }), said({ quote: 'the fee is two hundred and fifty rupees' })];
+  const calls = fakeSarvam(fee, ...wrong, ...wrong); // the fee order twice, then every passage twice
   const r = await ask('What is the fee for an encumbrance certificate?');
-  assert.equal(calls.length, 3);
+  assert.equal(calls.length, 5);
   assert.equal(r.status, 'no_evidence');
   assert.deepEqual(r.sources, []);
   assert.doesNotMatch(r.reply, /250/);
@@ -80,7 +81,7 @@ test('a number or quote that is not in the document is retried once, then there 
 
 test('when the passages do not answer it says there is no record', async () => {
   for (const replies of [[said({ answered: false, quote: '', reply: '' })], ['not json', 'not json']]) {
-    fakeSarvam(fee, ...replies);
+    fakeSarvam(fee, ...replies, ...replies);
     const r = await ask('What is the fee for an encumbrance certificate?');
     assert.equal(r.status, 'no_evidence');
     assert.match(r.reply, /Revenue/);
@@ -133,6 +134,8 @@ test('the phone gets the document answer with no share text', async () => {
 
 test('a missing comma from the model is repaired, and a broken selection is asked again', async () => {
   assert.deepEqual(parseJson('{"a": true\n "b": "x" "c": [1] "d": "he said \\"hi\\""}'), { a: true, b: 'x', c: [1], d: 'he said "hi"' });
+  assert.deepEqual(parseJson('{"a": "x",\n "b": false\n \n   \n'), { a: 'x', b: false });
+  assert.throws(() => parseJson('{"a": "cut in the mid'));
   assert.throws(() => parseJson('sorry'));
   const calls = fakeSarvam('sorry', pick({ ...none, departmentCode: 'ENE' }));
   assert.equal((await ask('transformer?')).status, 'no_evidence');
@@ -165,4 +168,26 @@ test('an answer from an old document names its year', async () => {
 
 test('numbers an Act writes as words count as given', () => {
   assert.deepEqual(wordNumbers('within thirty days, or forty-five days, or twenty one years; not everyone'), ['30', '45', '21']);
+});
+
+test('for a fee the government order is tried first and alone, then the other documents', async () => {
+  const query = 'society registration fee';
+  const orders = feeOrders(query);
+  assert.deepEqual([...new Set(orders.map((p) => p.doc.title))], ['Societies Fees']);
+  assert.deepEqual(feeOrders('society members needed'), []);
+
+  const society = pick({ ...none, departmentCode: 'REV', searchWords: query });
+  let calls = fakeSarvam(society, said({ quote: 'a) For Registration of a Society Rs. 500-00', reply: 'The fee is Rs. 500.' }));
+  assert.match((await ask('Society fee?')).reply, /Rs\. 500/);
+  assert.doesNotMatch(calls[1].body.messages[1].content, /Rs\.200/);
+
+  calls = fakeSarvam(society, said({ answered: false, quote: '', reply: '' }), said({ quote: 'Q8. What is the fee for registration of Society? Ans:- Rs.200/-', reply: 'The fee is Rs.200.' }));
+  assert.equal((await ask('Society fee?')).status, 'answered');
+  assert.equal(calls.length, 3);
+});
+
+test('singular and plural words match in the search', () => {
+  for (const [one, many] of [['fee', 'fees'], ['society', 'societies'], ['certificate', 'certificates'], ['registration', 'registrations'], ['charge', 'charges']]) {
+    assert.deepEqual(terms(one), terms(many), one);
+  }
 });

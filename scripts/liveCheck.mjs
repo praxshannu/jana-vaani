@@ -16,7 +16,7 @@ const CASES = [
   ['ap', 'en', 'What is the fee for an encumbrance certificate?', 'answered', [has(/200|500/), source(/#page=\d/), office(/Revenue|Secretariats/)]],
   ['ap', 'te', 'పెళ్లి రిజిస్ట్రేషన్‌కి ఏ పత్రాలు కావాలి?', 'answered', [source(/registration\.ap\.gov\.in/), office(/రెవెన్యూ/)]],
   ['ap', 'hi', 'गिफ्ट डीड की रजिस्ट्रेशन फीस कितनी है?', 'answered', [has(/0[.,]5/), source(/registration\.ap\.gov\.in/)]],
-  ['ap', 'tenglish', 'Society register cheyadaniki fee entha?', 'answered', [source(/registration\.ap\.gov\.in/)]],
+  ['ap', 'tenglish', 'Society register cheyadaniki fee entha?', 'answered', [has(/500/), source(/registration\.ap\.gov\.in/)]],
   ['ap', 'en', 'My electricity bill is too high', 'no_evidence', [office(/Energy/), has(/1100/)]],
   ['ap', 'te', 'నా పెన్షన్ రాలేదు', 'no_evidence', [(r) => r.office !== none]],
   ['national', 'en', 'What is the Viksit Gram Swaraj Yojana?', 'answered', [source(/panchayat\.gov\.in|s3waas/)]],

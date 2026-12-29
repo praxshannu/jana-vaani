@@ -125,3 +125,14 @@ test('a complaint that names no topic still offers the office', async () => {
   const r = await (await post(ask, { question: 'It is not complete, what should I do?', language: 'en' })).json();
   assert.equal(r.office.name, 'the Panchayat Secretary at your village secretariat');
 });
+
+test('the no-spending instruction goes to the AI only when a work has no spending', async () => {
+  const system = async (recordIds) => {
+    const calls = fakeSarvam(pick({ recordIds }), 'OK.');
+    await post(ask, { question: 'RTI ki fee entha?', language: 'tenglish' });
+    return calls[1].body.messages[0].content;
+  };
+  assert.doesNotMatch(await system(['doc-rti-fee']), /spent is null|Never say nothing was spent|DEMO|sample data/);
+  assert.match(await system(['work-road-122284576']), /If a record is marked DEMO, say it is sample data\./);
+  assert.match(await system(['work-road-122284576']), /If spent is null, say no spending is recorded/);
+});

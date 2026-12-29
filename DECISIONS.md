@@ -14,7 +14,7 @@
 
 - Plain JavaScript in `api/` and `lib/`, so Vercel and the tests need no compile step.
 - The office `carry` list says "a photo of the work" (changed from "a photo of the road" at Praveen's request), and is English in every language.
-- The reply prompt has one extra sentence about `spent: null` (Praveen's request).
+- The reply prompt's DEMO sentence is sent only when a record is marked DEMO, and the `spent: null` sentence (Praveen's request) only when a work has no spending.
 - RTI seed text checked on 29 December 2026 against the two linked PDFs.
 - The number check also rejects "5 lakh" style words unless the evidence has them.
 - Sarvam voice APIs take `language_code` (checked in the Sarvam docs).

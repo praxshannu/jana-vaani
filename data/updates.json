@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-29T17:06:06Z",
+ "lastUpdated": "2026-12-29T17:16:07Z",
  "releases": [
   {
    "id": "release-450d1b98bf",
@@ -140,31 +140,31 @@
  },
  "sites": {
   "https://panchayat.gov.in/": {
-   "lastSuccess": "2026-12-29T17:06:06Z",
+   "lastSuccess": "2026-12-29T17:16:07Z",
    "error": null
   },
   "https://prakasam.ap.gov.in/documents/": {
-   "lastSuccess": "2026-12-29T17:06:06Z",
+   "lastSuccess": "2026-12-29T17:16:07Z",
    "error": null
   },
   "https://registration.ap.gov.in/igrs": {
    "lastSuccess": "2026-12-29T16:56:29Z",
-   "error": "robots.txt could not be read"
+   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT"
   },
   "https://rti.dopt.gov.in/": {
    "lastSuccess": "2026-12-29T16:56:29Z",
-   "error": "robots.txt could not be read"
+   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT"
   },
   "https://doe.gov.in/": {
    "lastSuccess": "2026-12-29T16:56:29Z",
-   "error": "robots.txt could not be read"
+   "error": "robots.txt could not be read: ECONNRESET"
   },
   "https://swachhbharatmission.ddws.gov.in/": {
-   "lastSuccess": "2026-12-29T17:06:06Z",
+   "lastSuccess": "2026-12-29T17:16:07Z",
    "error": null
   },
   "https://nfsa.gov.in/": {
-   "lastSuccess": "2026-12-29T17:06:06Z",
+   "lastSuccess": "2026-12-29T17:16:07Z",
    "error": null
   }
  }

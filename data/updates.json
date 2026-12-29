@@ -1,109 +1,171 @@
 {
-  "lastUpdated": "2026-12-29T16:42:33Z",
-  "releases": [
-    {
-      "id": "release-450d1b98bf",
-      "type": "release",
-      "title": {
-        "te": null,
-        "en": "Handbook PAI (3.0)"
-      },
-      "text": "Handbook PAI (3.0). Published on 11/12/2026.",
-      "place": null,
-      "year": null,
-      "planned": null,
-      "spent": null,
-      "status": null,
-      "agency": null,
-      "publishedOn": "2026-12-11",
-      "source": {
-        "title": "Handbook PAI (3.0)",
-        "issuer": "panchayat.gov.in",
-        "url": "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
-        "checkedOn": "2026-12-29",
-        "isDemo": false
-      }
-    },
-    {
-      "id": "release-a3c76890c2",
-      "type": "release",
-      "title": {
-        "te": null,
-        "en": "Local Indicators Framework for PAI (3.0)"
-      },
-      "text": "Local Indicators Framework for PAI (3.0). Published on 11/12/2026.",
-      "place": null,
-      "year": null,
-      "planned": null,
-      "spent": null,
-      "status": null,
-      "agency": null,
-      "publishedOn": "2026-12-11",
-      "source": {
-        "title": "Local Indicators Framework for PAI (3.0)",
-        "issuer": "panchayat.gov.in",
-        "url": "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
-        "checkedOn": "2026-12-29",
-        "isDemo": false
-      }
-    },
-    {
-      "id": "release-61844bb2a5",
-      "type": "release",
-      "title": {
-        "te": null,
-        "en": "Panchayat Advancement Index PAI (3.0)_SOP"
-      },
-      "text": "Panchayat Advancement Index PAI (3.0)_SOP. Published on 11/12/2026.",
-      "place": null,
-      "year": null,
-      "planned": null,
-      "spent": null,
-      "status": null,
-      "agency": null,
-      "publishedOn": "2026-12-11",
-      "source": {
-        "title": "Panchayat Advancement Index PAI (3.0)_SOP",
-        "issuer": "panchayat.gov.in",
-        "url": "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
-        "checkedOn": "2026-12-29",
-        "isDemo": false
-      }
-    },
-    {
-      "id": "release-855ae56b5d",
-      "type": "release",
-      "title": {
-        "te": null,
-        "en": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31"
-      },
-      "text": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31. Published on 29/10/2026.",
-      "place": null,
-      "year": null,
-      "planned": null,
-      "spent": null,
-      "status": null,
-      "agency": null,
-      "publishedOn": "2026-10-29",
-      "source": {
-        "title": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
-        "issuer": "panchayat.gov.in",
-        "url": "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/",
-        "checkedOn": "2026-12-29",
-        "isDemo": false
-      }
-    }
-  ],
-  "seen": [
-    "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
-    "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
-    "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
-    "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/"
-  ],
-  "sites": {
-    "https://panchayat.gov.in/": {
-      "lastSuccess": "2026-12-29T16:42:33Z",
-      "error": null
-    }
+ "lastUpdated": "2026-12-29T16:56:29Z",
+ "releases": [
+  {
+   "id": "release-450d1b98bf",
+   "type": "release",
+   "title": {
+    "te": null,
+    "en": "Handbook PAI (3.0)"
+   },
+   "text": "Handbook PAI (3.0). Published on 11/12/2026.",
+   "place": null,
+   "year": null,
+   "planned": null,
+   "spent": null,
+   "status": null,
+   "agency": null,
+   "publishedOn": "2026-12-11",
+   "source": {
+    "title": "Handbook PAI (3.0)",
+    "issuer": "panchayat.gov.in",
+    "url": "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
+    "checkedOn": "2026-12-29",
+    "isDemo": false
+   }
+  },
+  {
+   "id": "release-a3c76890c2",
+   "type": "release",
+   "title": {
+    "te": null,
+    "en": "Local Indicators Framework for PAI (3.0)"
+   },
+   "text": "Local Indicators Framework for PAI (3.0). Published on 11/12/2026.",
+   "place": null,
+   "year": null,
+   "planned": null,
+   "spent": null,
+   "status": null,
+   "agency": null,
+   "publishedOn": "2026-12-11",
+   "source": {
+    "title": "Local Indicators Framework for PAI (3.0)",
+    "issuer": "panchayat.gov.in",
+    "url": "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
+    "checkedOn": "2026-12-29",
+    "isDemo": false
+   }
+  },
+  {
+   "id": "release-61844bb2a5",
+   "type": "release",
+   "title": {
+    "te": null,
+    "en": "Panchayat Advancement Index PAI (3.0)_SOP"
+   },
+   "text": "Panchayat Advancement Index PAI (3.0)_SOP. Published on 11/12/2026.",
+   "place": null,
+   "year": null,
+   "planned": null,
+   "spent": null,
+   "status": null,
+   "agency": null,
+   "publishedOn": "2026-12-11",
+   "source": {
+    "title": "Panchayat Advancement Index PAI (3.0)_SOP",
+    "issuer": "panchayat.gov.in",
+    "url": "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
+    "checkedOn": "2026-12-29",
+    "isDemo": false
+   }
+  },
+  {
+   "id": "release-855ae56b5d",
+   "type": "release",
+   "title": {
+    "te": null,
+    "en": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31"
+   },
+   "text": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31. Published on 29/10/2026.",
+   "place": null,
+   "year": null,
+   "planned": null,
+   "spent": null,
+   "status": null,
+   "agency": null,
+   "publishedOn": "2026-10-29",
+   "source": {
+    "title": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
+    "issuer": "panchayat.gov.in",
+    "url": "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/",
+    "checkedOn": "2026-12-29",
+    "isDemo": false
+   }
   }
+ ],
+ "seen": [
+  "https://registration.ap.gov.in/igrs/pdfs/HowToRegisterDocument.pdf",
+  "https://cdn.s3waas.gov.in/s3f3f27a324736617f20abbf2ffd806f6d/uploads/2018/08/2018082962.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/StampDutyProcedure.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/12/202612111763173363.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/HowToRegisterHinduMarriage.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/HinduMarriageFees.pdf",
+  "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
+  "https://registration.ap.gov.in/igrs/pdfs/SpecialMarriageProcedure.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/SpecialMarriageFees.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/NotariesFees.pdf",
+  "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
+  "https://registration.ap.gov.in/igrs/pdfs/HowToRegisterAFirm.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/12/202612111260280073.pdf",
+  "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
+  "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/10/20261029976910972.pdf",
+  "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/",
+  "https://doe.gov.in/files/cenetral-pay_document/8thcpcnotification.pdf",
+  "https://swachhbharatmission.ddws.gov.in/sites/default/files/home-header-attachment/Guide_Line_Sanitation_CSR.pdf",
+  "https://nfsa.gov.in/doc/FAQ_for_Mera_Ration_2.pdf",
+  "https://rti.dopt.gov.in/Writereaddata/RTI%20Act,%202005%20(Amended)-English%20Version.PDF",
+  "https://registration.ap.gov.in/igrs/pdfs/RegistrationFees.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/StampFees.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/PartnershipFees.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/HowToRegisterASocieity.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/SocietiesFees.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/ChitFundFees.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/Society_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/Firms_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/Marriages_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/Registration_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/StampDuty_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/PropertyPurchase_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/NRIRegistration_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/ProbateWill_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/Trust_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/PRIMME_FAQ.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/StamDutyFee.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/TransferDuty.pdf",
+  "https://registration.ap.gov.in/igrs/pdfs/FirmRegnFees.pdf"
+ ],
+ "skipped": {
+  "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/12/20261211473457739.pdf": "Too long: 66 pages"
+ },
+ "sites": {
+  "https://panchayat.gov.in/": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  },
+  "https://prakasam.ap.gov.in/documents/": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  },
+  "https://registration.ap.gov.in/igrs": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  },
+  "https://rti.dopt.gov.in/": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  },
+  "https://doe.gov.in/": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  },
+  "https://swachhbharatmission.ddws.gov.in/": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  },
+  "https://nfsa.gov.in/": {
+   "lastSuccess": "2026-12-29T16:56:29Z",
+   "error": null
+  }
+ }
 }

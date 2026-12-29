@@ -1,3 +1,30 @@
 [
-  "https://panchayat.gov.in/"
+  {
+    "url": "https://registration.ap.gov.in/igrs",
+    "kb": "ap",
+    "department": "REV",
+    "match": "(FAQ|Fees?|TransferDuty|HowToRegister\\w+|StampDutyProcedure|SpecialMarriageProcedure)\\.pdf$",
+    "max": 10
+  },
+  {
+    "url": "https://prakasam.ap.gov.in/documents/",
+    "kb": "ap",
+    "department": "GWS",
+    "match": "Citizen Charter"
+  },
+  { "url": "https://panchayat.gov.in/", "kb": "national", "department": "PRR" },
+  {
+    "url": "https://rti.dopt.gov.in/",
+    "kb": "national",
+    "department": "GAD",
+    "match": "Amended\\)-English"
+  },
+  { "url": "https://nfsa.gov.in/", "kb": "national", "department": "FCS", "match": "FAQ" },
+  { "url": "https://doe.gov.in/", "kb": "national", "department": "FIN", "match": "8thcpc" },
+  {
+    "url": "https://swachhbharatmission.ddws.gov.in/",
+    "kb": "national",
+    "department": "PRR",
+    "match": "Guide_Line_Sanitation"
+  }
 ]

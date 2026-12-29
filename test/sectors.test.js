@@ -58,11 +58,8 @@ test('a sector with no planned amount says so', async () => {
   assert.equal(r.amounts, null);
 });
 
-test('complaints, rules, other subjects and politics are left to the AI', () => {
+test('rules, other subjects and politics are not template questions', () => {
   for (const question of [
-    'Road inka ayipoledu, ipudu em cheyali?',
-    'రోడ్ ఇంకా అవ్వలేదు',
-    'सड़क खराब है, किससे शिकायत करें?',
     'Bridge ki entha kharchu?',
     'RTI ki fee entha?',
     'How long do they have to reply to an RTI?',
@@ -79,7 +76,52 @@ test('complaints, rules, other subjects and politics are left to the AI', () => 
 
 test('anything else still goes to the AI', async () => {
   const calls = fakeSarvam(pick({ recordIds: [] }));
-  const r = await (await post(ask, { question: 'Who is the officer for bridges?', language: 'en' })).json();
+  const r = await (await post(ask, { question: 'Who is the officer for schemes?', language: 'en' })).json();
   assert.equal(r.status, 'no_evidence');
   assert.equal(calls.length, 1);
+});
+
+test('a thing no record mentions gets no_evidence in code, never another work', async () => {
+  for (const [question, language] of [
+    ['How much was spent on the bridge?', 'en'],
+    ['Bridge ki entha kharchu?', 'tenglish'],
+    ['వంతెనకి ఎంత ఖర్చు చేశారు?', 'te'],
+    ['पुल पर कितना खर्च हुआ?', 'hi'],
+    ['How much was spent on the village bridge work?', 'en'],
+  ]) {
+    const calls = fakeSarvam();
+    const r = await (await post(ask, { question, language })).json();
+    assert.equal(calls.length, 0, question);
+    assert.equal(r.status, 'no_evidence', question);
+    assert.equal(r.amounts, null);
+    assert.deepEqual(r.sources, []);
+    assert.ok(r.office && r.shareText, question);
+  }
+});
+
+test('documents reach the AI without empty money fields', async () => {
+  const calls = fakeSarvam(pick({ recordIds: ['doc-rti-fee'] }), 'Village level none, mandal level Rs 5, others Rs 10.');
+  await post(ask, { question: 'RTI ki fee entha?', language: 'tenglish' });
+  const evidence = calls[1].body.messages[1].content;
+  assert.doesNotMatch(evidence, /"spent"|"planned"|isDemo|null/);
+});
+
+test('a complaint about a known topic gets its figures, the office and share text, with no AI', async () => {
+  for (const [question, language, contact] of [
+    ['Road inka ayipoledu, ipudu em cheyali?', 'tenglish', /contact చేయండి: the Panchayat Secretary/],
+    ['రోడ్ ఇంకా అవ్వలేదు', 'te', /సంప్రదించండి: మీ గ్రామ సచివాలయంలోని/],
+    ['The road is not complete, what should I do?', 'en', /Please contact the Panchayat Secretary/],
+    ['सड़क खराब है, किससे शिकायत करें?', 'hi', /संपर्क करें: अपने ग्राम सचिवालय/],
+  ]) {
+    const r = await run(question, language);
+    assert.match(r.reply, /12,14,848/);
+    assert.match(r.reply, contact);
+    assert.ok(r.office && r.shareText, question);
+  }
+});
+
+test('a complaint that names no topic still offers the office', async () => {
+  fakeSarvam(pick({ recordIds: ['work-122298769'], wantsContact: false }), 'I understand.');
+  const r = await (await post(ask, { question: 'It is not complete, what should I do?', language: 'en' })).json();
+  assert.equal(r.office.name, 'the Panchayat Secretary at your village secretariat');
 });

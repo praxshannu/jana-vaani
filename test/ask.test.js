@@ -54,11 +54,11 @@ test('out of scope has no amounts, sources or office', async () => {
 
 test('no record gives no_evidence with office and share text', async () => {
   fakeSarvam(pick({ recordIds: ['made-up-id'] }));
-  const r = await run(q('How much was spent on the bridge?'));
+  const r = await run(q('How much was spent on the temple?'));
   assert.equal(r.status, 'no_evidence');
   assert.equal(r.reply, `I cannot find evidence for that in the government records I have. Please contact ${SECRETARY}.`);
   assert.deepEqual(r.office, { name: SECRETARY, phone: null, carry: ['work name and year', 'a photo of the work'] });
-  assert.equal(r.shareText, `JANA VAANI\nQuestion: How much was spent on the bridge?\nContact: ${SECRETARY}\nCarry: work name and year, a photo of the work\nThis is not a government service.`);
+  assert.equal(r.shareText, `JANA VAANI\nQuestion: How much was spent on the temple?\nContact: ${SECRETARY}\nCarry: work name and year, a photo of the work\nThis is not a government service.`);
 });
 
 test('issueType other goes to the District Panchayat Officer', async () => {
@@ -69,10 +69,10 @@ test('issueType other goes to the District Panchayat Officer', async () => {
 
 test('asking whom to contact adds office and Telugu share text share text that says DEMO DATA', async () => {
   fakeSarvam(pick({ wantsContact: true, issueType: 'workIncomplete' }), 'పని ఇంకా జరుగుతోంది.');
-  const r = await run(q('రోడ్ ఇంకా అవ్వలేదు', 'te'));
+  const r = await run(q('పని ఇంకా అవ్వలేదు', 'te'));
   assert.equal(r.status, 'answered');
   assert.equal(r.office.name, 'మీ గ్రామ సచివాలయంలోని పంచాయతీ కార్యదర్శి');
-  assert.match(r.shareText, /\nప్రశ్న: రోడ్ ఇంకా అవ్వలేదు\nసంప్రదించండి: /);
+  assert.match(r.shareText, /\nప్రశ్న: పని ఇంకా అవ్వలేదు\nసంప్రదించండి: /);
   assert.match(r.shareText, /\nఆధారం: DEMO DATA\nఇది ప్రభుత్వ సేవ కాదు$/);
 });
 

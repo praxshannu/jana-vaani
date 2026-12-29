@@ -31,6 +31,10 @@
 - Roads and street lights are matched by activity name, the other topics by `sector`. A total answer needs a word like "total" or "మొత్తం".
 - The template gives one source for the whole report. `amounts` adds up the topic and is `null` when no spending is recorded; when only some works have spending, the reply says how many.
 
+- A complaint that names a known topic (PRD test 5) gets that topic's figures, the Panchayat Secretary and share text, also with no AI. Any other complaint always offers the office.
+- A bridge, culvert, bus stop, library or park question, with no such word in any record title, gets `no_evidence` in code: the AI picked unrelated works for these.
+- Documents and releases go to the AI without empty money fields, so an RTI answer no longer talks about missing spending.
+
 ## Website
 
 - One page in `src/`, replacing the Android preview shell. It calls `/api/...` on its own site and has no mock mode.

@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import ask from '../api/ask.js';
 import { redact } from '../lib/text.js';
+import { FOLLOW_UP } from '../lib/constants.js';
 import { fakeSarvam, pick, post } from './helpers.js';
 
 const SECRETARY = 'the Panchayat Secretary at your village secretariat';
@@ -174,4 +175,27 @@ test('a work with no recorded spending is answered without an amounts card', asy
   assert.match(system.content, /If spent is null, never say nothing was spent/);
   assert.match(user.content, /"spent":null/);
   assert.doesNotMatch(user.content, /"balance"/);
+});
+
+// Seen with real Sarvam: the AI asked a question although the prompt says not to.
+const RTI = 'How long do they have to reply to an RTI?';
+const rtiPick = () => pick({ recordIds: ['doc-rti-time'], issueType: 'other' });
+
+test('a question the AI adds at the end is removed, so only the follow-up is asked', async () => {
+  fakeSarvam(rtiPick(), 'ఆర్టీఐ కి 30 రోజుల్లో జవాబు ఇవ్వాలి. మీకు ఇంకా ఏమైనా వివరాలు కావాలా?');
+  const r = await run(q(RTI, 'te'));
+  assert.equal(r.reply, `ఆర్టీఐ కి 30 రోజుల్లో జవాబు ఇవ్వాలి. ${FOLLOW_UP.te}`);
+});
+
+test('a short form like Rs. does not leave half a question behind', async () => {
+  fakeSarvam(rtiPick(), 'The officer must reply within 30 days. Do you want the Rs. 10 fee rule too? Shall I go on?');
+  const r = await run(q(RTI));
+  assert.equal(r.reply, `The officer must reply within 30 days. ${FOLLOW_UP.en}`);
+});
+
+test('a reply that is only a question is asked for again', async () => {
+  const calls = fakeSarvam(rtiPick(), 'Do you want details?', 'The officer must reply within 30 days.');
+  const r = await run(q(RTI));
+  assert.equal(r.reply, `The officer must reply within 30 days. ${FOLLOW_UP.en}`);
+  assert.equal(calls.length, 3);
 });

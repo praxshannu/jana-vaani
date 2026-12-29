@@ -15,7 +15,7 @@ const upload = (bytes, language = 'tenglish', type = 'audio/webm;codecs=opus') =
 test('health reports record count and date', async () => {
   const r = await (await health.fetch(new Request('http://x/api/health'))).json();
   assert.equal(r.ok, true);
-  assert.ok(r.records >= 12);
+  assert.ok(r.records >= 70);
   // null until the update agent has run once.
   assert.ok(r.lastUpdated === null || /^\d{4}-\d\d-\d\dT/.test(r.lastUpdated));
 });

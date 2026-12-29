@@ -7,6 +7,7 @@
       "en": "Operation and Maintenance of drinking/piped water supply system"
     },
     "text": "Focus area: Drinking water. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "sector": "Drinking water",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
     "planned": 134855,
@@ -22,6 +23,29 @@
     }
   },
   {
+    "id": "work-118790991",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Benefits to PDS beneficiaries"
+    },
+    "text": "Focus area: Public distribution system. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Public distribution system",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 118790991",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
     "id": "work-122275277",
     "type": "work",
     "title": {
@@ -29,6 +53,7 @@
       "en": "Wage/ Honorarium/ Remuneration to Staff"
     },
     "text": "Focus area: Administrative & Technical Support. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "sector": "Administrative & Technical Support",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
     "planned": 90030,
@@ -44,6 +69,397 @@
     }
   },
   {
+    "id": "work-122275781",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Repair of pipe drinking water"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 45015,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122275781",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122276453",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Construction/Maintenenace/Upgradation of Segregation Unit"
+    },
+    "text": "Focus area: Sanitation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 45015,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122276453",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122277499",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Maintenance/ Upgradation of Gram Panchayat Bhawan"
+    },
+    "text": "Focus area: Maintenance of community system. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Maintenance of community system",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 15005,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122277499",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122277885",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "New Orchard Development"
+    },
+    "text": "Focus area: Agriculture. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Agriculture",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 6002,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122277885",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122278481",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "X-ray machine for animals in block/district level veterinary centre"
+    },
+    "text": "Focus area: Animal husbandry. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Animal husbandry",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 6002,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122278481",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122278825",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Equipment for Hospital/ Ambulance service/ Health Centres"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 6002,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122278825",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122282640",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Organising of Gram Sabha/ Ward Sabha/ Mahila Sabha/ GPDP"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 6002,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122282640",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122282944",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Wage/ Honorarium/ Remuneration to Staff"
+    },
+    "text": "Focus area: Administrative & Technical Support. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Administrative & Technical Support",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 36000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122282944",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122284245",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH)"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122284245",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122285431",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Inclusion of name in the list for State specific scheme for rural housing/ PMAY"
+    },
+    "text": "Focus area: Rural housing. Plan status: Activity Approved. Technical approval: not done. Administrative approval: done. Physical progress: not started.",
+    "sector": "Rural housing",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 880000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122285431",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122286448",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Retrofitting of single pit toilets to twin pit toilets"
+    },
+    "text": "Focus area: Sanitation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 75000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122286448",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122291792",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Repair of pipe drinking water"
+    },
+    "text": "Focus area: Drinking water. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 49806,
+    "spent": null,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122291792",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122293133",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Fencing of Ponds"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122293133",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122293525",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Grey water treatment plant"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122293525",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122295420",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Orientation for water user and community groups"
+    },
+    "text": "Focus area: Sanitation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122295420",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122296432",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Purchase of water testing kit"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122296432",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122296824",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Water purification system that wastes less water"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: recorded.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": null,
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122296824",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
     "id": "work-122297756",
     "type": "work",
     "title": {
@@ -51,6 +467,7 @@
       "en": "Purchase of equipment (including safety equipment) for waste management"
     },
     "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "sector": "Sanitation",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
     "planned": 77838,
@@ -73,6 +490,7 @@
       "en": "Maintenance of Street Lights"
     },
     "text": "Focus area: Maintenance of community system. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: not started.",
+    "sector": "Maintenance of community system",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
     "planned": 100000,
@@ -88,21 +506,22 @@
     }
   },
   {
-    "id": "work-122394232",
+    "id": "work-122299887",
     "type": "work",
     "title": {
       "te": null,
-      "en": "Operation & maintenance of composting shed/center"
+      "en": "Benefits to PDS beneficiaries"
     },
-    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "text": "Focus area: Public distribution system. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Public distribution system",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
-    "planned": 57017,
-    "spent": 31500,
-    "status": "inProgress",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
     "agency": null,
     "source": {
-      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122394232",
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122299887",
       "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
       "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
       "checkedOn": "2026-12-29",
@@ -110,21 +529,505 @@
     }
   },
   {
-    "id": "work-122297274",
+    "id": "work-122370050",
     "type": "work",
     "title": {
       "te": null,
-      "en": "Payment of honorarium to swachhagrahis"
+      "en": "Enrolment drive in School Technical Educational Institute/ Tracking of the drop out children"
     },
-    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "text": "Focus area: Education. Plan status: Activity Approved. Technical approval: not done. Administrative approval: done. Physical progress: not started.",
+    "sector": "Education",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
-    "planned": 14983,
-    "spent": 25270,
-    "status": "inProgress",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
     "agency": null,
     "source": {
-      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122297274",
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122370050",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122370534",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP Public Goods - Community toilet"
+    },
+    "text": "Focus area: Sanitation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122370534",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122371805",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Preparation of Job Card of eligible households"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122371805",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122373941",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Awareness creation of Menstrual Health and Hygiene"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122373941",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122368444",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Camp for inclusion of name in the list of health card/ health insurance"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122368444",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122368695",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Improved sanitation related activities in health infrastructure"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122368695",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122369652",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "IEC materials on Nutrition; supplementary notorious food groups"
+    },
+    "text": "Focus area: Women and child development. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Women and child development",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122369652",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122371041",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Awarness generation for use of water-efficient fixtures for taps and showerheads, and toilet flush"
+    },
+    "text": "Focus area: Social welfare. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Social welfare",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122371041",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122371496",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Construction of Bio-Gas and Compost Unit"
+    },
+    "text": "Focus area: Non-conventional energy sources. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Non-conventional energy sources",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122371496",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122372266",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP: Demands for farmer welfare under State specific scheme"
+    },
+    "text": "Focus area: Agriculture. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Agriculture",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122372266",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122372665",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Skill training of Youths / SHG/ Women/ others"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122372665",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122373080",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Awareness Campaign on anemia and related issues"
+    },
+    "text": "Focus area: Women and child development. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Women and child development",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122373080",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122373392",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Access to Maternal Benefits"
+    },
+    "text": "Focus area: Women and child development. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Women and child development",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122373392",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-road-122277206",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Repairing and maintenance of roads"
+    },
+    "text": "Focus area: Water Conservation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Water Conservation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 30010,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122277206",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122285903",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "IEC materials on Nutrition"
+    },
+    "text": "Focus area: Women and child development. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Women and child development",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 40000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122285903",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122296056",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Platform construction at community drinking water"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122296056",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122298525",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Wage/ Honorarium/ Remuneration to Staff"
+    },
+    "text": "Focus area: Administrative & Technical Support. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Administrative & Technical Support",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 18000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122298525",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122365325",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Skill development training"
+    },
+    "text": "Focus area: Technical training and vocational education. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Technical training and vocational education",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122365325",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122366689",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Creation of SHGs in GPs"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122366689",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122366978",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Creation of SHGs in GPs"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122366978",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122276880",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Installation of Street Lights"
+    },
+    "text": "Focus area: Maintenance of community system. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Maintenance of community system",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 45015,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122276880",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122281094",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Repair of School Doors/ Windows/ Gates/ Fixtures"
+    },
+    "text": "Focus area: Education. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Education",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 6002,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122281094",
       "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
       "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
       "checkedOn": "2026-12-29",
@@ -139,6 +1042,7 @@
       "en": "Construction of roads"
     },
     "text": "Focus area: Roads. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Roads",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
     "planned": 1153000,
@@ -154,6 +1058,351 @@
     }
   },
   {
+    "id": "work-122368981",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP- Public Services- Mid day meal provisions"
+    },
+    "text": "Focus area: Education. Plan status: Activity Approved. Technical approval: done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Education",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122368981",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122374363",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Access to Maternal Benefits"
+    },
+    "text": "Focus area: Women and child development. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Women and child development",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122374363",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122286945",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Creation of a new source of drinking water"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 1200000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122286945",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122292192",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Chlorinization of drinking water source"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122292192",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122292728",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Cleaning of over-head tank"
+    },
+    "text": "Focus area: Maintenance of community system. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Maintenance of community system",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122292728",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122292894",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Extension of existing pipeline"
+    },
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122292894",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122293903",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Infrastructure and training on solid and liquid waste management"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122293903",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122294215",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Maintenance of community toilet"
+    },
+    "text": "Focus area: Sanitation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122294215",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122294466",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Maintenance of Drip irrigation system/Sprinkler/UG Pipe"
+    },
+    "text": "Focus area: Water Conservation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Water Conservation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122294466",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122294739",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Maintenance of traditional Ponds / Tanks"
+    },
+    "text": "Focus area: Land improvement. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Land improvement",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122294739",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122295095",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Maintenance of Water treatment plant"
+    },
+    "text": "Focus area: Health. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: recorded.",
+    "sector": "Health",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 10,
+    "spent": null,
+    "status": null,
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122295095",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122364568",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP- Demand for Saubhagya electricity connection"
+    },
+    "text": "Focus area: Rural electrification. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Rural electrification",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122364568",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122367582",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Creation of SHGs in GPs/ Providing support to SHGs"
+    },
+    "text": "Focus area: Poverty allevation programme. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Poverty allevation programme",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122367582",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122367903",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP Demand for PMAY"
+    },
+    "text": "Focus area: Rural housing. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Rural housing",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122367903",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122368230",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP- Demand for UJJWALA Gas connection"
+    },
+    "text": "Focus area: Fuel and fodder. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Fuel and fodder",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122368230",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
     "id": "work-road-122299059",
     "type": "work",
     "title": {
@@ -161,6 +1410,7 @@
       "en": "Construction of roads"
     },
     "text": "Focus area: Roads. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Roads",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
     "planned": 31838,
@@ -176,21 +1426,114 @@
     }
   },
   {
-    "id": "work-road-122277206",
+    "id": "work-122393780",
     "type": "work",
     "title": {
       "te": null,
-      "en": "Repairing and maintenance of roads"
+      "en": "Payment of re-occurring electricity charges of intra-village water supply systems"
     },
-    "text": "Focus area: Water Conservation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "text": "Focus area: Drinking water. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Drinking water",
     "place": "Thotlapalem Gram Panchayat, Chebrole",
     "year": "2025-26",
-    "planned": 30010,
+    "planned": 14983,
     "spent": null,
     "status": "notStarted",
     "agency": null,
     "source": {
-      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122277206",
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122393780",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122394232",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Operation & maintenance of composting shed/center"
+    },
+    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 57017,
+    "spent": 31500,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122394232",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122396150",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "VPRP: Demands for farmer welfare under State specific scheme"
+    },
+    "text": "Focus area: Agriculture. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Agriculture",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": null,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122396150",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122397834",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Establishment of Agricultural produce procurement unit under MGNREGA"
+    },
+    "text": "Focus area: Agriculture. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "sector": "Agriculture",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 1153000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122397834",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122297274",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Payment of honorarium to swachhagrahis"
+    },
+    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "sector": "Sanitation",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 14983,
+    "spent": 25270,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122297274",
       "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
       "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
       "checkedOn": "2026-12-29",

@@ -16,9 +16,17 @@ const PLAN = {
 };
 const works = allRecords.filter((r) => r.type === 'work');
 
-test('the nine plan activities are loaded with their exact figures', () => {
+test('all 67 plan activities are loaded, with the totals of the plan file', () => {
+  assert.equal(works.length, 67);
+  assert.equal(new Set(works.map((r) => r.id)).size, 67);
+  const sum = (key) => works.reduce((total, r) => total + (r[key] ?? 0), 0);
+  assert.deepEqual([sum('planned'), sum('spent'), works.filter((r) => r.spent !== null).length], [5336560, 443274, 6]);
+  assert.ok(works.every((r) => r.sector && r.text.startsWith(`Focus area: ${r.sector}.`)));
+});
+
+test('spot figures match the plan file digit by digit', () => {
   const loaded = Object.fromEntries(works.map((r) => [r.id.match(/\d+$/)[0], [r.planned, r.spent]]));
-  assert.deepEqual(loaded, PLAN);
+  for (const [code, figures] of Object.entries(PLAN)) assert.deepEqual(loaded[code], figures, code);
 });
 
 test('every work has its approval and progress status, and no sample record remains', () => {

@@ -11,7 +11,7 @@ const q = (question, language = 'en', extra) => ({ question, language, ...extra 
 
 test('a work with spending returns amounts, source and no office', async () => {
   fakeSarvam(pick(), GOOD);
-  const r = await run(q('How much was spent on our village road?'));
+  const r = await run(q('Tell me about activity 22'));
   assert.equal(r.status, 'answered');
   assert.equal(r.reply, GOOD);
   assert.deepEqual(r.amounts, { planned: 100000, spent: 90000, balance: 10000 });
@@ -25,7 +25,7 @@ test('a work with spending returns amounts, source and no office', async () => {
 
 test('LLM calls use the PRD model settings', async () => {
   const calls = fakeSarvam(pick(), GOOD);
-  await run(q('road?'));
+  await run(q('item 22?'));
   assert.equal(calls[0].url, 'https://api.sarvam.ai/v1/chat/completions');
   assert.equal(calls[0].init.headers['api-subscription-key'], 'test-key');
   assert.equal(calls[0].body.model, 'sarvam-105b');
@@ -78,21 +78,21 @@ test('asking whom to contact adds office and Telugu share text share text that s
 
 test('an invented number is retried once', async () => {
   const calls = fakeSarvam(pick(), 'You were cheated of 999 rupees.', GOOD);
-  const r = await run(q('road?'));
+  const r = await run(q('item 22?'));
   assert.equal(r.reply, GOOD);
   assert.equal(calls.length, 3);
 });
 
 test('two bad replies use the fallback sentence', async () => {
   fakeSarvam(pick(), '999 rupees', '5 lakh rupees');
-  const r = await run(q('road?'));
+  const r = await run(q('item 22?'));
   assert.equal(r.status, 'answered');
   assert.equal(r.reply, 'Maintenance of Street Lights. Planned: 1,00,000 rupees. Spent: 90,000 rupees. Balance: 10,000 rupees.');
 });
 
 test('Telugu digits are checked like English digits', async () => {
   fakeSarvam(pick(), '౯౯౯ రూపాయలు', '९०००० रुपये खर्च');
-  const r = await run(q('road?', 'hi'));
+  const r = await run(q('item 22?', 'hi'));
   assert.equal(r.reply, '९०००० रुपये खर्च');
 });
 
@@ -115,7 +115,7 @@ test('RTI answer has a source and no amounts', async () => {
 
 test('Aadhaar and OTP never reach the AI', async () => {
   const calls = fakeSarvam(pick(), GOOD);
-  await run(q('my aadhaar 1234 5678 9012 and OTP is 445566, road?', 'en', { history: [{ role: 'user', text: '123456789012' }] }));
+  await run(q('my aadhaar 1234 5678 9012 and OTP is 445566, item 22?', 'en', { history: [{ role: 'user', text: '123456789012' }] }));
   const sent = JSON.stringify(calls.map((c) => c.body));
   assert.doesNotMatch(sent, /1234 5678 9012|445566|123456789012/);
   assert.match(sent, /\[removed\]/);
@@ -147,7 +147,7 @@ test('bad input is HTTP 400', async () => {
 
 test('AI failure is HTTP 200 with status error', async () => {
   fakeSarvam(new Response('no', { status: 500 }));
-  const res = await post(ask, q('road?', 'te'));
+  const res = await post(ask, q('item 22?', 'te'));
   assert.equal(res.status, 200);
   const r = await res.json();
   assert.equal(r.status, 'error');
@@ -162,10 +162,10 @@ test('OPTIONS and responses allow any origin', async () => {
   assert.equal((await post(ask, {})).headers.get('access-control-allow-origin'), '*');
 });
 
-test('a road with no recorded spending is answered without an amounts card', async () => {
+test('a work with no recorded spending is answered without an amounts card', async () => {
   const reply = 'This is sample data. 11,53,000 rupees are planned. No spending is recorded on eGramSwaraj.';
   const calls = fakeSarvam(pick({ recordIds: ['work-road-122284576'] }), reply);
-  const r = await run(q('road?'));
+  const r = await run(q('item 46?'));
   assert.equal(r.status, 'answered');
   assert.equal(r.reply, reply);
   assert.equal(r.amounts, null);

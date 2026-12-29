@@ -2,8 +2,8 @@
 
 ## Data (29 December 2026)
 
-- The sample road record is gone. `data/records.json` holds nine activities of the Thotlapalem 2025-26 plan from eGramSwaraj, plus the three RTI documents.
-- All nine stay `isDemo: true` until Praveen confirms the figures were checked, so the page shows DEMO DATA on them and the AI may call them sample data.
+- The sample road record is gone. `data/records.json` holds all 67 activities of the Thotlapalem 2025-26 plan from eGramSwaraj, with `sector` set to the focus area, plus the three RTI documents.
+- All activities stay `isDemo: true` until Praveen confirms the figures were checked, so the page shows DEMO DATA on them and the AI may call them sample data.
 - `spent` is `null` when the site shows no voucher. The reply must say no spending is recorded, never that nothing was spent.
 - A work with `spent: null` gets no amounts card: the Android app cannot read a `null` inside `amounts`. The planned figure is in the reply text.
 - Two activities (122298067 and 122297274) show more spent than planned, so their balance is negative. The figures are shown as the plan file gives them.
@@ -19,9 +19,15 @@
 - The number check also rejects "5 lakh" style words unless the evidence has them.
 - Sarvam voice APIs take `language_code` (checked in the Sarvam docs).
 - The update script remembers pages it has read (`seen`), so they are not paid for again. It leaves `publishedOn` null.
-- `lastUpdated` is `null` until the update agent has run.
-- Watch list: the Guntur District Court's two pages. The Guntur district website (`guntur.ap.gov.in`) has a certificate that expired on 8 December 2026, and TLS checks are not switched off. Scanned PDFs give no text and are skipped.
+- `lastUpdated` is `null` until the update agent has read a page.
+- The watch list is empty: the District Court pages were removed at Praveen's request, and `guntur.ap.gov.in` has a certificate that expired on 8 December 2026 (TLS checks are not switched off). Until a page is added, no releases are read and `lastUpdated` stays `null`.
 - `updater/agent.py` (not in the PRD) mirrors `data/inbox/` into the Sarvam knowledge base. Nothing in the backend depends on it.
+
+## Sector and money answers
+
+- `lib/sectors.js` answers sector and money questions with a template and no AI call. A question about complaints, rules, contacts, politics, news or something with no record goes to the AI.
+- Roads and street lights are matched by activity name, the other topics by `sector`. A total answer needs a word like "total" or "మొత్తం".
+- The template gives one source for the whole report. `amounts` adds up the topic and is `null` when no spending is recorded; when only some works have spending, the reply says how many.
 
 ## Website
 

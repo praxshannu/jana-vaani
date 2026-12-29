@@ -1,0 +1,789 @@
+# Water Resources Department: budget volume, 2025-26
+
+- Source: https://apfinance.gov.in/...Bud@et25-26/documents/Volume-III-13.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Water Resources Department: budget volume, 2025-26, page 6
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+, WATER RESOURCES,
+SECRETARIAT
+Revenue
+2700 Major Irrigation 4,09.96 4,21.61 4,21.61 3,58.12
+- 3451 Secretariat - Economic
+Services
+1530,68.82 1438,32.62 1436,38.32 13,14.69
+Gross Revenue 1534,78.78 1442,54.23 1440,59.93 16,72.81
+- Deduct - Recoveries -7.77 .. .. ..
+Net Revenue 1534,71.01 1442,54.23 1440,59.93 16,72.81
+Capital
+6700 Loans for Major Irrigation .. .. .. 1490,71.40
+Gross Total WATER
+RESOURCES,
+SECRETARIAT
+1534,78.78 1442,54.23 1440,59.93 1507,44.21
+- Deduct - Recoveries -7.77 .. .. ..
+Net Total WATER
+RESOURCES,
+SECRETARIAT
+1534,71.01 1442,54.23 1440,59.93 1507,44.21
+COMMAND AREA
+DEVELOPMENT
+AUTHORITY
+Revenue
+2700 Major Irrigation 91,78.12 28,07.74 85,07.66 206,07.66
+2705 Command Area
+Development
+5,28.76 6,24.22 5,68.22 5,16.43
+Total Revenue 97,06.88 34,31.96 90,75.88 211,24.09
+Capital
+4700 Capital Outlay on Major
+Irrigation
+35,43.84 58,55.39 70,95.76 205,42.87
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+17161,38.86
+6,20.54
+2025-26
+2025-26
+1
+
+## Water Resources Department: budget volume, 2025-26, page 7
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Total COMMAND AREA
+DEVELOPMENT
+AUTHORITY
+132,50.72 92,87.35 161,71.64 416,66.96
+( ) WATER RESOURCES
+(ADMINISTRATION)
+Revenue
+2700 Major Irrigation 197,14.92 239,11.37 222,24.02 222,81.08
+Capital
+4700 Capital Outlay on Major
+Irrigation
+Gross Capital .. .. .. ..
+- Deduct - Recoveries -87.23 .. .. ..
+Net Capital -87.23 .. .. ..
+Gross Total WATER
+RESOURCES
+(ADMINISTRATION)
+197,14.92 239,11.37 222,24.02 222,81.08
+- Deduct - Recoveries -87.23 .. .. ..
+Net Total WATER
+RESOURCES
+(ADMINISTRATION)
+196,27.69 239,11.37 222,24.02 222,81.08
+MAJOR IRRIGATION,
+FLOOD CONTROL AND
+DRAINAGE
+Revenue
+2700 Major Irrigation 68,84.17 70,19.46 67,49.98 67,73.30
+, 2711 Flood Control and Drainage 44.84 0.10 0.10 50.00
+3056 Inland Water Transport 54.29 1,03.82 85.21 47.53
+Gross Revenue 69,83.30 71,23.38 68,35.29 68,70.83
+- Deduct - Recoveries -11.88 .. .. ..
+Net Revenue 69,71.42 71,23.38 68,35.29 68,70.83
+Capital
+4700 Capital Outlay on Major
+Irrigation
+22,22.54 40,65.58 38,78.76 23,01.17
+4701 Capital Outlay on Medium
+Irrigation
+1,00.67 7,50.10 81.10 58.40
+4705 Capital Outlay on Command
+Area Development
+85.30 14,23.72 16,69.38 14,26.30
+2
+
+## Water Resources Department: budget volume, 2025-26, page 8
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+4711 Capital Outlay on Flood
+Control Projects
+192,32.25 386,14.08 152,75.52 346,86.99
+Gross Capital 216,40.76 448,53.48 209,04.76 384,72.86
+Charged 0.37 0.10 .. 0.10
+Voted 216,40.39 448,53.38 209,04.76 384,72.76
+- Deduct - Recoveries -10.51 .. .. ..
+Net Capital 216,30.25 448,53.48 209,04.76 384,72.86
+Charged 0.37 0.10 .. 0.10
+Voted 216,29.88 448,53.38 209,04.76 384,72.76
+Gross Total MAJOR
+IRRIGATION, FLOOD
+CONTROL AND DRAINAGE
+286,24.06 519,76.86 277,40.05 453,43.69
+Charged 0.37 0.10 .. 0.10
+Voted 286,23.69 519,76.76 277,40.05 453,43.59
+- Deduct - Recoveries -22.39 .. .. ..
+Net Total MAJOR
+IRRIGATION, FLOOD
+CONTROL AND DRAINAGE
+286,01.67 519,76.86 277,40.05 453,43.69
+Charged 0.37 0.10 .. 0.10
+Voted 286,01.30 519,76.76 277,40.05 453,43.59
+z. . . N.T.R TELUGU GANGA
+PROJECT
+Capital
+4700 Capital Outlay on Major
+Irrigation
+661,40.16 880,54.68 397,76.59 833,28.63
+4701 Capital Outlay on Medium
+Irrigation
+13,24.08 7,00.01 8,69.46 7,01.00
+Gross Capital 674,64.24 887,54.69 406,46.05 840,29.63
+Charged 55,63.68 8,30.40 8,47.08 2,16.50
+Voted 619,00.56 879,24.29 397,98.97 838,13.13
+- Deduct - Recoveries -0.48 .. .. ..
+Net Capital 674,63.76 887,54.69 406,46.05 840,29.63
+Charged 55,63.68 8,30.40 8,47.08 2,16.50
+Voted 619,00.08 879,24.29 397,98.97 838,13.13
+3
+
+## Water Resources Department: budget volume, 2025-26, page 9
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+z. . .
+Gross Total N.T.R TELUGU
+GANGA PROJECT
+674,64.24 887,54.69 406,46.05 840,29.63
+Charged 55,63.68 8,30.40 8,47.08 2,16.50
+Voted 619,00.56 879,24.29 397,98.97 838,13.13
+- Deduct - Recoveries -0.48 .. .. ..
+z. . .
+Net Total N.T.R TELUGU
+GANGA PROJECT
+674,63.76 887,54.69 406,46.05 840,29.63
+Charged 55,63.68 8,30.40 8,47.08 2,16.50
+Voted 619,00.08 879,24.29 397,98.97 838,13.13
+TUNGABHADRA BOARD
+Revenue
+2700 Major Irrigation 32,57.93 93,82.34 51,96.97 58,84.86
+Gross Revenue 32,57.93 93,82.34 51,96.97 58,84.86
+- Deduct - Recoveries -3,21.16 -40,82.97 -35,80.02 -25,53.39
+Net Revenue 29,36.77 52,99.37 16,16.95 33,31.47
+Capital
+4700 Capital Outlay on Major
+Irrigation
+92,81.74 0.20 315,30.00 285,00.10
+Gross Total
+TUNGABHADRA BOARD
+125,39.67 93,82.54 367,26.97 343,84.96
+- Deduct - Recoveries -3,21.16 -40,82.97 -35,80.02 -25,53.39
+Net Total TUNGABHADRA
+BOARD
+122,18.51 52,99.57 331,46.95 318,31.57
+z z CENTRAL DESIGN
+ORGANISATION
+Revenue
+2700 Major Irrigation 16,01.17 18,89.75 17,63.05 18,65.46
+z
+z
+Total CENTRAL DESIGN
+ORGANISATION
+16,01.17 18,89.75 17,63.05 18,65.46
+INTER STATE WATER
+RESOURCES
+Revenue
+2700 Major Irrigation 7,69.74 7,50.51 7,73.52 7,77.86
+Total INTER STATE
+WATER RESOURCES
+7,69.74 7,50.51 7,73.52 7,77.86
+4
+
+## Water Resources Department: budget volume, 2025-26, page 10
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+COMMISSIONERATE OF
+TENDERS
+Revenue
+2700 Major Irrigation 2,19.52 2,36.22 2,18.55 2,53.78
+Total COMMISSIONERATE
+OF TENDERS
+2,19.52 2,36.22 2,18.55 2,53.78
+, IRRIGATION PROJECTS,
+KADAPA
+Revenue
+2700 Major Irrigation 16.66 18.20 4,53.00 5,54.00
+Capital
+4700 Capital Outlay on Major
+Irrigation
+2383,86.55 2874,65.17 517,75.09 781,90.27
+4701 Capital Outlay on Medium
+Irrigation
+.. 14,28.01 12,49.46 25,10.00
+Total Capital 2383,86.55 2888,93.18 530,24.55 807,00.27
+Charged .. 0.01 .. 0.10
+Voted 2383,86.55 2888,93.17 530,24.55 807,00.17
+Gross Total IRRIGATION
+PROJECTS, KADAPA
+2384,03.21 2889,11.38 534,77.55 812,54.27
+Charged .. 0.01 .. 0.10
+Voted 2384,03.21 2889,11.37 534,77.55 812,54.17
+HYDROLOGY
+DEPARTMENT
+Revenue
+2700 Major Irrigation 18,78.87 21,30.87 20,14.82 19,91.50
+Total HYDROLOGY
+DEPARTMENT
+18,78.87 21,30.87 20,14.82 19,91.50
+z, KRISHNA BASIN,
+COMMISSIONER
+Revenue
+2700 Major Irrigation 27.76 32.20 29.67 32.20
+z, Total KRISHNA BASIN,
+COMMISSIONER
+27.76 32.20 29.67 32.20
+IRRIGATION PROJECTS,
+NORTH COASTAL
+DISTRICTS
+Revenue
+5
+
+## Water Resources Department: budget volume, 2025-26, page 11
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+2700 Major Irrigation 3,15.03 6,47.52 5,35.75 6,01.29
+Capital
+4700 Capital Outlay on Major
+Irrigation
+165,45.72 156,78.58 111,51.35 297,78.53
+4701 Capital Outlay on Medium
+Irrigation
+26,83.15 70,83.98 58,62.07 166,57.83
+Total Capital 192,28.87 227,62.56 170,13.42 464,36.36
+Charged .. 0.03 .. ..
+Voted 192,28.87 227,62.53 170,13.42 464,36.36
+Gross Total IRRIGATION
+PROJECTS, NORTH
+COASTAL DISTRICTS
+195,43.90 234,10.08 175,49.17 470,37.65
+Charged .. 0.03 .. ..
+Voted 195,43.90 234,10.05 175,49.17 470,37.65
+IRRIGATION PROJECTS,
+ONGOLE
+Revenue
+2700 Major Irrigation 108,98.85 137,67.84 124,56.48 138,11.24
+2701 Medium Irrigation 7.14 0.01 2.56 2.55
+Total Revenue 109,05.99 137,67.85 124,59.04 138,13.79
+Charged .. 0.20 .. 0.04
+Voted 109,05.99 137,67.65 124,59.04 138,13.75
+Capital
+4700 Capital Outlay on Major
+Irrigation
+60,62.64 439,94.56 352,17.71 368,02.95
+4701 Capital Outlay on Medium
+Irrigation
+85.55 1,20.04 1,34.17 1,00.10
+4711 Capital Outlay on Flood
+Control Projects
+46,85.36 3,00.00 .. ..
+Total Capital 108,33.55 444,14.60 353,51.88 369,03.05
+Gross Total IRRIGATION
+PROJECTS, ONGOLE
+217,39.54 581,82.45 478,10.92 507,16.84
+Charged .. 0.20 .. 0.04
+Voted 217,39.54 581,82.25 478,10.92 507,16.80
+IRRIGATION PROJECTS,
+ANANTAPUR
+6
+
+## Water Resources Department: budget volume, 2025-26, page 12
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Revenue
+2700 Major Irrigation 15.51 1.00 3.00 25.00
+Capital
+4700 Capital Outlay on Major
+Irrigation
+486,38.01 2014,23.45 1766,28.35 3446,79.15
+4701 Capital Outlay on Medium
+Irrigation
+.. 0.30 0.70 0.70
+Gross Capital 486,38.01 2014,23.75 1766,29.05 3446,79.85
+Charged .. 0.50 73.70 53.80
+Voted 486,38.01 2014,23.25 1765,55.35 3446,26.05
+- Deduct - Recoveries -0.87 .. .. ..
+Net Capital 486,37.14 2014,23.75 1766,29.05 3446,79.85
+Charged .. 0.50 73.70 53.80
+Voted 486,37.14 2014,23.25 1765,55.35 3446,26.05
+Gross Total IRRIGATION
+PROJECTS, ANANTAPUR
+486,53.52 2014,24.75 1766,32.05 3447,04.85
+Charged .. 0.50 73.70 53.80
+Voted 486,53.52 2014,24.25 1765,58.35 3446,51.05
+- Deduct - Recoveries -0.87 .. .. ..
+Net Total IRRIGATION
+PROJECTS, ANANTAPUR
+486,52.65 2014,24.75 1766,32.05 3447,04.85
+Charged .. 0.50 73.70 53.80
+Voted 486,52.65 2014,24.25 1765,58.35 3446,51.05
+POLAVARAM PROJECT
+Revenue
+2700 Major Irrigation 43.72 3,20.00 8,73.31 7,00.00
+Capital
+4700 Capital Outlay on Major
+Irrigation
+437,49.74 5444,41.54 3517,07.22 6687,54.23
+4701 Capital Outlay on Medium
+Irrigation
+1,61.82 1,00.90 2,25.30 10,65.76
+Gross Capital 439,11.56 5445,42.44 3519,32.52 6698,19.99
+- Deduct - Recoveries -1,18.59 .. .. ..
+7
+
+## Water Resources Department: budget volume, 2025-26, page 13
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Net Capital 437,92.97 5445,42.44 3519,32.52 6698,19.99
+Gross Total POLAVARAM
+PROJECT
+439,55.28 5448,62.44 3528,05.83 6705,19.99
+- Deduct - Recoveries -1,18.59 .. .. ..
+Net Total POLAVARAM
+PROJECT
+438,36.69 5448,62.44 3528,05.83 6705,19.99
+IRRIGATION PROJECTS,
+KURNOOL
+Revenue
+2700 Major Irrigation 5,52.53 6,29.09 5,90.27 10,24.25
+2801 Power 21,27.61 26,30.82 22,09.28 21,22.60
+Gross Revenue 26,80.14 32,59.91 27,99.55 31,46.85
+- Deduct - Recoveries -0.02 .. .. ..
+Net Revenue 26,80.12 32,59.91 27,99.55 31,46.85
+Capital
+4700 Capital Outlay on Major
+Irrigation
+393,50.57 515,30.64 231,04.25 399,24.43
+4701 Capital Outlay on Medium
+Irrigation
+24,60.15 11,79.96 2,30.43 11,97.88
+4801 Capital Outlay on Power
+Projects
+83.91 2,23.78 13.54 3,65.79
+Total Capital 418,94.63 529,34.38 233,48.22 414,88.10
+Charged 93.55 1,72.40 .. 3,50.00
+Voted 418,01.08 527,61.98 233,48.22 411,38.10
+Gross Total IRRIGATION
+PROJECTS, KURNOOL
+445,74.77 561,94.29 261,47.77 446,34.95
+Charged 93.55 1,72.40 .. 3,50.00
+Voted 444,81.22 560,21.89 261,47.77 442,84.95
+- Deduct - Recoveries -0.02 .. .. ..
+Net Total IRRIGATION
+PROJECTS, KURNOOL
+445,74.75 561,94.29 261,47.77 446,34.95
+Charged 93.55 1,72.40 .. 3,50.00
+Voted 444,81.20 560,21.89 261,47.77 442,84.95
+RESETTLEMENT AND
+REHABILITATION
+COMMISSIONERATE
+8
+
+## Water Resources Department: budget volume, 2025-26, page 14
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Revenue
+2700 Major Irrigation 1,86.65 2,04.24 1,71.90 1,80.93
+Total RESETTLEMENT AND
+REHABILITATION
+COMMISSIONERATE
+1,86.65 2,04.24 1,71.90 1,80.93
+QUALITY CONTROL WING
+FOR ANDHRA REGION
+Revenue
+2700 Major Irrigation 25,67.49 29,26.49 27,51.77 31,05.26
+Total QUALITY CONTROL
+WING FOR ANDHRA
+REGION
+25,67.49 29,26.49 27,51.77 31,05.26
+QUALITY CONTROL WING
+FOR RAYALASEEMA
+REGION
+Revenue
+2700 Major Irrigation 43.71 34.54 15.99 22.09
+Total QUALITY CONTROL
+WING FOR RAYALASEEMA
+REGION
+43.71 34.54 15.99 22.09
+GODAVARI DELTA
+SYSTEM,
+DOWLAISWARAM
+Revenue
+2700 Major Irrigation 39.82 33.50 33.06 36.54
+Capital
+4700 Capital Outlay on Major
+Irrigation
+6,01.81 54,19.59 77,35.69 202,83.75
+4701 Capital Outlay on Medium
+Irrigation
+46.56 5,00.00 2,50.00 7,61.72
+Total Capital 6,48.37 59,19.59 79,85.69 210,45.47
+Charged 61.39 50.00 .. ..
+Voted 5,86.98 58,69.59 79,85.69 210,45.47
+Gross Total GODAVARI
+DELTA SYSTEM,
+DOWLAISWARAM
+6,88.19 59,53.09 80,18.75 210,82.01
+Charged 61.39 50.00 .. ..
+Voted 6,26.80 59,03.09 80,18.75 210,82.01
+9
+
+## Water Resources Department: budget volume, 2025-26, page 15
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+, KRISHNA DELTA SYSTEM,
+VIJAYAWADA
+Revenue
+2700 Major Irrigation 16,05.00 21,32.34 21,32.34 17,74.00
+Capital
+4700 Capital Outlay on Major
+Irrigation
+132,63.37 355,75.88 188,49.65 683,55.23
+4701 Capital Outlay on Medium
+Irrigation
+.. 0.10 .. ..
+Total Capital 132,63.37 355,75.98 188,49.65 683,55.23
+Total KRISHNA DELTA
+SYSTEM, VIJAYAWADA
+148,68.37 377,08.32 209,81.99 701,29.23
+Gross Revenue DEMAND
+XXXIII
+2160,58.59 2164,88.42 2144,20.41 867,14.22
+Charged .. 0.20 .. 0.04
+Voted 2160,58.59 2164,88.22 2144,20.41 867,14.18
+- Deduct - Recoveries -3,40.83 -40,82.97 -35,80.02 -25,53.39
+Net Revenue DEMAND
+XXXIII
+2157,17.76 2124,05.45 2108,40.39 841,60.83
+Charged .. 0.20 .. 0.04
+Voted 2157,17.76 2124,05.25 2108,40.39 841,60.79
+Gross Capital DEMAND
+XXXIII
+5187,35.49 13359,30.24 7843,11.55 16300,45.18
+Charged 57,18.99 10,53.44 9,20.78 6,20.50
+Voted 5130,16.50 13348,76.80 7833,90.77 16294,24.68
+- Deduct - Recoveries -2,17.68 .. .. ..
+Net Capital DEMAND XXXIII 5185,17.81 13359,30.24 7843,11.55 16300,45.18
+Charged 57,18.99 10,53.44 9,20.78 6,20.50
+Voted 5127,98.82 13348,76.80 7833,90.77 16294,24.68
+Gross Total DEMAND XXXIII 7347,94.08 15524,18.66 9987,31.96 17167,59.40
+Charged 57,18.99 10,53.64 9,20.78 6,20.54
+Voted 7290,75.09 15513,65.02 9978,11.18 17161,38.86
+- Deduct - Recoveries -5,58.51 -40,82.97 -35,80.02 -25,53.39
+Net Total DEMAND XXXIII 7342,35.57 15483,35.69 9951,51.94 17142,06.01
+10
+
+## Water Resources Department: budget volume, 2025-26, page 16
+
+XXXIII DEMAND
+MAJOR AND MEDIUM IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Charged 57,18.99 10,53.64 9,20.78 6,20.54
+Voted 7285,16.58 15472,82.05 9942,31.16 17135,85.47
+11
+
+## Water Resources Department: budget volume, 2025-26, page 196
+
+XXXIV DEMAND
+MINOR IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+COMMAND AREA
+DEVELOPMENT
+AUTHORITY
+Capital
+4702 Capital Outlay on Minor
+Irrigation
+71,22.37 93,25.41 76,08.35 143,07.55
+Gross Capital 71,22.37 93,25.41 76,08.35 143,07.55
+- Deduct - Recoveries -4.74 .. .. ..
+Net Capital 71,17.63 93,25.41 76,08.35 143,07.55
+Gross Total COMMAND
+AREA DEVELOPMENT
+AUTHORITY
+71,22.37 93,25.41 76,08.35 143,07.55
+- Deduct - Recoveries -4.74 .. .. ..
+Net Total COMMAND AREA
+DEVELOPMENT
+AUTHORITY
+71,17.63 93,25.41 76,08.35 143,07.55
+GROUND WATER
+DEPARTMENT
+Revenue
+2702 Minor Irrigation 37,24.55 46,84.73 38,66.31 39,93.96
+Gross Revenue 37,24.55 46,84.73 38,66.31 39,93.96
+- Deduct - Recoveries -0.52 .. .. ..
+Net Revenue 37,24.03 46,84.73 38,66.31 39,93.96
+Gross Total GROUND
+WATER DEPARTMENT
+37,24.55 46,84.73 38,66.31 39,93.96
+- Deduct - Recoveries -0.52 .. .. ..
+Net Total GROUND
+WATER DEPARTMENT
+37,24.03 46,84.73 38,66.31 39,93.96
+MINOR IRRIGATION
+DEPARTMENT
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+877,60.13
+0.20
+2025-26
+2025-26
+191
+
+## Water Resources Department: budget volume, 2025-26, page 197
+
+XXXIV DEMAND
+MINOR IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Revenue
+2702 Minor Irrigation 63,60.60 63,23.48 66,26.14 68,12.52
+Gross Revenue 63,60.60 63,23.48 66,26.14 68,12.52
+- Deduct - Recoveries -0.61 .. .. ..
+Net Revenue 63,59.99 63,23.48 66,26.14 68,12.52
+Capital
+4702 Capital Outlay on Minor
+Irrigation
+841,35.50 1018,64.18 666,04.35 626,46.30
+6702 Loans for Minor Irrigation 15,00.00 .. .. ..
+Total Capital 856,35.50 1018,64.18 666,04.35 626,46.30
+Charged .. 0.20 0.20 0.20
+Voted 856,35.50 1018,63.98 666,04.15 626,46.10
+Gross Total MINOR
+IRRIGATION
+DEPARTMENT
+919,96.10 1081,87.66 732,30.49 694,58.82
+Charged .. 0.20 0.20 0.20
+Voted 919,96.10 1081,87.46 732,30.29 694,58.62
+- Deduct - Recoveries -0.61 .. .. ..
+Net Total MINOR
+IRRIGATION
+DEPARTMENT
+919,95.49 1081,87.66 732,30.49 694,58.82
+Charged .. 0.20 0.20 0.20
+Voted 919,95.49 1081,87.46 732,30.29 694,58.62
+Gross Revenue DEMAND
+XXXIV
+100,85.15 110,08.21 104,92.45 108,06.48
+- Deduct - Recoveries -1.13 .. .. ..
+Net Revenue DEMAND
+XXXIV
+100,84.02 110,08.21 104,92.45 108,06.48
+Gross Capital DEMAND
+XXXIV
+927,57.87 1111,89.59 742,12.70 769,53.85
+Charged .. 0.20 0.20 0.20
+Voted 927,57.87 1111,89.39 742,12.50 769,53.65
+- Deduct - Recoveries -4.74 .. .. ..
+Net Capital DEMAND XXXIV 927,53.13 1111,89.59 742,12.70 769,53.85
+192
+
+## Water Resources Department: budget volume, 2025-26, page 198
+
+XXXIV DEMAND
+MINOR IRRIGATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Charged .. 0.20 0.20 0.20
+Voted 927,53.13 1111,89.39 742,12.50 769,53.65
+Gross Total DEMAND XXXIV 1028,43.02 1221,97.80 847,05.15 877,60.33
+Charged .. 0.20 0.20 0.20
+Voted 1028,43.02 1221,97.60 847,04.95 877,60.13
+- Deduct - Recoveries -5.87 .. .. ..
+Net Total DEMAND XXXIV 1028,37.15 1221,97.80 847,05.15 877,60.33
+Charged .. 0.20 0.20 0.20
+Voted 1028,37.15 1221,97.60 847,04.95 877,60.13
+193

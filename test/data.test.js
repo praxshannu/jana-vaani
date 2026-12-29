@@ -37,3 +37,14 @@ test('every fixed sentence exists in every language', () => {
     for (const language of Object.keys(C.LANGUAGES)) assert.ok(byLanguage[language], `${name}.${language}`);
   }
 });
+
+test('half translated wording, an unknown department or a scheme with no quote is named', () => {
+  const data = readData();
+  const problems = checkData({
+    ...data,
+    terms: [{ id: 't', name: { en: 'x', te: 'x', hi: 'x' }, meaning: { en: 'x', te: 'x' } }],
+    lines: [...data.lines, { id: 'zoo', department: 'ZZZ', lines: [], name: { en: 'z', te: 'z', hi: 'z' } }],
+    needs: [{ id: 'n', name: { en: 'x', te: 'x', hi: 'x' }, schemes: [{ name: 'S', department: 'PRR', doc: 'd', about: { en: 'x', te: 'x', hi: 'x' } }] }],
+  }).join('\n');
+  for (const said of ['terms.json: t meaning hi is missing', 'zoo names ZZZ', 'zoo has no budget line', 'S needs a document and a quote']) assert.ok(problems.includes(said), said);
+});

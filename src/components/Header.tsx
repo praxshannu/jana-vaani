@@ -1,10 +1,10 @@
 // The title, the language switch and the page tabs (PRD section 9 keeps title then language).
-import { BookOpen, Compass, MessageCircle } from 'lucide-react';
+import { BookOpen, Compass, FileText, MessageCircle } from 'lucide-react';
 import type { Copy } from '../lib/copy';
 import { AppLanguage, LANGUAGES } from '../lib/janaVaani';
 import { TAB_IDS, Tab } from '../lib/tabs';
 
-const ICONS = { ask: MessageCircle, explore: Compass, how: BookOpen };
+const ICONS = { ask: MessageCircle, reports: FileText, explore: Compass, how: BookOpen };
 
 interface Props {
   language: AppLanguage;
@@ -37,7 +37,7 @@ export default function Header({ language, copy, tab, onLanguage, onTab }: Props
         </div>
       </header>
 
-      <nav className="grid shrink-0 grid-cols-3 border-b border-line bg-white lg:flex lg:px-6" aria-label="Pages">
+      <nav className="grid shrink-0 grid-cols-4 border-b border-line bg-white lg:flex lg:px-6" aria-label="Pages">
         {TAB_IDS.map((id) => {
           const Icon = ICONS[id];
           return (
@@ -46,9 +46,9 @@ export default function Header({ language, copy, tab, onLanguage, onTab }: Props
               type="button"
               aria-current={tab === id ? 'page' : undefined}
               onClick={() => onTab(id)}
-              className={`flex min-h-12 items-center justify-center gap-1.5 border-b-4 px-2 leading-tight lg:px-5 ${
+              className={`flex min-h-12 items-center justify-center gap-1.5 border-b-4 px-1 leading-tight lg:px-5 ${
                 tab === id ? 'border-brand font-bold text-brand' : 'border-transparent text-muted'
-              } ${id === 'ask' ? 'lg:hidden' : ''} ${id === 'how' && tab === 'ask' ? 'lg:border-brand lg:font-bold lg:text-brand' : ''}`}
+              } ${id === 'ask' ? 'lg:hidden' : ''} ${id === 'reports' && tab === 'ask' ? 'lg:border-brand lg:font-bold lg:text-brand' : ''}`}
             >
               <Icon size={20} className="shrink-0 max-sm:hidden" aria-hidden />
               {copy.tabs[id]}

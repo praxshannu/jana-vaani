@@ -1,16 +1,17 @@
 import { useEffect, useState } from 'react';
-import { Tab, tabFromHash } from '../lib/tabs';
+import { Tab, detailFromHash, hashFor, tabFromHash } from '../lib/tabs';
 
 export function useTab() {
-  const [tab, setTab] = useState<Tab>(() => tabFromHash(window.location.hash));
+  const [hash, setHash] = useState(() => window.location.hash);
   useEffect(() => {
-    const read = () => setTab(tabFromHash(window.location.hash));
+    const read = () => setHash(window.location.hash);
     window.addEventListener('hashchange', read);
     return () => window.removeEventListener('hashchange', read);
   }, []);
-  const open = (next: Tab) => {
-    setTab(next);
-    if (tabFromHash(window.location.hash) !== next) window.location.hash = next;
+  const open = (next: Tab, detail: string | null = null) => {
+    const to = `#${hashFor(next, detail)}`;
+    setHash(to);
+    if (window.location.hash !== to) window.location.hash = to;
   };
-  return [tab, open] as const;
+  return [tabFromHash(hash), open, detailFromHash(hash)] as const;
 }

@@ -1,0 +1,443 @@
+# Education Department: budget volume, 2026-27
+
+- Source: https://apfinance.gov.in/...Bud@et26-27/documents/Volume-III-7.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Education Department: budget volume, 2026-27, page 4
+
+XII DEMAND
+SCHOOL EDUCATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+SUMMARY
+SECONDARY EDUCATION
+SECRETARIAT
+Revenue
+- 2251 Secretariat - Social Services 6,77.26 7,46.01 8,72.29 8,37.05
+Gross Revenue 6,77.26 7,46.01 8,72.29 8,37.05
+- Deduct - Recoveries -1.46 .. .. ..
+Net Revenue 6,75.80 7,46.01 8,72.29 8,37.05
+Gross Total SECONDARY
+EDUCATION
+SECRETARIAT
+6,77.26 7,46.01 8,72.29 8,37.05
+- Deduct - Recoveries -1.46 .. .. ..
+Net Total SECONDARY
+EDUCATION
+SECRETARIAT
+6,75.80 7,46.01 8,72.29 8,37.05
+SCHOOL EDUCATION
+DEPARTMENT
+Revenue
+2202 General Education 24650,06.93 28388,23.08 27295,36.71 28821,44.32
+2204 Sports and Youth Services 6,22.97 11,25.80 1,10.33 6,74.49
+Gross Revenue 24656,29.90 28399,48.88 27296,47.04 28828,18.81
+- Deduct - Recoveries -10,60.77 .. .. ..
+Net Revenue 24645,69.13 28399,48.88 27296,47.04 28828,18.81
+Capital
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+966,87.01 2372,34.20 1740,83.43 2341,45.33
+6202 Loans for Education, Sports,
+Art and Culture
+.. .. 20,00.00 0.01
+Gross Capital 966,87.01 2372,34.20 1760,83.43 2341,45.34
+- Deduct - Recoveries -1,39.30 .. .. ..
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 32308,31.54
+2026-27
+2026-27
+1
+
+## Education Department: budget volume, 2026-27, page 5
+
+XII DEMAND
+SCHOOL EDUCATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+Net Capital 965,47.71 2372,34.20 1760,83.43 2341,45.34
+Gross Total SCHOOL
+EDUCATION DEPARTMENT
+25623,16.91 30771,83.08 29057,30.47 31169,64.15
+- Deduct - Recoveries -12,00.07 .. .. ..
+Net Total SCHOOL
+EDUCATION DEPARTMENT
+25611,16.84 30771,83.08 29057,30.47 31169,64.15
+f GOVERNMENT
+EXAMINATIONS
+DEPARTMENT
+Revenue
+2202 General Education 47,73.66 69,64.64 88,24.72 69,41.45
+f Total GOVERNMENT
+EXAMINATIONS
+DEPARTMENT
+47,73.66 69,64.64 88,24.72 69,41.45
+PUBLIC LIBRARIES
+DEPARTMENT
+Revenue
+2202 General Education .. 10.73 0.07 10.74
+2205 Art and Culture 46,92.11 52,40.23 51,61.21 51,67.68
+Total Revenue 46,92.11 52,50.96 51,61.28 51,78.42
+Capital
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+.. 1,00.00 .. 1,00.00
+Total PUBLIC LIBRARIES
+DEPARTMENT
+46,92.11 53,50.96 51,61.28 52,78.42
+GOVERNMENT TEXTBOOK
+PRESS
+Revenue
+2202 General Education 8,52.07 9,39.59 9,13.05 9,51.35
+Total GOVERNMENT
+TEXTBOOK PRESS
+8,52.07 9,39.59 9,13.05 9,51.35
+INTERMEDIATE
+EDUCATION DEPARTMENT
+Revenue
+2202 General Education 878,28.01 890,29.06 960,00.96 996,23.54
+2204 Sports and Youth Services .. .. .. ..
+Gross Revenue 878,28.01 890,29.06 960,00.96 996,23.54
+2
+
+## Education Department: budget volume, 2026-27, page 6
+
+XII DEMAND
+SCHOOL EDUCATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+- Deduct - Recoveries -27.60 .. .. ..
+Net Revenue 878,00.41 890,29.06 960,00.96 996,23.54
+Capital
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+1,23.23 3,52.60 11.00 2,35.58
+Gross Total
+INTERMEDIATE
+EDUCATION DEPARTMENT
+879,51.24 893,81.66 960,11.96 998,59.12
+- Deduct - Recoveries -27.60 .. .. ..
+Net Total INTERMEDIATE
+EDUCATION DEPARTMENT
+879,23.64 893,81.66 960,11.96 998,59.12
+Gross Revenue DEMAND
+XII
+25644,53.01 29428,79.14 28414,19.34 29963,50.62
+- Deduct - Recoveries -10,89.83 .. .. ..
+Net Revenue DEMAND XII 25633,63.18 29428,79.14 28414,19.34 29963,50.62
+Gross Capital DEMAND XII 968,10.24 2376,86.80 1760,94.43 2344,80.92
+- Deduct - Recoveries -1,39.30 .. .. ..
+Net Capital DEMAND XII 966,70.94 2376,86.80 1760,94.43 2344,80.92
+Gross Total DEMAND XII 26612,63.25 31805,65.94 30175,13.77 32308,31.54
+- Deduct - Recoveries -12,29.13 .. .. ..
+Net Total DEMAND XII 26600,34.12 31805,65.94 30175,13.77 32308,31.54
+3
+
+## Education Department: budget volume, 2026-27, page 86
+
+XIII DEMAND
+HIGHER EDUCATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+SUMMARY
+, HIGHER EDUCATION,
+SECRETARIAT
+Revenue
+2202 General Education 1066,89.56 1006,40.52 1046,46.80 1004,81.17
+2203 Technical Education 226,25.73 222,70.89 240,04.61 234,90.21
+- 2251 Secretariat - Social Services 4,34.16 4,64.55 3,41.33 3,21.54
+Gross Revenue 1297,49.45 1233,75.96 1289,92.74 1242,92.92
+- Deduct - Recoveries -9,01.02 .. .. ..
+Net Revenue 1288,48.43 1233,75.96 1289,92.74 1242,92.92
+Capital
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+30,12.79 36,52.00 12,68.97 8,50.00
+6202 Loans for Education, Sports,
+Art and Culture
+.. .. 5,20.00 ..
+Total Capital 30,12.79 36,52.00 17,88.97 8,50.00
+Gross Total HIGHER
+EDUCATION,
+SECRETARIAT
+1327,62.24 1270,27.96 1307,81.71 1251,42.92
+- Deduct - Recoveries -9,01.02 .. .. ..
+Net Total HIGHER
+EDUCATION,
+SECRETARIAT
+1318,61.22 1270,27.96 1307,81.71 1251,42.92
+COLLEGIATE EDUCATION
+DEPARTMENT
+Revenue
+2202 General Education 972,93.20 913,71.13 960,46.70 968,56.32
+2204 Sports and Youth Services 4,94.88 60.84 6,12.89 4,42.40
+Total Revenue 977,88.08 914,31.97 966,59.59 972,98.72
+Capital
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 2566,80.74
+2026-27
+2026-27
+83
+
+## Education Department: budget volume, 2026-27, page 87
+
+XIII DEMAND
+HIGHER EDUCATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+7,10.74 313,89.96 56,96.59 275,75.20
+Gross Capital 7,10.74 313,89.96 56,96.59 275,75.20
+- Deduct - Recoveries -2,31.49 .. .. ..
+Net Capital 4,79.25 313,89.96 56,96.59 275,75.20
+Gross Total COLLEGIATE
+EDUCATION DEPARTMENT
+984,98.82 1228,21.93 1023,56.18 1248,73.92
+- Deduct - Recoveries -2,31.49 .. .. ..
+Net Total COLLEGIATE
+EDUCATION DEPARTMENT
+982,67.33 1228,21.93 1023,56.18 1248,73.92
+STATE ARCHIVES
+Revenue
+2205 Art and Culture 4,13.04 4,95.11 4,48.52 5,22.53
+3454 Census Surveys and
+Statistics
+1,27.81 1,26.74 1,28.92 2,05.00
+Total Revenue 5,40.85 6,21.85 5,77.44 7,27.53
+Total STATE ARCHIVES 5,40.85 6,21.85 5,77.44 7,27.53
+ORIENTAL MANUSCRIPTS
+DEPARTMENT
+Revenue
+2205 Art and Culture 39.54 1,30.22 1,04.59 1,01.12
+Total ORIENTAL
+MANUSCRIPTS
+DEPARTMENT
+39.54 1,30.22 1,04.59 1,01.12
+q (N.C.C)
+NATIONAL CADET CORPS
+(N.C.C) DEPARTMENT
+Revenue
+2204 Sports and Youth Services 46,97.56 58,75.97 48,52.23 58,35.24
+Capital
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+14.66 .. .. 0.01
+q (N.C.C)
+Total NATIONAL CADET
+CORPS (N.C.C)
+DEPARTMENT
+47,12.22 58,75.97 48,52.23 58,35.25
+Gross Revenue DEMAND
+XIII
+2328,15.48 2214,35.97 2311,86.59 2282,55.53
+- Deduct - Recoveries -9,01.02 .. .. ..
+84
+
+## Education Department: budget volume, 2026-27, page 88
+
+XIII DEMAND
+HIGHER EDUCATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+Net Revenue DEMAND XIII 2319,14.46 2214,35.97 2311,86.59 2282,55.53
+Gross Capital DEMAND XIII 37,38.19 350,41.96 74,85.56 284,25.21
+- Deduct - Recoveries -2,31.49 .. .. ..
+Net Capital DEMAND XIII 35,06.70 350,41.96 74,85.56 284,25.21
+Gross Total DEMAND XIII 2365,53.67 2564,77.93 2386,72.15 2566,80.74
+- Deduct - Recoveries -11,32.51 .. .. ..
+Net Total DEMAND XIII 2354,21.16 2564,77.93 2386,72.15 2566,80.74
+85
+
+## Education Department: budget volume, 2026-27, page 136
+
+XIV DEMAND
+SKILL DEVELOPMENT AND TRAINING
+f
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+SUMMARY
+f ,
+DEPARTMENT OF SKILLS
+DEVELOPMENT AND
+TRAINING, SECRETARIAT
+Revenue
+2202 General Education 28,29.98 105,00.00 56,33.93 59,00.00
+- 2251 Secretariat - Social Services 1,56.34 1,86.91 1,50.22 1,66.61
+2515 Other Rural Development
+Programmes
+73,23.88 355,81.80 81,27.51 50,64.33
+Gross Revenue 103,10.20 462,68.71 139,11.66 111,30.94
+- Deduct - Recoveries -1,81.30 .. .. ..
+Net Revenue 101,28.90 462,68.71 139,11.66 111,30.94
+f ,
+Gross Total DEPARTMENT
+OF SKILLS DEVELOPMENT
+AND TRAINING,
+SECRETARIAT
+103,10.20 462,68.71 139,11.66 111,30.94
+- Deduct - Recoveries -1,81.30 .. .. ..
+f ,
+Net Total DEPARTMENT
+OF SKILLS DEVELOPMENT
+AND TRAINING,
+SECRETARIAT
+101,28.90 462,68.71 139,11.66 111,30.94
+f
+EMPLOYMENT AND
+TRAINING DEPARTMENT
+Revenue
+2230 Labour, Employment and
+Skill Development
+172,03.88 173,82.55 156,41.32 535,78.76
+Gross Revenue 172,03.88 173,82.55 156,41.32 535,78.76
+- Deduct - Recoveries -4.36 .. .. ..
+Net Revenue 171,99.52 173,82.55 156,41.32 535,78.76
+Capital
+4250 Capital Outlay on other
+Social Services
+8,22.25 16,70.67 5,65.00 14,23.60
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 1231,91.08
+2026-27
+2026-27
+133
+
+## Education Department: budget volume, 2026-27, page 137
+
+XIV DEMAND
+SKILL DEVELOPMENT AND TRAINING
+f
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+f
+Gross Total EMPLOYMENT
+AND TRAINING
+DEPARTMENT
+180,26.13 190,53.22 162,06.32 550,02.36
+- Deduct - Recoveries -4.36 .. .. ..
+f
+Net Total EMPLOYMENT
+AND TRAINING
+DEPARTMENT
+180,21.77 190,53.22 162,06.32 550,02.36
+TECHNICAL EDUCATION
+DEPARTMENT
+Revenue
+2203 Technical Education 533,13.25 547,72.22 544,58.76 543,57.76
+Gross Revenue 533,13.25 547,72.22 544,58.76 543,57.76
+- Deduct - Recoveries -24,60.67 .. .. ..
+Net Revenue 508,52.58 547,72.22 544,58.76 543,57.76
+Capital
+4202 Capital Outlay on Education,
+Sports, Art and Culture
+41,98.74 28,00.02 20,50.10 27,00.02
+Gross Total TECHNICAL
+EDUCATION
+DEPARTMENT
+575,11.99 575,72.24 565,08.86 570,57.78
+- Deduct - Recoveries -24,60.67 .. .. ..
+Net Total TECHNICAL
+EDUCATION
+DEPARTMENT
+550,51.32 575,72.24 565,08.86 570,57.78
+Gross Revenue DEMAND
+XIV
+808,27.33 1184,23.48 840,11.74 1190,67.46
+- Deduct - Recoveries -26,46.33 .. .. ..
+Net Revenue DEMAND XIV 781,81.00 1184,23.48 840,11.74 1190,67.46
+Total Capital DEMAND XIV 50,20.99 44,70.69 26,15.10 41,23.62
+Gross Total DEMAND XIV 858,48.32 1228,94.17 866,26.84 1231,91.08
+- Deduct - Recoveries -26,46.33 .. .. ..
+Net Total DEMAND XIV 832,01.99 1228,94.17 866,26.84 1231,91.08
+134

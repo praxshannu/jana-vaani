@@ -159,7 +159,7 @@ test('emergency, politics, privacy and greeting keep their fixed replies', async
 
 test('memory: kept small, cleaned of secrets, and rubbish is thrown away', async () => {
   const { d } = await send('The road near my house is broken', 'en', { memory: { area: 'moon', district: 'Atlantis', departmentCode: 'XYZ', topic: { a: 1 } } });
-  assert.deepEqual(Object.keys(d.memory), ['area', 'district', 'departmentCode', 'topic']);
+  assert.deepEqual(Object.keys(d.memory), ['area', 'district', 'departmentCode', 'subject', 'evidence', 'topic']);
   assert.deepEqual([d.memory.area, d.memory.district, d.memory.departmentCode], [null, null, null]);
   const kept = await send('hello', 'en', { memory: { topic: 'my aadhaar 1234 5678 9012 road is broken' } }, pick({ isGreeting: true, recordIds: [] }));
   assert.doesNotMatch(JSON.stringify(kept.d.memory), /5678/);
@@ -193,9 +193,12 @@ test('big.md end to end: right department, a real mode, one question at most, an
     assert.ok(MODES.includes(d.mode), query);
     if (d.mode === 'clarify') clarified++;
     else if (d.departmentCode !== code) wrong.push(`${code} -> ${d.departmentCode}: ${query}`);
-    // A figure needs a record behind it. Only the works of our own village have one here.
+    // A figure needs a record behind it: a work of our own village, or a page of an official paper.
     if (!d.evidence.length) assert.deepEqual((r.reply.match(/\d+/g) ?? []).filter((n) => n !== '1100'), [], query);
-    else assert.deepEqual([code, r.sources.length], ['PRR', 1], query);
+    else {
+      assert.ok(r.sources.length, query);
+      assert.ok(d.evidence.every((e) => e.type === 'record' || (e.page && /\.(gov|nic)\.in\//.test(e.url))), query);
+    }
     assert.equal(r.office?.phone ?? null, null);
   }
   assert.deepEqual(wrong, []);

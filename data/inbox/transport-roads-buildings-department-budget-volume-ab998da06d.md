@@ -1,0 +1,407 @@
+# Transport, Roads & Buildings Department: budget volume, 2025-26
+
+- Source: https://apfinance.gov.in/...Bud@et25-26/documents/Volume-III-6.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 6
+
+VIII DEMAND
+TRANSPORT ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+TRANSPORT
+DEPARTMENT
+Revenue
+2041 Taxes on Vehicles 131,23.82 288,78.01 210,01.91 282,10.93
+Gross Revenue 131,23.82 288,78.01 210,01.91 282,10.93
+- Deduct - Recoveries -14.37 .. .. ..
+Net Revenue 131,09.45 288,78.01 210,01.91 282,10.93
+Capital
+g 4059 Capital Outlay on Public
+Works
+49.38 50.00 64.49 41.00
+4070 Capital Outlay on Other
+Administrative Services
+55,35.23 62,87.60 62,87.60 62,87.60
+4235 Capital Outlay on Social
+Security and Welfare
+.. 20,00.00 .. ..
+Total Capital 55,84.61 83,37.60 63,52.09 63,28.60
+Gross Total TRANSPORT
+DEPARTMENT
+187,08.43 372,15.61 273,54.00 345,39.53
+- Deduct - Recoveries -14.37 .. .. ..
+Net Total TRANSPORT
+DEPARTMENT
+186,94.06 372,15.61 273,54.00 345,39.53
+Gross Revenue DEMAND
+VIII
+131,23.82 288,78.01 210,01.91 282,10.93
+- Deduct - Recoveries -14.37 .. .. ..
+Net Revenue DEMAND VIII 131,09.45 288,78.01 210,01.91 282,10.93
+Total Capital DEMAND VIII 55,84.61 83,37.60 63,52.09 63,28.60
+Gross Total DEMAND VIII 187,08.43 372,15.61 273,54.00 345,39.53
+- Deduct - Recoveries -14.37 .. .. ..
+Net Total DEMAND VIII 186,94.06 372,15.61 273,54.00 345,39.53
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted) 345,39.53
+2025-26
+2025-26
+1
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 16
+
+XI DEMAND
+ROADS AND BUILDINGS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+SUMMARY
+TRANSPORT, ROADS AND
+BUILDINGS,
+SECRETARIAT
+Revenue
+3055 Road Transport .. .. .. ..
+- 3451 Secretariat - Economic
+Services
+305,65.81 306,42.87 244,96.67 6,40.33
+Gross Revenue 305,65.81 306,42.87 244,96.67 6,40.33
+- Deduct - Recoveries -11.36 .. .. ..
+Net Revenue 305,54.45 306,42.87 244,96.67 6,40.33
+Capital
+5054 Capital Outlay on Roads and
+Bridges
+10,37.19 43,33.00 29,04.71 43,33.00
+7075 Loans for Other Transport
+Services
+.. .. .. 282,25.00
+Total Capital 10,37.19 43,33.00 29,04.71 325,58.00
+Gross Total TRANSPORT,
+ROADS AND BUILDINGS,
+SECRETARIAT
+316,03.00 349,75.87 274,01.38 331,98.33
+- Deduct - Recoveries -11.36 .. .. ..
+Net Total TRANSPORT,
+ROADS AND BUILDINGS,
+SECRETARIAT
+315,91.64 349,75.87 274,01.38 331,98.33
+(RSW), ENC (Roads
+and Buildings)
+ADMINISTRATION, STATE
+ROADS AND ROAD
+SAFETY WORKS (RSW),
+ENC (ROADS AND
+BUILDINGS)
+Revenue
+2059 Public Works 264,75.69 279,33.25 290,36.63 289,90.69
+3054 Roads and Bridges 293,07.31 344,11.50 202,52.44 331,08.18
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+8818,11.51
+21,50.00
+2025-26
+2025-26
+11
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 17
+
+XI DEMAND
+ROADS AND BUILDINGS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Gross Revenue 557,83.00 623,44.75 492,89.07 620,98.87
+- Deduct - Recoveries -9.75 .. .. ..
+Net Revenue 557,73.25 623,44.75 492,89.07 620,98.87
+Capital
+5054 Capital Outlay on Roads and
+Bridges
+435,37.53 468,88.43 352,76.45 562,28.00
+Gross Capital 435,37.53 468,88.43 352,76.45 562,28.00
+- Deduct - Recoveries -0.43 .. .. ..
+Net Capital 435,37.10 468,88.43 352,76.45 562,28.00
+(RSW),
+ENC (Roads and
+Buildings)
+Gross Total
+ADMINISTRATION, STATE
+ROADS AND ROAD
+SAFETY WORKS (RSW),
+ENC (ROADS AND
+BUILDINGS)
+993,20.53 1092,33.18 845,65.52 1183,26.87
+- Deduct - Recoveries -10.18 .. .. ..
+(RSW), ENC
+(Roads and Buildings)
+Net Total
+ADMINISTRATION, STATE
+ROADS AND ROAD
+SAFETY WORKS (RSW),
+ENC (ROADS AND
+BUILDINGS)
+993,10.35 1092,33.18 845,65.52 1183,26.87
+BUILDINGS DEPARTMENT
+Revenue
+2059 Public Works 10,55.41 60,50.00 59,50.00 53,00.00
+2216 Housing 2,56.66 13,30.00 10,30.00 13,30.00
+Total Revenue 13,12.07 73,80.00 69,80.00 66,30.00
+Charged .. 4,00.00 4,00.00 4,00.00
+Voted 13,12.07 69,80.00 65,80.00 62,30.00
+Capital
+g 4059 Capital Outlay on Public
+Works
+33,61.81 57,47.15 55,47.15 46,76.57
+4216 Capital Outlay on Housing .. 1,16.00 66.00 6.00
+Total Capital 33,61.81 58,63.15 56,13.15 46,82.57
+Gross Total BUILDINGS
+DEPARTMENT
+46,73.88 132,43.15 125,93.15 113,12.57
+12
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 18
+
+XI DEMAND
+ROADS AND BUILDINGS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Charged .. 4,00.00 4,00.00 4,00.00
+Voted 46,73.88 128,43.15 121,93.15 109,12.57
+s (CRN),
+(RDC) g q
+CORE NETWORK ROADS
+(CRN), ROAD
+DEVELOPMENT
+CORPORATION (RDC)
+AND PUBLIC PRIVATE
+PARTNERSHIP (PPP)
+DEPARTMENT
+Revenue
+3054 Roads and Bridges 649,21.41 700,00.00 702,36.64 700,00.00
+Capital
+5054 Capital Outlay on Roads and
+Bridges
+263,54.89 415,68.67 293,38.63 340,68.67
+Total Capital 263,54.89 415,68.67 293,38.63 340,68.67
+Charged 24,49.99 15,00.00 15,00.00 15,00.00
+Voted 239,04.90 400,68.67 278,38.63 325,68.67
+s (CRN),
+(RDC)
+g q { ( )
+Gross Total CORE
+NETWORK ROADS (CRN),
+ROAD DEVELOPMENT
+CORPORATION (RDC)
+AND PUBLIC PRIVATE
+PARTNERSHIP (PPP)
+DEPARTMENT
+912,76.30 1115,68.67 995,75.27 1040,68.67
+Charged 24,49.99 15,00.00 15,00.00 15,00.00
+Voted 888,26.31 1100,68.67 980,75.27 1025,68.67
+, ENC
+(Roads and Buildings)
+RURAL ROADS, ENC
+(ROADS AND BUILDINGS)
+Capital
+5054 Capital Outlay on Roads and
+Bridges
+144,95.19 721,79.23 537,84.06 820,96.18
+Gross Capital 144,95.19 721,79.23 537,84.06 820,96.18
+- Deduct - Recoveries -2,24.03 -0.44 .. -0.11
+Net Capital 142,71.16 721,78.79 537,84.06 820,96.07
+, ENC (Roads
+and Buildings)
+Gross Total RURAL
+ROADS, ENC (ROADS AND
+BUILDINGS)
+144,95.19 721,79.23 537,84.06 820,96.18
+- Deduct - Recoveries -2,24.03 -0.44 .. -0.11
+13
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 19
+
+XI DEMAND
+ROADS AND BUILDINGS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+ENC (Roads and
+Buildings)
+Net Total RURAL ROADS,
+ENC (ROADS AND
+BUILDINGS)
+142,71.16 721,78.79 537,84.06 820,96.07
+| ELECTRICAL CHIEF
+ENGINEER
+Revenue
+2059 Public Works 1,09.90 9,09.42 9,05.66 6,51.00
+2216 Housing 51.70 4,82.49 4,82.49 4,50.00
+Total Revenue 1,61.60 13,91.91 13,88.15 11,01.00
+Charged .. 2,65.20 2,65.20 2,50.00
+Voted 1,61.60 11,26.71 11,22.95 8,51.00
+Capital
+g 4059 Capital Outlay on Public
+Works
+1,25.78 1,96.25 96.25 1,96.25
+4216 Capital Outlay on Housing 1,75.95 2,42.63 2,42.63 2,42.63
+Total Capital 3,01.73 4,38.88 3,38.88 4,38.88
+Gross Total ELECTRICAL
+CHIEF ENGINEER
+4,63.33 18,30.79 17,27.03 15,39.88
+Charged .. 2,65.20 2,65.20 2,50.00
+Voted 4,63.33 15,65.59 14,61.83 12,89.88
+s s
+NATIONAL HIGHWAYS
+AND CENTRAL ROAD
+FUNDS DEPARTMENT
+Revenue
+3054 Roads and Bridges 485,56.63 454,35.85 388,25.67 434,33.95
+Gross Revenue 485,56.63 454,35.85 388,25.67 434,33.95
+- Deduct - Recoveries -21,53.32 .. .. ..
+Net Revenue 464,03.31 454,35.85 388,25.67 434,33.95
+Capital
+5054 Capital Outlay on Roads and
+Bridges
+252,89.24 665,12.00 570,00.00 590,00.00
+Gross Capital 252,89.24 665,12.00 570,00.00 590,00.00
+- Deduct - Recoveries -252,89.24 -400,00.00 -354,88.00 -400,00.00
+Net Capital .. 265,12.00 215,12.00 190,00.00
+14
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 20
+
+XI DEMAND
+ROADS AND BUILDINGS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+s s
+Gross Total NATIONAL
+HIGHWAYS AND CENTRAL
+ROAD FUNDS
+DEPARTMENT
+738,45.87 1119,47.85 958,25.67 1024,33.95
+- Deduct - Recoveries -274,42.56 -400,00.00 -354,88.00 -400,00.00
+s s
+Net Total NATIONAL
+HIGHWAYS AND CENTRAL
+ROAD FUNDS
+DEPARTMENT
+464,03.31 719,47.85 603,37.67 624,33.95
+PUBLIC TRANSPORT
+DEPARTMENT
+Revenue
+2071 Pensions and other
+Retirement Benefits
+136,88.98 353,90.00 473,26.10 472,96.00
+3055 Road Transport 3660,11.83 3818,31.84 3880,38.87 3836,89.06
+Total Revenue 3797,00.81 4172,21.84 4353,64.97 4309,85.06
+Total PUBLIC TRANSPORT
+DEPARTMENT
+3797,00.81 4172,21.84 4353,64.97 4309,85.06
+Gross Revenue DEMAND XI 5810,01.33 6344,17.22 6265,81.17 6148,89.21
+Charged .. 6,65.20 6,65.20 6,50.00
+Voted 5810,01.33 6337,52.02 6259,15.97 6142,39.21
+- Deduct - Recoveries -21,74.43 .. .. ..
+Net Revenue DEMAND XI 5788,26.90 6344,17.22 6265,81.17 6148,89.21
+Charged .. 6,65.20 6,65.20 6,50.00
+Voted 5788,26.90 6337,52.02 6259,15.97 6142,39.21
+Gross Capital DEMAND XI 1143,77.58 2377,83.36 1842,55.88 2690,72.30
+Charged 24,49.99 15,00.00 15,00.00 15,00.00
+Voted 1119,27.59 2362,83.36 1827,55.88 2675,72.30
+- Deduct - Recoveries -255,13.70 -400,00.44 -354,88.00 -400,00.11
+Net Capital DEMAND XI 888,63.88 1977,82.92 1487,67.88 2290,72.19
+Charged 24,49.99 15,00.00 15,00.00 15,00.00
+Voted 864,13.89 1962,82.92 1472,67.88 2275,72.19
+Gross Total DEMAND XI 6953,78.91 8722,00.58 8108,37.05 8839,61.51
+15
+
+## Transport, Roads & Buildings Department: budget volume, 2025-26, page 21
+
+XI DEMAND
+ROADS AND BUILDINGS
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2023-24
+Budget
+Estimate
+2024-25
+Revised
+Estimate
+2024-25
+Budget
+Estimate
+2025-26
+Charged 24,49.99 21,65.20 21,65.20 21,50.00
+Voted 6929,28.92 8700,35.38 8086,71.85 8818,11.51
+- Deduct - Recoveries -276,88.13 -400,00.44 -354,88.00 -400,00.11
+Net Total DEMAND XI 6676,90.78 8322,00.14 7753,49.05 8439,61.40
+Charged 24,49.99 21,65.20 21,65.20 21,50.00
+Voted 6652,40.79 8300,34.94 7731,83.85 8418,11.40
+16

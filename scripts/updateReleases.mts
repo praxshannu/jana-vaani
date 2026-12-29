@@ -8,10 +8,11 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { datesIn, decode as decodeEntities, kindOf, languageOf, pageText, pageTitle, readable, sameFigures } from '../lib/extract.js';
+import { familyOf, periodInAddress, periodOf } from '../lib/reports/family.js';
 import { schemeOf, topicsOf, usesFormerScheme } from '../lib/router/lexicon.js';
 import { HttpError, allowed, open, politely, reasonOf, robotsFor, type Get } from './collect/fetcher.mts';
 import { ocrPdf } from './collect/ocr.mts';
-import { listsPeople, readBytes, readPdf, usablePages, withoutContacts, type Page } from './readDocument.mts';
+import { listsPeople, readBytes, readPdf, usablePages, withoutContacts, type Limits, type Page } from './readDocument.mts';
 
 export { allowed, robotsRules } from './collect/fetcher.mts';
 
@@ -23,6 +24,8 @@ export type Doc = {
   // Written by the collector. Documents saved before it kept versions may not have them.
   version?: number; kind?: string; language?: string; jurisdiction?: string; topics?: string[]; scheme?: string | null;
   firstSeenOn?: string; changedOn?: string | null; effectiveOn?: string | null; endsOn?: string | null;
+  // The sort of paper, the period it covers, and how much of a long report is held.
+  family?: string; period?: string | null; kept?: { pages: number; of: number } | null;
   alsoAt?: string[]; review?: Review | null; goneOn?: string | null;
 };
 export type Version = Pick<Doc, 'id' | 'title' | 'url' | 'publishedOn' | 'checkedOn' | 'hash' | 'pages'> & {
@@ -32,6 +35,9 @@ export type Site = {
   url: string; kb: 'ap' | 'national'; department?: string; type?: 'documents' | 'page' | 'pages' | 'manual';
   name?: string; owner?: string; jurisdiction?: string; kinds?: string[]; match?: string; follow?: string; max?: number;
   title?: string; departments?: Record<string, string>; reason?: string;
+  // For long reports: words a kept page must have, tables, and higher limits. `heading` finds the title of a web page.
+  keep?: string; tables?: boolean; byPage?: boolean; maxPages?: number; maxMb?: number; heading?: string;
+  newest?: number; // take only the newest editions, by the year in the address or the link
 };
 export type Failure = { url: string; department: string; error: string; attempts: number; firstFailed: string; lastFailed: string };
 export type Change = { on: string; kind: 'new' | 'changed' | 'gone'; id: string; title: string; department: string; url: string; version: number; figuresChanged?: boolean };
@@ -88,6 +94,7 @@ function links(page: string, base: string): Link[] {
   }
   const isDocument = (href: string) => /\.pdf($|\?)|\/document\//i.test(href);
   for (const [row] of body.matchAll(/<tr[\s>][\s\S]*?<\/tr>/gi)) {
+    for (const m of row.matchAll(/<a\s[^>]*?href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) if (isDocument(m[1])) add(m[1], words(m[2]), row);
     for (const m of row.matchAll(/href=["']([^"']+)["']/gi)) if (isDocument(m[1])) add(m[1], '', row);
   }
   for (const m of body.matchAll(/<a\s[^>]*?href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) if (isDocument(m[1])) add(m[1], words(m[2]), '');
@@ -124,12 +131,22 @@ const uriDecoded = (url: string) => {
 };
 
 // The link text, or the file name when the link only says "Fees" or "Download".
-function titleOf({ url, text: words }: Link): string {
+function titleOf({ url, text: words }: Link, shortest = 12): string {
   const text = words.replace(/^[^\p{L}\p{N}]+/u, '').replace(/\s*-\s*download$/i, '');
-  if (text.length >= 12) return text.replace(/^\d+\. /, '').replace(/\s*(?:PDF)?\s*[\d.]+ ?[KM]B.*$| PDF$/i, '').slice(0, 200);
+  if (text.length >= shortest) return text.replace(/^\d+\. /, '').replace(/\s*(?:PDF)?\s*[\d.]+ ?[KM]B.*$| PDF$/i, '').slice(0, 200);
   const file = uriDecoded(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
   return file.replace(/[_-]+/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/\s+/g, ' ').trim();
 }
+
+// A budget volume's link has the department's name alone, so its year and what it is are added.
+function reportTitle(said: string, url: string, site: Site): string {
+  const title = said.replace(/ \(PDF\)$/i, '').replace(/& amp;/gi, '&').replace(/\bAdm\b/, 'Administrative').replace(/\b(20\d{2}) (\d{2})$/, '$1-$2');
+  if (!site.kinds?.includes('budget') || periodOf({ title })) return title;
+  const period = periodInAddress(url);
+  if (!period) return title;
+  return /budget|grants/i.test(title) ? `${title} ${period}` : `${title}: budget volume, ${period}`;
+}
+const editionOf = ({ url, text }: Link) => periodInAddress(url) ?? periodOf({ title: `${text} ${uriDecoded(url).replace(/_/g, ' ')}` });
 
 const idOf = (prefix: string, url: string) => `${prefix}-${createHash('sha1').update(url).digest('hex').slice(0, 10)}`;
 const sha = (data: string | Uint8Array) => createHash('sha256').update(data).digest('hex');
@@ -156,14 +173,15 @@ const fullText = (pages: Page[]) => pages.map((p) => p.text).join('\n');
 // The same words in another file or at another address are one document.
 const sameWords = (a: Page[], b: Page[]) => fullText(a).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '') === fullText(b).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
-type Content = { hash: string; pages: Page[]; ocr?: boolean } | { skip: string };
+type Content = { hash: string; pages: Page[]; ocr?: boolean; of?: number } | { skip: string };
 type Readers = { read: typeof readPdf; ocr: typeof ocrPdf };
-async function readDocument(res: Response, title: string, { read, ocr }: Readers): Promise<Content> {
+async function readDocument(res: Response, title: string, { read, ocr }: Readers, limits: Limits = {}): Promise<Content> {
   try {
-    const bytes = await readBytes(res);
+    const bytes = await readBytes(res, limits);
     const hash = sha(bytes);
-    const usable = usablePages(title, await read(bytes));
-    if (!('skip' in usable)) return { hash, pages: usable.pages };
+    const texts = await read(bytes, limits);
+    const usable = usablePages(title, texts, limits);
+    if (!('skip' in usable)) return { hash, pages: usable.pages, of: texts.length };
     if (!/scanned/.test(usable.skip)) return usable;
     const seen = usablePages(title, await ocr(bytes));
     return 'skip' in seen ? usable : { hash, pages: seen.pages, ocr: true };
@@ -185,8 +203,11 @@ export function readPage(html: string, title: string, common?: Set<string>): Con
 function describe(title: string, url: string, pages: Page[], site: Site, publishedOn: string | null) {
   const text = fullText(pages);
   const dates = datesIn(text);
+  const kind = kindOf(title, url);
   return {
-    kind: kindOf(title, url),
+    kind,
+    family: familyOf({ title, kind, kinds: site.kinds }),
+    period: periodOf({ title }),
     language: languageOf(text),
     jurisdiction: site.jurisdiction ?? (site.kb === 'ap' ? 'Andhra Pradesh' : 'India'),
     topics: topicsOf(`${title}\n${text.slice(0, 1500)}`),
@@ -196,6 +217,9 @@ function describe(title: string, url: string, pages: Page[], site: Site, publish
     endsOn: dates.endsOn,
   };
 }
+
+// Said on the report: "3 of 97 pages". Nothing is said when the whole of it is held.
+const keptOf = ({ pages, of }: { pages: Page[]; of?: number }) => (of && of > pages.length ? { pages: pages.length, of } : null);
 
 // What a person should look at, if anything. Only "blocking" keeps the whole document out of answers.
 function reviewOf(content: { pages: Page[]; ocr?: boolean }, kb: string, today: string, figuresChanged = false): Review | null {
@@ -250,7 +274,7 @@ export async function update(
     [title, url].flatMap((text) => Object.entries(site.departments ?? {}).filter(([pattern]) => new RegExp(pattern, 'i').test(text)))[0]?.[1] ?? site.department ?? 'none';
 
   // Keeps new words as the next version, and the old words in `superseded`.
-  function replace(doc: Doc, content: { hash: string; pages: Page[]; ocr?: boolean }, site: Site): void {
+  function replace(doc: Doc, content: { hash: string; pages: Page[]; ocr?: boolean; of?: number }, site: Site): void {
     const at = documents.indexOf(doc);
     failures.delete(doc.url);
     if (sameWords(doc.pages, content.pages)) {
@@ -263,14 +287,14 @@ export async function update(
     const next: Doc = {
       ...doc,
       ...describe(doc.title, doc.url, content.pages, site, null),
-      hash: content.hash, pages: content.pages, checkedOn: today, version: version + 1, changedOn: today, goneOn: null,
+      kept: keptOf(content), hash: content.hash, pages: content.pages, checkedOn: today, version: version + 1, changedOn: today, goneOn: null,
       review: reviewOf(content, doc.kb, today, figuresChanged),
     };
     documents[at] = next;
     log('changed', next, { figuresChanged });
   }
 
-  function add(prefix: 'file' | 'page', url: string, title: string, content: { hash: string; pages: Page[]; ocr?: boolean }, site: Site, publishedOn: string | null): void {
+  function add(prefix: 'file' | 'page', url: string, title: string, content: { hash: string; pages: Page[]; ocr?: boolean; of?: number }, site: Site, publishedOn: string | null): void {
     const twin = documents.find((d) => d.hash === content.hash || sameWords(d.pages, content.pages));
     if (twin) {
       documents[documents.indexOf(twin)] = { ...twin, alsoAt: [...new Set([...(twin.alsoAt ?? []), url])] };
@@ -283,6 +307,7 @@ export async function update(
       issuer: host.endsWith('s3waas.gov.in') ? new URL(site.url).hostname : host,
       url, checkedOn: today, firstSeenOn: today, changedOn: null, goneOn: null, version: 1, hash: content.hash, pages: content.pages,
       ...describe(title, url, content.pages, site, publishedOn),
+      kept: keptOf(content),
       review: reviewOf(content, site.kb, today),
     };
     documents.unshift(doc);
@@ -309,7 +334,8 @@ export async function update(
     }
     // Some sites give every page the site's own name, so the address says what it is about.
     const own = pageTitle(html);
-    const title = site.title ?? (own && own !== list?.title ? own : list ? `${site.name}: ${titleOf({ ...link, text: '' }).toLowerCase()}` : titleOf(link));
+    const stated = site.heading && pageText(html, list?.lines).match(new RegExp(site.heading, 'im'))?.[0].trim();
+    const title = stated || (site.title ?? (own && own !== list?.title ? own : list ? `${site.name}: ${titleOf({ ...link, text: '' }).toLowerCase()}` : titleOf(link)));
     const content = readPage(html, title, list?.lines);
     const before = documents.find((d) => d.url === link.url);
     if ('skip' in content) {
@@ -338,8 +364,8 @@ export async function update(
       res = await open(url, get);
       if (!isPdf(res)) return void (skipped[url] = 'Not a PDF');
     }
-    const title = notice?.title ?? titleOf(link);
-    const content = await readDocument(res, title, { read, ocr });
+    const title = notice?.title ?? reportTitle(titleOf(link, site.kinds?.includes('budget') ? 5 : 12), url, site);
+    const content = await readDocument(res, title, { read, ocr }, site);
     if ('skip' in content) return void (skipped[url] = content.skip);
     add('file', url, title, content, site, notice?.publishedOn ?? null);
   }
@@ -385,7 +411,9 @@ export async function update(
       return !wanted || wanted.test(uriDecoded(l.url)) || wanted.test(l.text) || wanted.test(row);
     });
     if (!all.length) throw new Error('No document links found on the page');
-    await visitEach(all.filter((l) => !seen.has(l.url) && !resting(l.url)).slice(0, site.max ?? 5), site, (link) => visit(link, site));
+    const editions = [...new Set(all.map(editionOf))].filter(Boolean).sort().slice(-(site.newest ?? Infinity));
+    const current = site.newest ? all.filter((l) => editions.includes(editionOf(l))) : all;
+    await visitEach(current.filter((l) => !seen.has(l.url) && !resting(l.url)).slice(0, site.max ?? 5), site, (link) => visit(link, site));
   }
 
   const automatic = entries.filter((s) => typeOf(s) !== 'manual');
@@ -403,13 +431,16 @@ export async function update(
   // An office can replace a file at the same address, so the oldest ones are read again.
   const old = new Date(now.getTime() - RECHECK_DAYS * DAY).toISOString().slice(0, 10);
   const siteOf = (doc: Doc): Site =>
-    entries.find((s) => s.url === doc.url) ?? entries.find((s) => s.kb === doc.kb && new URL(s.url).hostname === doc.issuer) ?? { url: doc.url, kb: doc.kb, department: doc.department };
+    entries.find((s) => s.url === doc.url) ??
+    // The source whose own pattern takes this file, before any other source on the same site.
+    entries.find((s) => s.kb === doc.kb && s.match && new URL(s.url).hostname === doc.issuer && [uriDecoded(doc.url), doc.title].some((text) => new RegExp(s.match!, 'i').test(text))) ??
+    entries.find((s) => s.kb === doc.kb && new URL(s.url).hostname === doc.issuer) ?? { url: doc.url, kb: doc.kb, department: doc.department };
   const due = documents.filter((d) => !savedByHand(d) && d.checkedOn < old && !resting(d.url)).sort((a, b) => a.checkedOn.localeCompare(b.checkedOn)).slice(0, RECHECKS_PER_RUN);
   await Promise.all(due.map(async (doc) => {
     try {
       if (!(await robotsAllow(doc.url))) return;
       const res = await open(doc.url, get);
-      const content = doc.id.startsWith('page-') ? readPage(await res.text(), doc.title) : await readDocument(res, doc.title, { read, ocr });
+      const content = doc.id.startsWith('page-') ? readPage(await res.text(), doc.title) : await readDocument(res, doc.title, { read, ocr }, siteOf(doc));
       if ('skip' in content) skipped[doc.url] = `Kept the earlier text: ${content.skip}`;
       else {
         delete skipped[doc.url];

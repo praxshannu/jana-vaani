@@ -25,13 +25,16 @@ export function readData(folder = new URL('../data/', import.meta.url)) {
     watchlist: read('watchlist.json'),
     updates: read('updates.json'),
     documents: read('documents.json', []),
+    lines: read('budget_lines.json', { subjects: [] }).subjects,
+    needs: read('needs.json', { needs: [] }).needs,
+    terms: read('terms.json', { terms: [] }).terms,
   };
 }
 
 const twice = (values) => [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
 const isAmount = (v) => v === null || Number.isFinite(v);
 
-export function checkData({ place, records, departments, watchlist, updates, documents }) {
+export function checkData({ place, records, departments, watchlist, updates, documents, lines = [], needs = [], terms = [] }) {
   const problems = [];
   const say = (file, message) => problems.push(`${file}.json: ${message}`);
 
@@ -91,6 +94,24 @@ export function checkData({ place, records, departments, watchlist, updates, doc
   for (const b of BOUNDARIES) {
     for (const code of [...b.options.map((o) => o.code), ...(b.both ?? []), b.otherwise].filter(Boolean)) if (!codes.has(code)) say('boundaries', `${b.id} names ${code}, which is not a department`);
     if (!b.otherwise) for (const language of [...LANGUAGES, 'tenglish']) if (!b.ask?.[language]) say('boundaries', `${b.id} ask.${language} is missing`);
+  }
+
+  // Wording is never half translated, and every department has its budget line.
+  const inAll = (file, name, value) => { for (const language of LANGUAGES) if (!value?.[language]) say(file, `${name} ${language} is missing`); };
+  for (const s of lines) {
+    if (!codes.has(s.department)) say('budget_lines', `${s.id} names ${s.department}, which is not a department`);
+    if (!s.lines?.length) say('budget_lines', `${s.id} has no budget line`);
+    inAll('budget_lines', `${s.id} name`, s.name);
+  }
+  if (lines.length) for (const code of codes) if (!lines.some((s) => s.department === code)) say('budget_lines', `${code} has no subject`);
+  for (const t of terms) for (const key of ['name', 'meaning']) inAll('terms', `${t.id} ${key}`, t[key]);
+  for (const n of needs) {
+    inAll('needs', `${n.id} name`, n.name);
+    for (const s of n.schemes) {
+      if (!codes.has(s.department)) say('needs', `${s.name} names ${s.department}, which is not a department`);
+      if (!s.quote || !s.doc) say('needs', `${s.name} needs a document and a quote from it`);
+      inAll('needs', `${s.name} about`, s.about);
+    }
   }
 
   for (const d of documents) {

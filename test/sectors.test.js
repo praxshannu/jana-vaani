@@ -77,7 +77,7 @@ test('rules, other subjects and politics are not template questions', () => {
 test('anything else still goes to the AI', async () => {
   const calls = fakeSarvam(pick({ recordIds: [] }));
   const r = await (await post(ask, { question: 'Who is the officer for schemes?', language: 'en' })).json();
-  assert.equal(r.status, 'no_evidence');
+  assert.equal(r.decision.mode, 'clarify', 'no office fits, so it asks what the matter is');
   assert.equal(calls.length, 1);
 });
 

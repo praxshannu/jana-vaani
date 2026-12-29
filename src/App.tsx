@@ -16,7 +16,10 @@ import { formatWhen } from './lib/when';
 // The village records come with these two pages, so the chat loads without them.
 const Explore = lazy(() => import('./components/Explore'));
 const HowItWorks = lazy(() => import('./components/HowItWorks'));
+const Reports = lazy(() => import('./components/Reports'));
 const Admin = lazy(() => import('./components/Admin'));
+
+const REPORT_VOICE = -1; // no chat message has this number
 
 export default function App() {
   const [language, setLanguage] = useState<AppLanguage>('te');
@@ -24,7 +27,7 @@ export default function App() {
   const [voiceReply, setVoiceReply] = useState(true);
   const [notice, setNotice] = useState('');
   const [lastUpdated, setLastUpdated] = useState<string | null>(null);
-  const [tab, setTab] = useTab();
+  const [tab, setTab, detail] = useTab();
   const input = useRef<HTMLInputElement>(null);
   const copy = COPY[language];
 
@@ -128,6 +131,14 @@ export default function App() {
     if (!(await speech.play(message.id, message.text, language))) setNotice(copy.voiceUnavailable);
   };
 
+  const listenReport = async (words: string) => {
+    if (speech.playing === REPORT_VOICE) return speech.stop();
+    if (mic.recording) return;
+    speech.unlock();
+    setNotice('');
+    if (!(await speech.play(REPORT_VOICE, words, language))) setNotice(copy.voiceUnavailable);
+  };
+
   const retry = async (failed: ChatMessage) => {
     if (waiting) return;
     speech.unlock();
@@ -145,7 +156,20 @@ export default function App() {
           <div className="mx-auto max-w-[880px]">
             <ErrorBoundary key={tab === 'ask' ? 'how' : tab} message={copy.loadFailed} action={copy.reload}>
               <Suspense fallback={<Typing label={copy.waiting} />}>
-                {tab === 'explore' ? (
+                {tab === 'reports' ? (
+                  <Reports
+                    id={detail}
+                    language={language}
+                    copy={copy}
+                    playing={speech.playing === REPORT_VOICE}
+                    onOpen={(id) => setTab('reports', id)}
+                    onAsk={(question, memory) => {
+                      chat.about(memory);
+                      askNow(question);
+                    }}
+                    onListen={listenReport}
+                  />
+                ) : tab === 'explore' ? (
                   <Explore language={language} copy={copy} onAsk={askNow} onDraft={draft} />
                 ) : tab === 'admin' ? (
                   <Admin />
@@ -176,6 +200,7 @@ export default function App() {
           onMic={toggleMic}
           onListen={listen}
           onRetry={retry}
+          onReport={(id) => setTab('reports', id)}
           onNewChat={() => reset(language)}
           onVoiceReply={(on) => {
             setVoiceReply(on);

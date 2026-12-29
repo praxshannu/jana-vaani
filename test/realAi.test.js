@@ -15,10 +15,11 @@ const ask = async (question, language, over, ...more) => {
   return { r, d: r.decision, calls };
 };
 
-test('state budget money never gets our village figures', async () => {
+test('state budget money never gets our village figures, and is answered from the budget', async () => {
   const { r, d } = await ask("where can I see money allotted to health in this year's state budget", 'en', { departmentCode: 'FIN' });
   assert.doesNotMatch(r.reply, /Thotlapalem/);
-  assert.equal(d.departmentCode, 'FIN');
+  assert.equal(d.departmentCode, 'HMF');
+  assert.match(r.sources[0].url, /apfinance\.gov\.in/);
   for (const q of ['రాష్ట్ర బడ్జెట్‌లో విద్యకు ఎంత?', 'राज्य का बजट कितना है?']) assert.equal(notVillage(q), true, q);
   for (const q of ['How much was spent on our village road?', 'Village budget?', 'మా ఊరి బడ్జెట్ ఎంత?']) assert.equal(notVillage(q), false, q);
 });

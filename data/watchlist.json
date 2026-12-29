@@ -1540,5 +1540,198 @@
    "drda|dwma|rural|rws": "PRR",
    "sainik": "GAD"
   }
+ },
+ {
+  "name": "AP Budget in Brief",
+  "url": "https://apfinance.gov.in/budget.html",
+  "type": "documents",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "AP Finance Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "budget"
+  ],
+  "tables": true,
+  "match": "Volume-VI\\.pdf$",
+  "byPage": true,
+  "maxMb": 12,
+  "newest": 3,
+  "max": 3
+ },
+ {
+  "name": "AP budget by department: spending, estimates and new budget",
+  "url": "https://apfinance.gov.in/budget.html#departments",
+  "type": "documents",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "AP Finance Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "budget"
+  ],
+  "tables": true,
+  "match": "Volume-III-\\d+\\.pdf$",
+  "keep": "SUMMARY[\\s\\S]*HEAD OF ACCOUNT",
+  "maxPages": 300,
+  "maxMb": 12,
+  "newest": 2,
+  "max": 17,
+  "departments": {
+   "Volume-III-1\\.pdf": "LEG",
+   "Volume-III-2\\.pdf": "GAD",
+   "Volume-III-3\\.pdf": "HOM",
+   "Volume-III-4\\.pdf": "REV",
+   "Volume-III-6\\.pdf": "TRB",
+   "Volume-III-7\\.pdf": "ESE",
+   "Volume-III-8\\.pdf": "HMF",
+   "Volume-III-9\\.pdf": "MAU",
+   "Volume-III-10\\.pdf": "WDC",
+   "Volume-III-11\\.pdf": "AGC",
+   "Volume-III-12\\.pdf": "SOW",
+   "Volume-III-13\\.pdf": "ICD",
+   "Volume-III-14\\.pdf": "PRR",
+   "Volume-III-15\\.pdf": "ENE",
+   "Volume-III-16\\.pdf": "INC",
+   "Volume-III-17\\.pdf": "AHF"
+  }
+ },
+ {
+  "name": "AP budget set aside for BC, SC, ST and minority communities",
+  "url": "https://apfinance.gov.in/budget.html#communities",
+  "type": "documents",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "AP Finance Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "budget"
+  ],
+  "tables": true,
+  "match": "(Backward-Classes|Minorites|Volume-VII-[23])\\.pdf$",
+  "keep": "COMPONENT ?: ?\\d{4}|S\\.? ?No\\.? Department BE|Grand Total",
+  "maxPages": 400,
+  "maxMb": 20,
+  "newest": 2,
+  "max": 8,
+  "departments": {
+   "Backward": "BCW",
+   "Minorites": "MNW",
+   "Volume-VII-2": "TBW",
+   "Volume-VII-3": "SOW"
+  }
+ },
+ {
+  "name": "CAG audit reports on Andhra Pradesh",
+  "url": "https://cag.gov.in/ag/andhra-pradesh/en/audit-report",
+  "type": "pages",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "Comptroller and Auditor General of India",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "audit"
+  ],
+  "follow": "/audit-report/details/\\d+$",
+  "heading": "^Report (?:No\\.? ?)?\\d+ of \\d{4}[^\\n]*",
+  "max": 12,
+  "departments": {
+   "Local Bodies": "PRR",
+   "74th Constitutional": "MAU",
+   "Veligonda|Polavaram|Irrigation": "ICD",
+   "Mines": "INC",
+   "Revenue Department|Commercial Taxes|on Revenue": "REV",
+   "Civil": "LAE"
+  }
+ },
+ {
+  "name": "AP Socio Economic Survey",
+  "url": "https://apsdps.ap.gov.in/reports.html",
+  "type": "documents",
+  "kb": "ap",
+  "department": "PLG",
+  "owner": "AP State Development Planning Society",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "statistics"
+  ],
+  "match": "socio[-_ ]?econ",
+  "keep": "GENERAL OVERVIEW\\n|Annexure (?:8\\.16|4\\.4|5\\.16)[.: ]+Dis",
+  "byPage": true,
+  "maxPages": 600,
+  "maxMb": 12,
+  "newest": 1,
+  "max": 1,
+  "tables": true
+ },
+ {
+  "name": "Directorate of Economics and Statistics: annual report",
+  "url": "https://des.ap.gov.in/#reports",
+  "type": "documents",
+  "kb": "ap",
+  "department": "PLG",
+  "owner": "Directorate of Economics and Statistics",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "statistics"
+  ],
+  "match": "AnnualAdmReport",
+  "byPage": true,
+  "maxPages": 120,
+  "maxMb": 12,
+  "newest": 2,
+  "max": 2
+ },
+ {
+  "name": "District hand books of statistics",
+  "url": "https://des.ap.gov.in/#handbooks",
+  "type": "manual",
+  "kb": "ap",
+  "department": "PLG",
+  "owner": "Directorate of Economics and Statistics",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "statistics"
+  ],
+  "reason": "The books open only through a form on the page, one at a time. Save the district you need by hand."
+ },
+ {
+  "name": "CAG audit reports: full PDF files",
+  "url": "https://cag.gov.in/ag/andhra-pradesh/en/audit-report#files",
+  "type": "manual",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "Comptroller and Auditor General of India",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "audit"
+  ],
+  "reason": "CAG keeps the PDF files on a server whose address does not end in .gov.in or .nic.in. Its own pages are read instead: they give what each report covers, not each finding."
+ },
+ {
+  "name": "National Family Health Survey 6: factsheets",
+  "url": "https://nhm.gov.in/New-Update-2025-26/NFHS-6-factsheet.pdf",
+  "type": "manual",
+  "kb": "national",
+  "department": "HMF",
+  "owner": "Ministry of Health and Family Welfare",
+  "jurisdiction": "India",
+  "kinds": [
+   "statistics"
+  ],
+  "reason": "The file is 49 MB, which is more than the job reads. Save the Andhra Pradesh pages by hand."
+ },
+ {
+  "name": "UDISE+ school statistics",
+  "url": "https://udiseplus.gov.in/",
+  "type": "manual",
+  "kb": "national",
+  "department": "ESE",
+  "owner": "Ministry of Education",
+  "jurisdiction": "India",
+  "kinds": [
+   "statistics"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser."
  }
 ]

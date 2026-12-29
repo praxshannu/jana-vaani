@@ -74,7 +74,7 @@ GitHub runs the same checks on every push (`.github/workflows/ci.yml`) and build
 
 Each reply also says whether it answered, routed or asked, with its evidence and what is missing (`lib/answer/decision.js`). How collection, search and routing work: [docs/KNOWLEDGE_BASE.md](docs/KNOWLEDGE_BASE.md).
 
-The API is `GET /api/health`, `GET /api/sources` and `POST /api/ask`, `/api/transcribe`, `/api/speak` (`JANA_VAANI_PRD.md` section 6).
+The API is `GET /api/health`, `GET /api/sources`, `GET /api/reports` and `POST /api/ask`, `/api/transcribe`, `/api/speak` (`JANA_VAANI_PRD.md` section 6).
 
 | Folder | What is in it |
 |---|---|

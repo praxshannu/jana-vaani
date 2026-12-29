@@ -118,12 +118,14 @@ test('with no record the reply names the department, what to carry and 1100', as
   }
 });
 
-test('no department or an unknown code keeps the village secretariat sentence', async () => {
+test('no department or an unknown code: our own words settle it, or the village sentence is kept', async () => {
   for (const departmentCode of ['none', 'XYZ', undefined]) {
     fakeSarvam(pick({ recordIds: [], departmentCode }));
-    const r = await run('what about the temple?');
+    const r = await run('what about the lighthouse in our village?');
     assert.match(r.reply, /^I cannot find evidence for that/);
     assert.equal(r.office.name, 'the Panchayat Secretary at your village secretariat');
+    fakeSarvam(pick({ recordIds: [], departmentCode }));
+    assert.equal((await run('what about the temple?')).office.name, 'the Revenue department');
   }
 });
 
@@ -164,6 +166,6 @@ test('every release in data/updates.json can be explained and linked', () => {
 
 test('a contact request with no village work goes to the department, not the panchayat', async () => {
   fakeSarvam(pick({ recordIds: ['doc-rti-time'], departmentCode: 'ENE', wantsContact: true }), 'They must reply within 30 days.');
-  const r = await run('whom should I ask?');
+  const r = await run('whom should I ask about a new meter?');
   assert.equal(r.office.name, 'the Energy department');
 });

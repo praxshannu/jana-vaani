@@ -1,0 +1,296 @@
+{
+ "note": "What people ask help with, and schemes an official page names for it. Every \"quote\" must be in the document (checked by npm run check:data), so a scheme drops out when its page changes. \"about\" is our own plain summary: have someone read the Telugu and Hindi. Never used to say that a person qualifies.",
+ "needs": [
+  {
+   "id": "farming",
+   "name": {
+    "en": "farming",
+    "te": "వ్యవసాయం",
+    "hi": "खेती"
+   },
+   "words": {
+    "latin": "farm\\w*|crops?\\b|agricultur\\w*|cultivat\\w*|raithu\\w*|rythu\\w*|vyavasaya\\w*|kheti|kisan|tenant",
+    "local": "వ్యవసాయ|రైతు|పంట|కౌలు|సాగు|खेती|किसान|फसल|बटाई"
+   },
+   "schemes": [
+    {
+     "name": "Crop Cultivator Rights Card",
+     "department": "AGC",
+     "doc": "file-2eb1f0138c",
+     "quote": "To safeguard tenant farmers, the government has focused on tenant loaning",
+     "about": {
+      "en": "for tenant farmers, to get farm loans",
+      "te": "కౌలు రైతులకు, పంట రుణం పొందడానికి",
+      "hi": "बटाईदार किसानों के लिए, खेती का कर्ज़ पाने हेतु"
+     }
+    },
+    {
+     "name": "Micro-irrigation subsidy",
+     "department": "AGC",
+     "doc": "file-2eb1f0138c",
+     "quote": "micro-irrigation covered 2.05 lakh acres, benefiting 75,035 farmers",
+     "about": {
+      "en": "drip and sprinkler watering of crops",
+      "te": "పంటలకు బిందు, తుంపర సేద్యం",
+      "hi": "फसलों की ड्रिप और फव्वारा सिंचाई"
+     }
+    }
+   ]
+  },
+  {
+   "id": "study",
+   "name": {
+    "en": "study",
+    "te": "చదువు",
+    "hi": "पढ़ाई"
+   },
+   "words": {
+    "latin": "stud(?:y|ies|ent)\\w*|school\\w*|college\\w*|educat\\w*|scholarship\\w*|chaduv\\w*|padhai|children",
+    "local": "చదువు|విద్య|బడి|కాలేజ|పిల్లల|స్కాలర్|पढ़ाई|पढाई|स्कूल|कॉलेज|छात्र|बच्च"
+   },
+   "schemes": [
+    {
+     "name": "Thalliki Vandanam",
+     "department": "ESE",
+     "doc": "file-2eb1f0138c",
+     "quote": "shall provide ₹15,000 annually to mothers of school-going children",
+     "about": {
+      "en": "for mothers of children who go to school",
+      "te": "బడికి వెళ్ళే పిల్లల తల్లులకు",
+      "hi": "स्कूल जाने वाले बच्चों की माताओं के लिए"
+     }
+    },
+    {
+     "name": "Post Matric Scholarships and Fee Reimbursement (RTF)",
+     "department": "SOW",
+     "doc": "file-2eb1f0138c",
+     "quote": "several schemes including Post Matric Scholarships, Fee Reimbursement (RTF)",
+     "about": {
+      "en": "for college students of the groups the survey names: SC, ST, BC and minorities",
+      "te": "సర్వేలో పేర్కొన్న వర్గాల (SC, ST, BC, మైనారిటీ) కాలేజీ విద్యార్థులకు",
+      "hi": "सर्वे में बताए वर्गों (SC, ST, BC, अल्पसंख्यक) के कॉलेज छात्रों के लिए"
+     }
+    },
+    {
+     "name": "Right to Education Act",
+     "department": "ESE",
+     "doc": "page-14749ba592",
+     "quote": "free and compulsory education of all children in the age group of six to fourteen years",
+     "about": {
+      "en": "free schooling from age 6 to 14",
+      "te": "6 నుండి 14 ఏళ్ల వరకు ఉచిత విద్య",
+      "hi": "6 से 14 साल तक मुफ़्त पढ़ाई"
+     }
+    }
+   ]
+  },
+  {
+   "id": "disability",
+   "name": {
+    "en": "a disability",
+    "te": "వైకల్యం",
+    "hi": "दिव्यांगता"
+   },
+   "words": {
+    "latin": "disab\\w*|handicap\\w*|wheel ?chair|blind|deaf|vikalang\\w*|divyang\\w*",
+    "local": "వైకల్య|దివ్యాంగ|వికలాంగ|दिव्यांग|विकलांग"
+   },
+   "schemes": [
+    {
+     "name": "Free aids such as a wheel chair",
+     "department": "WDC",
+     "doc": "page-6bd7283341",
+     "quote": "40% & above Disability and eligibility as specified in RPwD Act, 2016",
+     "about": {
+      "en": "for a disability of 40% or more; the page also gives a family income limit",
+      "te": "40% లేదా ఎక్కువ వైకల్యం ఉన్నవారికి; కుటుంబ ఆదాయ పరిమితి కూడా ఆ పేజీలో ఉంది",
+      "hi": "40% या ज़्यादा दिव्यांगता के लिए; पेज पर परिवार की आय सीमा भी है"
+     }
+    },
+    {
+     "name": "NTR Bharosa Pension",
+     "department": "PRR",
+     "doc": "page-e247eff464",
+     "quote": "Disabled Persons and Multi Deformity Leprosy Persons to Rs.6000/- per month",
+     "about": {
+      "en": "a monthly pension for disabled people",
+      "te": "దివ్యాంగులకు నెలవారీ పెన్షన్",
+      "hi": "दिव्यांगों के लिए मासिक पेंशन"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pension",
+   "name": {
+    "en": "a pension",
+    "te": "పెన్షన్",
+    "hi": "पेंशन"
+   },
+   "words": {
+    "latin": "pension\\w*|old age|widow\\w*|elder\\w*|pinchan\\w*|penshan\\w*|vruddh\\w*",
+    "local": "పెన్షన్|పింఛన్|వృద్ధ|వితంతు|पेंशन|वृद्ध|विधवा|बुज़?ुर्ग"
+   },
+   "schemes": [
+    {
+     "name": "NTR Bharosa Pension",
+     "department": "PRR",
+     "doc": "page-e247eff464",
+     "quote": "Benefits: Oldage,Widow,Differentlyabled",
+     "about": {
+      "en": "a monthly pension for old, widowed and disabled people and some other groups; ask at the village or ward secretariat",
+      "te": "వృద్ధులు, వితంతువులు, దివ్యాంగులు, మరికొన్ని వర్గాలకు నెలవారీ పెన్షన్; గ్రామ లేదా వార్డు సచివాలయంలో అడగండి",
+      "hi": "बुज़ुर्गों, विधवाओं, दिव्यांगों और कुछ अन्य समूहों के लिए मासिक पेंशन; ग्राम या वार्ड सचिवालय में पूछें"
+     }
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "name": {
+    "en": "a house",
+    "te": "ఇల్లు",
+    "hi": "घर"
+   },
+   "words": {
+    "latin": "hous(?:e|es|ing)\\b|home\\b|illu\\b|intiki|ghar\\b|makaan",
+    "local": "ఇల్లు|ఇంటి|గృహ|ఇళ్ళ|ఇళ్ల|घर|मकान|आवास"
+   },
+   "schemes": [
+    {
+     "name": "Housing for All (PMAY Urban and Gramin)",
+     "department": "HOU",
+     "doc": "file-2eb1f0138c",
+     "quote": "aims to complete 7.60 lakh houses by 2026, supported by PMAY-Urban and PMAY",
+     "about": {
+      "en": "help to build a house, in towns and in villages",
+      "te": "పట్టణాల్లో, గ్రామాల్లో ఇల్లు కట్టుకోవడానికి సహాయం",
+      "hi": "शहर और गाँव में घर बनाने की मदद"
+     }
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "name": {
+    "en": "your own work or business",
+    "te": "సొంత పని లేదా వ్యాపారం",
+    "hi": "अपना काम या कारोबार"
+   },
+   "words": {
+    "latin": "business\\w*|shop\\b|artisan\\w*|potter\\w*|tailor\\w*|carpenter\\w*|weaver\\w*|vendor\\w*|barber\\w*|washer\\w*|own work|my work|trade\\b|vyaparam|dhanda|karobar|job\\b",
+    "local": "వ్యాపార|దుకాణ|చేతి ?వృత్తి|కుమ్మరి|దర్జీ|టైలర్|వడ్రంగి|చేనేత|సొంత పని|కమ్మరి|कारोबार|दुकान|कारीगर|कुम्हार|दर्ज़?ी|बढ़ई|बुनकर|अपना काम|व्यापार"
+   },
+   "schemes": [
+    {
+     "name": "PM Vishwakarma",
+     "department": "INC",
+     "doc": "page-29a709045f",
+     "quote": "Artisans and craftspeople who are engaged in the 18 trades as mentioned in the Guidelines are eligible",
+     "about": {
+      "en": "loans, training and tools for 18 hand trades such as potter, tailor and carpenter",
+      "te": "కుమ్మరి, టైలర్, వడ్రంగి వంటి 18 చేతి వృత్తుల వారికి రుణం, శిక్షణ, పనిముట్లు",
+      "hi": "कुम्हार, दर्ज़ी, बढ़ई जैसे 18 हाथ के कामों के लिए कर्ज़, प्रशिक्षण और औज़ार"
+     }
+    },
+    {
+     "name": "PM SVANidhi",
+     "department": "MAU",
+     "doc": "file-2eb1f0138c",
+     "quote": "supported 5.21 lakh street vendors through the PM SVANidhi scheme",
+     "about": {
+      "en": "for people who sell on the street in towns",
+      "te": "పట్టణాల్లో వీధి వ్యాపారులకు",
+      "hi": "शहरों के रेहड़ी-पटरी वालों के लिए"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": {
+    "en": "health",
+    "te": "ఆరోగ్యం",
+    "hi": "स्वास्थ्य"
+   },
+   "words": {
+    "latin": "health|hospital\\w*|treatment|operation|illness|sick\\w*|medical|arogya\\w*|aarogya\\w*|ilaj",
+    "local": "ఆరోగ్య|వైద్య|ఆసుపత్రి|ఆపరేషన్|చికిత్స|स्वास्थ्य|इलाज|अस्पताल|ऑपरेशन|बीमारी"
+   },
+   "schemes": [
+    {
+     "name": "Dr. NTR Vaidya Seva",
+     "department": "HMF",
+     "doc": "file-2eb1f0138c",
+     "quote": "provides cashless healthcare to 1.43 crore families, covering 3,257 procedures",
+     "about": {
+      "en": "treatment without paying cash, for families in the scheme",
+      "te": "పథకంలో ఉన్న కుటుంబాలకు డబ్బు కట్టకుండా చికిత్స",
+      "hi": "योजना में शामिल परिवारों का बिना नकद इलाज"
+     }
+    },
+    {
+     "name": "ESI",
+     "department": "LAE",
+     "doc": "page-4eeffb117f",
+     "quote": "every employee in a covered establishment is insured",
+     "about": {
+      "en": "for workers whose employer is covered by ESI",
+      "te": "ESI పరిధిలో ఉన్న సంస్థల ఉద్యోగులకు",
+      "hi": "ESI में आने वाले संस्थानों के कर्मचारियों के लिए"
+     }
+    }
+   ]
+  },
+  {
+   "id": "women",
+   "name": {
+    "en": "a women's group",
+    "te": "మహిళా సంఘం",
+    "hi": "महिला समूह"
+   },
+   "words": {
+    "latin": "wom[ae]n\\w*|shg\\b|self.?help|dwacra|dwcra|mahila\\w*",
+    "local": "మహిళ|డ్వాక్రా|స్వయం సహాయ|महिला|स्वयं सहायता"
+   },
+   "schemes": [
+    {
+     "name": "Self-help groups (SERP)",
+     "department": "PRR",
+     "doc": "file-2eb1f0138c",
+     "quote": "actively promoting rural self- employment through Self-Help Groups",
+     "about": {
+      "en": "savings and loans through a group in the village",
+      "te": "గ్రామంలో సంఘం ద్వారా పొదుపు, రుణాలు",
+      "hi": "गाँव के समूह से बचत और कर्ज़"
+     }
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "name": {
+    "en": "legal help",
+    "te": "న్యాయ సహాయం",
+    "hi": "कानूनी मदद"
+   },
+   "words": {
+    "latin": "legal|lawyer\\w*|court\\w*|case\\b|nyaya\\w*|vakil",
+    "local": "న్యాయ|లాయర్|కోర్టు|కేసు|कानूनी|वकील|अदालत|मुकदम"
+   },
+   "schemes": [
+    {
+     "name": "Free legal aid",
+     "department": "LAW",
+     "doc": "page-0ebc50a0b4",
+     "quote": "A woman or a child",
+     "about": {
+      "en": "a free lawyer for the people the law names, such as women, children and disabled people",
+      "te": "మహిళలు, పిల్లలు, దివ్యాంగుల వంటి చట్టం చెప్పిన వారికి ఉచిత లాయర్",
+      "hi": "कानून में बताए लोगों, जैसे महिलाओं, बच्चों और दिव्यांगों के लिए मुफ़्त वकील"
+     }
+    }
+   ]
+  }
+ ]
+}

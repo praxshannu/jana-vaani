@@ -1,0 +1,548 @@
+# Law Department & Home Department: budget volume, 2026-27
+
+- Source: https://apfinance.gov.in/...Bud@et26-27/documents/Volume-III-3.pdf
+- Issued by: apfinance.gov.in
+- Published on: not stated
+- Covers: Andhra Pradesh
+
+## Law Department & Home Department: budget volume, 2026-27, page 4
+
+III DEMAND
+ADMINISTRATION OF JUSTICE
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+SUMMARY
+, LAW, SECRETARIAT
+Revenue
+2014 Administration of Justice .. 92.01 17,84.00 32,00.01
+- 2052 Secretariat - General
+Services
+15,12.02 19,14.74 23,71.61 23,71.84
+Gross Revenue 15,12.02 20,06.75 41,55.61 55,71.85
+Charged .. .. .. ..
+Voted 15,12.02 20,06.75 41,55.61 55,71.85
+- Deduct - Recoveries -2,28.92 .. .. ..
+Net Revenue 12,83.10 20,06.75 41,55.61 55,71.85
+Charged -1.07 .. .. ..
+Voted 12,84.17 20,06.75 41,55.61 55,71.85
+Capital
+g 4059 Capital Outlay on Public
+Works
+.. 0.01 0.01 30.88
+Gross Total LAW,
+SECRETARIAT
+15,12.02 20,06.76 41,55.62 56,02.73
+Charged .. .. .. ..
+Voted 15,12.02 20,06.76 41,55.62 56,02.73
+- Deduct - Recoveries -2,28.92 .. .. ..
+Net Total LAW,
+SECRETARIAT
+12,83.10 20,06.76 41,55.62 56,02.73
+Charged -1.07 .. .. ..
+Voted 12,84.17 20,06.76 41,55.62 56,02.73
+REGISTRAR GENERAL OF
+HIGH COURT
+Revenue
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+1352,49.38
+146,79.90
+2026-27
+2026-27
+1
+
+## Law Department & Home Department: budget volume, 2026-27, page 5
+
+III DEMAND
+ADMINISTRATION OF JUSTICE
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+2014 Administration of Justice 1314,71.79 1114,58.30 1113,66.49 1153,19.03
+2059 Public Works 5,12.19 6,50.00 74,88.78 30,00.00
+Gross Revenue 1319,83.98 1121,08.30 1188,55.27 1183,19.03
+Charged 153,34.92 135,12.15 142,82.90 146,79.90
+Voted 1166,49.06 985,96.15 1045,72.37 1036,39.13
+- Deduct - Recoveries -1.58 .. .. ..
+Net Revenue 1319,82.40 1121,08.30 1188,55.27 1183,19.03
+Charged 153,33.34 135,12.15 142,82.90 146,79.90
+Voted 1166,49.06 985,96.15 1045,72.37 1036,39.13
+Capital
+g 4059 Capital Outlay on Public
+Works
+1,65.33 150,00.00 189,25.04 180,50.00
+Gross Total REGISTRAR
+GENERAL OF HIGH COURT
+1321,49.31 1271,08.30 1377,80.31 1363,69.03
+Charged 153,34.92 135,12.15 142,82.90 146,79.90
+Voted 1168,14.39 1135,96.15 1234,97.41 1216,89.13
+- Deduct - Recoveries -1.58 .. .. ..
+Net Total REGISTRAR
+GENERAL OF HIGH COURT
+1321,47.73 1271,08.30 1377,80.31 1363,69.03
+Charged 153,33.34 135,12.15 142,82.90 146,79.90
+Voted 1168,14.39 1135,96.15 1234,97.41 1216,89.13
+q ADVOCATE GENERAL OF
+ANDHRA PRADESH
+Revenue
+2014 Administration of Justice 15,00.43 14,14.22 22,48.36 22,54.36
+q
+Total ADVOCATE
+GENERAL OF ANDHRA
+PRADESH
+15,00.43 14,14.22 22,48.36 22,54.36
+ANDHRA PRADESH STATE
+LEGAL SERVICES
+AUTHORITY
+Revenue
+2014 Administration of Justice 47,55.99 46,21.50 44,43.35 48,65.95
+2
+
+## Law Department & Home Department: budget volume, 2026-27, page 6
+
+III DEMAND
+ADMINISTRATION OF JUSTICE
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+Total ANDHRA PRADESH
+STATE LEGAL SERVICES
+AUTHORITY
+47,55.99 46,21.50 44,43.35 48,65.95
+ANDHRA PRADESH
+JUDICIAL ACADEMY
+Revenue
+2014 Administration of Justice 9,20.21 5,64.51 8,28.39 8,37.21
+Total ANDHRA PRADESH
+JUDICIAL ACADEMY
+9,20.21 5,64.51 8,28.39 8,37.21
+Gross Revenue DEMAND III 1406,72.63 1207,15.28 1305,30.98 1318,48.40
+Charged 153,34.92 135,12.15 142,82.90 146,79.90
+Voted 1253,37.71 1072,03.13 1162,48.08 1171,68.50
+- Deduct - Recoveries -2,30.50 .. .. ..
+Net Revenue DEMAND III 1404,42.13 1207,15.28 1305,30.98 1318,48.40
+Charged 153,32.27 135,12.15 142,82.90 146,79.90
+Voted 1251,09.86 1072,03.13 1162,48.08 1171,68.50
+Total Capital DEMAND III 1,65.33 150,00.01 189,25.05 180,80.88
+Gross Total DEMAND III 1408,37.96 1357,15.29 1494,56.03 1499,29.28
+Charged 153,34.92 135,12.15 142,82.90 146,79.90
+Voted 1255,03.04 1222,03.14 1351,73.13 1352,49.38
+- Deduct - Recoveries -2,30.50 .. .. ..
+Net Total DEMAND III 1406,07.46 1357,15.29 1494,56.03 1499,29.28
+Charged 153,32.27 135,12.15 142,82.90 146,79.90
+Voted 1252,75.19 1222,03.14 1351,73.13 1352,49.38
+3
+
+## Law Department & Home Department: budget volume, 2026-27, page 52
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+SUMMARY
+, HOME, SECRETARIAT
+Revenue
+- 2052 Secretariat - General
+Services
+8,31.23 8,45.53 8,78.89 8,26.68
+2055 Police 4,15.42 5,30.00 5,80.37 6,16.44
+Total Revenue 12,46.65 13,75.53 14,59.26 14,43.12
+Total HOME,
+SECRETARIAT
+12,46.65 13,75.53 14,59.26 14,43.12
+z
+DIRECTOR GENERAL AND
+INSPECTOR GENERAL OF
+POLICE
+Revenue
+2055 Police 5071,68.87 5137,40.22 5193,58.21 5556,53.36
+Gross Revenue 5071,68.87 5137,40.22 5193,58.21 5556,53.36
+Charged .. 0.20 0.20 0.20
+Voted 5071,68.87 5137,40.02 5193,58.01 5556,53.16
+- Deduct - Recoveries -1,07.77 .. .. ..
+Net Revenue 5070,61.10 5137,40.22 5193,58.21 5556,53.36
+Charged .. 0.20 0.20 0.20
+Voted 5070,61.10 5137,40.02 5193,58.01 5556,53.16
+Capital
+4055 Capital Outlay on Police 81,42.03 131,95.55 166,99.05 231,76.48
+Gross Capital 81,42.03 131,95.55 166,99.05 231,76.48
+- Deduct - Recoveries -5,28.92 .. .. ..
+Net Capital 76,13.11 131,95.55 166,99.05 231,76.48
+ESTIMATE OF THE AMOUNTS REQUIRED FOR EXPENDITURE IN
+DEMAND FOR GRANT (Voted)
+Total of Sums Charged
+9164,94.68
+0.20
+2026-27
+2026-27
+49
+
+## Law Department & Home Department: budget volume, 2026-27, page 53
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+z
+Gross Total DIRECTOR
+GENERAL AND
+INSPECTOR GENERAL OF
+POLICE
+5153,10.90 5269,35.77 5360,57.26 5788,29.84
+Charged .. 0.20 0.20 0.20
+Voted 5153,10.90 5269,35.57 5360,57.06 5788,29.64
+- Deduct - Recoveries -6,36.69 .. .. ..
+z
+Net Total DIRECTOR
+GENERAL AND
+INSPECTOR GENERAL OF
+POLICE
+5146,74.21 5269,35.77 5360,57.26 5788,29.84
+Charged .. 0.20 0.20 0.20
+Voted 5146,74.21 5269,35.57 5360,57.06 5788,29.64
+z
+DIRECTOR GENERAL AND
+INSPECTOR GENERAL OF
+PRISONS
+Revenue
+2056 Jails 220,67.38 226,12.88 213,23.07 228,97.76
+Gross Revenue 220,67.38 226,12.88 213,23.07 228,97.76
+- Deduct - Recoveries -3.18 .. .. ..
+Net Revenue 220,64.20 226,12.88 213,23.07 228,97.76
+Capital
+4070 Capital Outlay on Other
+Administrative Services
+30.09 40.01 9,07.01 90.00
+z
+Gross Total DIRECTOR
+GENERAL AND
+INSPECTOR GENERAL OF
+PRISONS
+220,97.47 226,52.89 222,30.08 229,87.76
+- Deduct - Recoveries -3.18 .. .. ..
+z
+Net Total DIRECTOR
+GENERAL AND
+INSPECTOR GENERAL OF
+PRISONS
+220,94.29 226,52.89 222,30.08 229,87.76
+PRINTING, STATIONERY
+AND STORES PURCHASE
+DEPARTMENT
+Revenue
+, 2058 Stationery and Printing 33,72.31 31,65.81 30,46.13 28,46.24
+50
+
+## Law Department & Home Department: budget volume, 2026-27, page 54
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+Capital
+4058 Capital Outlay on Stationery
+and Printing
+.. 0.01 2,32.46 0.01
+Total PRINTING,
+STATIONERY AND
+STORES PURCHASE
+DEPARTMENT
+33,72.31 31,65.82 32,78.59 28,46.25
+DIRECTOR GENERAL OF
+STATE DISASTER
+RESPONSE AND FIRE
+SERVICES
+Revenue
+2070 Other Administrative
+Services
+242,49.24 253,45.34 244,03.11 252,87.01
+Capital
+4070 Capital Outlay on Other
+Administrative Services
+.. 75,85.83 177,00.50 80.02
+Total DIRECTOR GENERAL
+OF STATE DISASTER
+RESPONSE AND FIRE
+SERVICES
+242,49.24 329,31.17 421,03.61 253,67.03
+SAINIK WELFARE
+DEPARTMENT
+Revenue
+2235 Social Security and Welfare 10,03.96 10,06.08 9,22.62 9,64.10
+Capital
+4235 Capital Outlay on Social
+Security and Welfare
+.. 3,92.00 1,00.00 3,63.17
+Total SAINIK WELFARE
+DEPARTMENT
+10,03.96 13,98.08 10,22.62 13,27.27
+POLICE ACADEMY
+Revenue
+2055 Police 6,18.05 6,20.59 9,65.63 9,84.97
+Capital
+4055 Capital Outlay on Police .. 5,00.10 0.01 5,00.01
+Total POLICE ACADEMY 6,18.05 11,20.69 9,65.64 14,84.98
+z INTELLIGENCE
+DEPARTMENT
+Revenue
+51
+
+## Law Department & Home Department: budget volume, 2026-27, page 55
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+2055 Police 354,77.75 360,37.34 374,78.94 412,57.32
+Capital
+4055 Capital Outlay on Police 99,56.80 42,26.32 56,46.32 31,09.21
+z Total INTELLIGENCE
+DEPARTMENT
+454,34.55 402,63.66 431,25.26 443,66.53
+HOME GUARDS
+Revenue
+2070 Other Administrative
+Services
+12,20.21 14,25.25 12,85.23 15,02.01
+Total HOME GUARDS 12,20.21 14,25.25 12,85.23 15,02.01
+f SPECIAL PROTECTION
+FORCE
+Revenue
+2055 Police 321,54.52 328,05.38 324,06.77 358,57.82
+Capital
+4055 Capital Outlay on Police 10.46 10.46 .. ..
+f Total SPECIAL
+PROTECTION FORCE
+321,64.98 328,15.84 324,06.77 358,57.82
+s GREY HOUNDS
+Revenue
+2055 Police 195,25.47 196,16.23 191,55.85 194,78.18
+Capital
+4055 Capital Outlay on Police 3,26.99 4,06.52 4,06.51 6,00.01
+s Total GREY HOUNDS 198,52.46 200,22.75 195,62.36 200,78.19
+ORGANISATION OF
+COUNTER TERRORIST
+OPERATIONS (OCTOPUS)
+Revenue
+2055 Police 73,19.75 74,37.44 71,42.09 73,40.36
+Capital
+4055 Capital Outlay on Police .. 2,62.93 2,49.82 3,50.00
+Total ORGANISATION OF
+COUNTER TERRORIST
+OPERATIONS (OCTOPUS)
+73,19.75 77,00.37 73,91.91 76,90.36
+52
+
+## Law Department & Home Department: budget volume, 2026-27, page 56
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+COMMISSIONER OF
+POLICE,
+VISAKHAPATNAM
+Revenue
+2055 Police 339,47.30 337,54.88 347,04.95 359,64.13
+Capital
+4055 Capital Outlay on Police .. 1,30.97 1,25.00 1,50.00
+Total COMMISSIONER OF
+POLICE,
+VISAKHAPATNAM
+339,47.30 338,85.85 348,29.95 361,14.13
+, COMMISSIONER OF
+POLICE, VIJAYAWADA
+Revenue
+2055 Police 328,91.15 327,94.29 357,20.92 356,40.02
+Capital
+4055 Capital Outlay on Police 67.34 5,47.02 2,50.00 3,00.00
+Total COMMISSIONER OF
+POLICE, VIJAYAWADA
+329,58.49 333,41.31 359,70.92 359,40.02
+PROSECUTIONS
+DEPARTMENT
+Revenue
+2014 Administration of Justice 44,68.85 51,10.56 43,10.75 49,28.51
+Total PROSECUTIONS
+DEPARTMENT
+44,68.85 51,10.56 43,10.75 49,28.51
+ANDHRA PRADESH CRIME
+INVESTIGATION
+DEPARTMENT
+Revenue
+2055 Police 106,44.39 114,69.89 108,99.56 120,20.09
+Capital
+4055 Capital Outlay on Police 3,46.01 2,83.82 2.84 10,00.00
+Total ANDHRA PRADESH
+CRIME INVESTIGATION
+DEPARTMENT
+109,90.40 117,53.71 109,02.40 130,20.09
+ANDHRA PRADESH
+SPECIAL POLICE
+Revenue
+53
+
+## Law Department & Home Department: budget volume, 2026-27, page 57
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+2055 Police 711,03.78 750,40.87 712,16.47 795,77.32
+Capital
+4055 Capital Outlay on Police .. .. 50.00 1,00.00
+Total ANDHRA PRADESH
+SPECIAL POLICE
+711,03.78 750,40.87 712,66.47 796,77.32
+q g {
+q ( )
+ELITE ANTI-NARCOTICS
+GROUP FOR LAW
+ENFORCEMENT (EAGLE)
+Revenue
+2055 Police .. 61,10.58 21,22.01 28,33.45
+Capital
+4055 Capital Outlay on Police .. 0.30 1,00.20 2,00.20
+q
+g {
+q ( )
+Total ELITE ANTI-
+NARCOTICS GROUP FOR
+LAW ENFORCEMENT
+(EAGLE)
+.. 61,10.88 22,22.21 30,33.65
+Gross Revenue DEMAND X 8084,79.63 8294,69.16 8279,21.57 8864,75.77
+Charged .. 0.20 0.20 0.20
+Voted 8084,79.63 8294,68.96 8279,21.37 8864,75.57
+- Deduct - Recoveries -1,10.95 .. .. ..
+Net Revenue DEMAND X 8083,68.68 8294,69.16 8279,21.57 8864,75.77
+Charged .. 0.20 0.20 0.20
+Voted 8083,68.68 8294,68.96 8279,21.37 8864,75.57
+Gross Capital DEMAND X 188,79.72 275,81.84 424,69.72 300,19.11
+- Deduct - Recoveries -5,28.92 .. .. ..
+Net Capital DEMAND X 183,50.80 275,81.84 424,69.72 300,19.11
+Gross Total DEMAND X 8273,59.35 8570,51.00 8703,91.29 9164,94.88
+Charged .. 0.20 0.20 0.20
+Voted 8273,59.35 8570,50.80 8703,91.09 9164,94.68
+- Deduct - Recoveries -6,39.87 .. .. ..
+Net Total DEMAND X 8267,19.48 8570,51.00 8703,91.29 9164,94.88
+54
+
+## Law Department & Home Department: budget volume, 2026-27, page 58
+
+X DEMAND
+HOME ADMINISTRATION
+SUMMARY ( f Rupees in Lakhs)
+HEAD OF ACCOUNT
+Accounts
+2024-25
+Budget
+Estimate
+2025-26
+Revised
+Estimate
+2025-26
+Budget
+Estimate
+2026-27
+Charged .. 0.20 0.20 0.20
+Voted 8267,19.48 8570,50.80 8703,91.09 9164,94.68
+55

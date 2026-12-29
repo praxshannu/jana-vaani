@@ -3,7 +3,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import speak from '../api/speak.js';
 import { apiAsk, apiHealth, historyFrom, withoutExchange } from '../src/lib/janaVaani.ts';
-import { tabFromHash } from '../src/lib/tabs.ts';
+import { detailFromHash, hashFor, tabFromHash } from '../src/lib/tabs.ts';
+import { byDepartment, spokenReport } from '../src/lib/reports.ts';
 import { siteCount } from '../src/lib/sites.ts';
 import { COPY } from '../src/lib/copy.ts';
 import { fakeSarvam, post } from './helpers.js';
@@ -55,6 +56,31 @@ test('the address names the page, and anything else is the chat', () => {
   assert.equal(tabFromHash('#explore'), 'explore');
   assert.equal(tabFromHash('#how'), 'how');
   for (const hash of ['', '#', '#ask', '#nonsense']) assert.equal(tabFromHash(hash), 'ask', hash);
+});
+
+test('a report has its own address, so it can be shared and Back works', () => {
+  assert.equal(tabFromHash('#reports'), 'reports');
+  assert.equal(tabFromHash('#reports/file-1a2b'), 'reports');
+  assert.equal(detailFromHash('#reports/file-1a2b'), 'file-1a2b');
+  assert.equal(detailFromHash('#reports'), null);
+  assert.equal(detailFromHash('#reports/<script>'), null);
+  assert.equal(hashFor('reports', 'file-1a2b'), 'reports/file-1a2b');
+});
+
+test('the spoken report fits what the voice takes, and is cut at a sentence', () => {
+  const report = { says: ['What it says.'], matters: ['Why it matters.'], changes: ['x '.repeat(1300) + 'end.'], uncertain: ['Unsure.'] };
+  const text = spokenReport(report);
+  assert.ok(text.length <= 2400);
+  assert.match(text, /^What it says\. Why it matters\./);
+  assert.match(text, /[.।]$/);
+});
+
+test('reports are found by words in the title, by department and by sort', () => {
+  const list = { departments: [{ code: 'HMF', reports: ['a', 'b'] }], reports: [{ id: 'a', title: 'Health budget', family: 'budget', issuer: 'x' }, { id: 'b', title: 'Hospital charter', family: 'charter', issuer: 'x' }, { id: 'c', title: 'Roads budget', family: 'budget', issuer: 'x' }] };
+  const ids = (filter) => byDepartment(list, filter).map((r) => r.id);
+  assert.deepEqual(ids({ department: 'HMF', family: '', query: '' }), ['a', 'b']);
+  assert.deepEqual(ids({ department: '', family: 'budget', query: '' }), ['a', 'c']);
+  assert.deepEqual(ids({ department: 'HMF', family: 'budget', query: 'health' }), ['a']);
 });
 
 test('two pages of one website count as one website', () => {

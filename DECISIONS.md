@@ -161,6 +161,21 @@ No API field was added.
 - The RTI draft is added for work that has not started, or when we had no record. Not for a person's own bill, nor for a question already answered.
 - The carry list is now in Telugu and Hindi too (this replaces "English in every language" above).
 
+## Reports and answer rules (30 December 2026, Praveen's instruction, overrides the PRD where they differ)
+
+- **Order of steps:** safety, "connect me", then `lib/answer/citizen.js` (money, words, audits, schemes, pages), then the earlier steps. These answers use no AI, so they cost nothing and cannot invent a figure.
+- **API:** `decision` gains `intent`, `intents`, `subject`, `figures`, `uncertainty`, `nextAction` and `secondaryReasons`. `memory` gains `subject` and `evidence`. `GET /api/reports` is new. Nothing was renamed or removed.
+- **`amounts` stays empty for state money.** Its card shows planned, spent and balance of one work in one year. State figures go in `decision.figures`, each with its stage and year.
+- **"Last year" means the financial year**, and it is always named. For 2025-26 only a revised estimate exists, so that is said and the last final accounts are shown too.
+- **Changes compare budget with budget**, never a budget with spending.
+- **A budget volume is kept in part:** only its summary pages, with their real page numbers. The report says how many pages are held.
+- **"Why is my pension stopped?" now asks which pension.** Before, it was taken as the welfare pension.
+- **A question that fits no office is asked about once**, instead of being sent to the District Panchayat Officer. Village matters still go there, as in the PRD.
+- **No place named** ("How much was spent on irrigation?"): the village figure and the state figure are both given, each with its name.
+- **Village and Ward Secretariats** use the budget line "Director, Swarna Gramam and Swarna Wardu". We take this to be their new name: please confirm.
+- **District tables are exempt from the phone number filter**, as a total in rupees has ten digits. The page must name at least 10 districts.
+- **Two papers are said to disagree** only when nearly the same line has one other amount. A looser rule gave 16 warnings, nearly all false.
+
 ## Knowledge collection and routing (30 December 2026, Praveen's instruction, overrides the PRD where they differ)
 
 Details: `docs/KNOWLEDGE_BASE.md`.

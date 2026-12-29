@@ -121,12 +121,14 @@ export default function App() {
 
   const listen = async (message: ChatMessage) => {
     if (speech.playing === message.id) return speech.stop();
+    if (mic.recording) return; // the mic would hear it
     speech.unlock();
     setNotice('');
     if (!(await speech.play(message.id, message.text, language))) setNotice(copy.voiceUnavailable);
   };
 
   const retry = async (failed: ChatMessage) => {
+    if (waiting) return;
     speech.unlock();
     setNotice('');
     say(await chat.retry(failed));
@@ -140,7 +142,7 @@ export default function App() {
       <div className="flex min-h-0 flex-1 justify-center">
         <div className={`relative min-w-0 flex-1 overflow-y-auto ${tab === 'ask' ? 'hidden lg:block' : ''}`}>
           <div className="mx-auto max-w-[880px]">
-            <ErrorBoundary key={tab} message={copy.loadFailed} action={copy.reload}>
+            <ErrorBoundary key={tab === 'explore' ? 'explore' : 'how'} message={copy.loadFailed} action={copy.reload}>
               <Suspense fallback={<Typing label={copy.waiting} />}>
                 {tab === 'explore' ? (
                   <Explore language={language} copy={copy} onAsk={askNow} onDraft={draft} />

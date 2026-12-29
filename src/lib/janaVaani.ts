@@ -120,11 +120,19 @@ export function withoutExchange(messages: ChatMessage[], replyId: number): ChatM
   return at < 1 ? messages : [...messages.slice(0, at - 1), ...messages.slice(at + 1)];
 }
 
+// Safari before 16 has no AbortSignal.timeout.
+function giveUpAfter(ms: number): AbortSignal {
+  if (AbortSignal.timeout) return AbortSignal.timeout(ms);
+  const controller = new AbortController();
+  setTimeout(() => controller.abort(), ms);
+  return controller.signal;
+}
+
 // The API is on the same site as the page, so every path is relative.
 async function request<T>(path: string, body?: unknown, timeoutMs = 40_000): Promise<T> {
   const form = body instanceof FormData;
   // Without a limit a lost connection would leave the chat waiting for ever.
-  const signal = AbortSignal.timeout(timeoutMs);
+  const signal = giveUpAfter(timeoutMs);
   const res = await fetch(
     path,
     body === undefined

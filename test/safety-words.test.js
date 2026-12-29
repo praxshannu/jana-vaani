@@ -25,6 +25,9 @@ test('a house on fire or a person being hurt is an emergency, in any of the lang
 test('ordinary questions that share those words are not emergencies', () => {
   for (const q of [
     'the street light is burning all day',
+    'వీధి దీపాలు తరచూ కాలిపోతున్నాయి',
+    'street light bulbs kaalipothunnayi',
+    'my car is burning too much petrol',
     'will this save me money',
     'save water campaign in our village',
     'is there an insurance scheme if my house is burning',
@@ -48,7 +51,7 @@ test('everyday words are not read as village names', () => {
 });
 
 test('real village names are still read as other villages', () => {
-  for (const q of ['roads in Vadlamudi', 'Gollakunta road', 'వడ్లమూడి రోడ్డు', 'works in Kollipara village', 'थोटा नहीं, कुरापाडु की सड़क']) {
+  for (const q of ['roads in Vadlamudi', 'Gollakunta road', 'roads in Cherukunta', 'Penakapadu road', 'పెనకాపాడు రోడ్డు', 'వడ్లమూడి రోడ్డు', 'works in Kollipara village', 'थोटा नहीं, कुरापाडु की सड़क']) {
     assert.equal(otherVillage(q), true, q);
   }
 });

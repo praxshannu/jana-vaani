@@ -19,6 +19,20 @@ test('every request to the backend gives up after a while', async () => {
   assert.ok(signals.every((s) => s instanceof AbortSignal), String(signals));
 });
 
+test('a browser without AbortSignal.timeout can still ask', async () => {
+  const { timeout } = AbortSignal;
+  AbortSignal.timeout = undefined;
+  globalThis.fetch = async (url, init) => {
+    assert.ok(init.signal instanceof AbortSignal);
+    return Response.json({ status: 'answered', reply: 'ok' });
+  };
+  try {
+    assert.equal((await apiAsk('road?', 'en', [])).reply, 'ok');
+  } finally {
+    AbortSignal.timeout = timeout;
+  }
+});
+
 const turns = [
   { id: 0, role: 'assistant', text: 'hello', greeting: true },
   { id: 1, role: 'user', text: 'first' },

@@ -130,7 +130,7 @@ No API field was added.
 
 - Kept, each opened and returning real documents: registration.ap.gov.in, prakasam.ap.gov.in, panchayat.gov.in, rti.dopt.gov.in, nfsa.gov.in, doe.gov.in, swachhbharatmission.ddws.gov.in. About 100 addresses were tried.
 - Each entry has `kb` (`ap` or `national`), `department`, and optionally `match` (which links to take) and `max` (new documents per run).
-- Left out: 16 AP district sites (expired certificates); dea.gov.in and pmkisan.gov.in (incomplete certificate chain); hmfw, gsws, apsirdpr and apagrisnet (no reply); rural.gov.in, mohfw, education and socialjustice (pages built by script, no links to read); apfinance.gov.in (its PDFs are on a non-government host); Palnadu, Bapatla and Kakinada (election papers, FIR lists).
+- Left out: 15 AP district sites (expired certificates); dea.gov.in and pmkisan.gov.in (incomplete certificate chain); hmfw, gsws, apsirdpr and apagrisnet (no reply); rural.gov.in, mohfw, education and socialjustice (pages built by script, no links to read); apfinance.gov.in (its PDFs are on a non-government host); Palnadu, Bapatla and Kakinada (election papers, FIR lists).
 - `robots.txt`: wildcards and allow lines are now understood. No file (4xx) means no rules; a file that cannot be read means the site is left alone.
 - The registration, RTI and expenditure sites do not answer GitHub's servers. We do not work around that: `npm run update` from India refreshes them.
 

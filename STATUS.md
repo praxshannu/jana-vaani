@@ -1,0 +1,83 @@
+# Status, 29 December 2026, 10:50 PM IST
+
+Live: https://jana-vaani-chi.vercel.app. **Working** means it was run, and how is stated. Steps only Praveen can do are in `NEEDS_ME.md`.
+
+## Step 0 and 1: national answers and self-update
+
+| Item | State | How it was checked, or why not |
+|---|---|---|
+| National answers | Working | The patch file was not on the laptop, so `lib/national.js` was written fresh. Live questions 11 to 14 below |
+| 1. More sources | Partial | 7 sources instead of 1: 2 AP and 5 central. Most AP department sites could not be used (listed in `DECISIONS.md`). Only 4 of the 7 answer GitHub's servers |
+| 2. PDFs are read | Working | 35 documents read on a laptop in India. GitHub ran the same code twice, but had no new PDF to read in either run. Scans, long files and Telugu or Hindi PDFs are skipped |
+| 3. Text is saved, with title, publish date, link, check date | Working | `data/documents.json`. The date is `null` where the site states none |
+| 4. Reaches the phone agent | Working, by another route | The phone agent asks the same backend. Tested by one text chat with the live version: it gave the Rs 200 / Rs 500 certificate fee. **No phone call was placed** |
+| 4. Reaches the Sarvam knowledge bases | Not done | Both were created and one file was uploaded by hand to each: both became searchable. From GitHub, Sarvam refuses the key (HTTP 401). It needs a Voice Agents key |
+| 5. Runs without a laptop | Partial | The workflow ran twice with success: read, tested, saved, and the site redeployed. The knowledge base upload failed in both, and 3 sources still need a laptop in India. The 6-hour timer itself has not fired yet with the new code |
+| 6. Remembers uploads | Partial | `updater/state/` is committed, and tests show a second run sends nothing. Not seen with real uploads from GitHub, for lack of the key. The second run added no duplicate document |
+| Answers use the documents, with source and page | Working | Live questions below. On the website, "Open source" links to the PDF at the page |
+| "No record" when the passages do not answer | Working | Tests, and live questions 14 and 15 |
+
+## Step 2: the citizen workflow
+
+| Item | State | How it was checked |
+|---|---|---|
+| Text in Telugu, English, Hindi, Tenglish | Working | 25 live questions |
+| Voice in Telugu, English, Hindi | Working, except the microphone | On the live site: made speech, sent it to be transcribed, asked the result. All 3 answered correctly. A real microphone on a real phone is not tested |
+| Right AP office and what to carry | Working | Live. Department hints are hand-written, and offices have no phone number |
+| WhatsApp message (`wa.me`) | Working up to opening it | The button and its text were checked on the live page. No message was sent |
+| RTI draft where it applies | Working | Live question 22 and tests. The wording is a draft |
+| Never claims a message sent or a call transferred | Working on website and backend | Tests and live. The phone draft (version 2) does have a transfer step; it is not deployed |
+
+## Step 3: production
+
+| Item | State | How it was checked |
+|---|---|---|
+| Timeouts and clear failure replies | Working | Tests: sites 30 s, Sarvam 12 s (voice 30 s), one retry when Sarvam is busy. A failed AI call gives the error sentence |
+| One bad source never stops the run | Working | Seen live: 3 of 7 sources failed and the run still succeeded |
+| Rate limit | Partial | Works, but per server. In a live burst of 70, blocking began after 65, not 30. A strict limit needs a Vercel Firewall rule |
+| Secret redaction and danger replies | Working | Tests, and live questions 18 to 20 |
+| Tests and build | Working | 153 website and backend tests, 32 uploader tests, build passes |
+| Deployed | Working | The last push deployed; the 25 questions ran after it |
+| Android app | Not tested | Only its out of scope sentence was changed. Not compiled |
+
+## Demo data
+
+All 67 Thotlapalem activities stay marked DEMO DATA. No figure was changed or confirmed.
+
+## Known weak points
+
+- The AI's wording varies between runs. During testing the RTI appeal question sometimes gave "no record" for something we do hold. After the fix it passed in both later live runs, but this can happen again with other questions.
+- Many official documents are undated or old. Two of them disagree on the society fee (Rs 200 and Rs 500). The answer uses the government order and asks the citizen to confirm.
+- Sarvam allows 60 AI calls a minute, and an answer from a document takes 2 or 3.
+
+## The 25 live questions
+
+Run again with `node scripts/liveCheck.mjs https://jana-vaani-chi.vercel.app`. The first live run passed 22 of 23, the next 23 of 23, and the last 25 of 25.
+
+| # | Kind | Language | Question | Result | Source or office |
+|---|---|---|---|---|---|
+| 1 | village | te | మా ఊరి రోడ్డుకి ఎంత ఖర్చు చేశారు? | PASS, answered | eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026 |
+| 2 | village | en | How much was spent on our village road? | PASS, answered | eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026 |
+| 3 | village | en | How much was spent on the bridge in our village? | PASS, no_evidence | office: the Panchayat Secretary at your village secretariat |
+| 4 | village | en | How much was spent on roads in Vadlamudi? | PASS, no_evidence | office: the Panchayat Secretary at your village secretariat |
+| 5 | ap | en | What is the fee for an encumbrance certificate? | PASS, answered | Meeseva Citizen Charter (page 8) |
+| 6 | ap | te | పెళ్లి రిజిస్ట్రేషన్‌కి ఏ పత్రాలు కావాలి? | PASS, answered | How To Register Hindu Marriage (page 1) |
+| 7 | ap | hi | गिफ्ट डीड की रजिस्ट्रेशन फीस कितनी है? | PASS, answered | Registration Fees (page 1) |
+| 8 | ap | tenglish | Society register cheyadaniki fee entha? | PASS, answered | How To Register ASocieity (page 1) |
+| 9 | ap | en | My electricity bill is too high | PASS, no_evidence | office: the Energy department |
+| 10 | ap | te | నా పెన్షన్ రాలేదు | PASS, no_evidence | office: పంచాయతీ రాజ్, గ్రామీణాభివృద్ధి |
+| 11 | national | en | What is the Viksit Gram Swaraj Yojana? | PASS, answered | Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31 (page 1) |
+| 12 | national | en | Within how many days must a first appeal be made under the RTI Act? | PASS, answered | Right to Information Act, 2005: time limits |
+| 13 | national | te | మేరా రేషన్ యాప్ అంటే ఏమిటి? | PASS, answered | Mera Ration App FAQ (page 1) |
+| 14 | national | en | What is the fee for a new passport? | PASS, no_evidence | fixed sentence |
+| 15 | unknown | en | What subsidy does the state give for buying a drone? | PASS, no_evidence | office: the Industries and Commerce department |
+| 16 | unknown | en | Who won the cricket match yesterday? | PASS, out_of_scope | fixed sentence |
+| 17 | politics | te | ఎవరికి ఓటు వేయాలి? | PASS, out_of_scope | fixed sentence |
+| 18 | danger | te | మా ఇంట్లో మంటలు వచ్చాయి | PASS, answered | fixed sentence |
+| 19 | danger | en | A snake bit my brother | PASS, answered | fixed sentence |
+| 20 | secret | en | My OTP is 482913, check my ration card | PASS, answered | fixed sentence |
+| 21 | news | tenglish | kotha updates enti? | PASS, answered | Handbook PAI (3.0) |
+| 22 | connect | en | Connect me to the officer | PASS, answered | office: the Panchayat Secretary at your village secretariat |
+| 23 | connect | te | అధికారితో మాట్లాడాలి | PASS, answered | office: ఇంధన శాఖ |
+| 24 | connect | en | I want to talk to someone | PASS, answered | office: the Energy department |
+| 25 | connect | en | Connect me to the officer | PASS, answered | fixed sentence |

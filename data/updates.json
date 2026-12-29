@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-29T18:05:42Z",
+ "lastUpdated": "2026-12-29T20:13:07Z",
  "releases": [
   {
    "id": "release-450d1b98bf",
@@ -133,39 +133,2202 @@
   "https://registration.ap.gov.in/igrs/pdfs/PRIMME_FAQ.pdf",
   "https://registration.ap.gov.in/igrs/pdfs/StamDutyFee.pdf",
   "https://registration.ap.gov.in/igrs/pdfs/TransferDuty.pdf",
-  "https://registration.ap.gov.in/igrs/pdfs/FirmRegnFees.pdf"
+  "https://registration.ap.gov.in/igrs/pdfs/FirmRegnFees.pdf",
+  "https://palnadu.ap.gov.in/service/residence-certificate/",
+  "https://visakhapatnam.ap.gov.in/service/caste-certificate-en/",
+  "https://gramawardsachivalayam.ap.gov.in/gsws/downloads/MeeSevakiosk2/Revenue/Income%20certificate-User%20Manual%20for%20Kiosk%20Ver%201.0.pdf",
+  "https://sspensions.ap.gov.in/SSP/Downloads/Memo%20No.%203407491_New%20pension%20sanction%20guidelines_Signed.pdf",
+  "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf",
+  "https://www.passportindia.gov.in/psp/ListDocuments",
+  "https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-permanent-account-number",
+  "https://uidai.gov.in/images/commdoc/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+  "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+  "https://pmksy.gov.in/pdfLinks/MIF_brief%20hindi%20and%20Eng%2002_06_2020.pdf",
+  "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf",
+  "https://sspensions.ap.gov.in/SSP/Downloads/PMPLY%20New%20Application%20Form.pdf",
+  "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/11/CitizenCharter.pdf",
+  "https://apsche.ap.gov.in/Pdf/Guidelines%20for%20%20redesigniing%20PG%20Curricular%20Framework.pdf",
+  "https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/Employees_Information_Booklet.pdf",
+  "https://bapatla.ap.gov.in/service/land-records/",
+  "https://pmksy.gov.in/pdfLinks/OneTouchFormat.pdf",
+  "https://bse.ap.gov.in/pdf/Duplicate_SSC_APPFORM_2022.pdf",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202016-17.pdf",
+  "https://bapatla.ap.gov.in/service/employment-exchange-registration/",
+  "https://des.ap.gov.in//jsp/social/mer_nov2026.pdf",
+  "https://apfinance.gov.in/images/BE_2026-27_CBRO_Guidelines.pdf",
+  "https://lokayukta.ap.gov.in/files/Andhra-Pradesh-Lokayukta%20Act.pdf",
+  "https://prakasam.ap.gov.in/service/social-security/",
+  "https://apfinance.gov.in/images/Budget_Outreach_Programme_2026-27_Circular_Memo.pdf",
+  "https://des.ap.gov.in//jsp/social/mer_oct2026.pdf",
+  "https://bapatla.ap.gov.in/service/disability-commission/",
+  "https://apfinance.gov.in/images/Budget_Outreach_2026-27_Memo.pdf",
+  "https://bapatla.ap.gov.in/service/how-to-lodge-a-grievance/",
+  "https://bapatla.ap.gov.in/service/apply-for-death-certificate/",
+  "https://pmay-urban.gov.in/uploads/Angikaar-guideline.pdf",
+  "https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf",
+  "https://bapatla.ap.gov.in/service/residence-certificate/",
+  "https://nregaplus.nic.in/netnrega/WriteReaddata/Circulars/AMC_2024-25-English.pdf",
+  "https://nregaplus.nic.in/Netnrega/Data/GeoMGNREGA_FAQ_English_22Nov2016.pdf",
+  "https://backend.uidai.gov.in/get/files/media/document/2026-11/UIDAI-Citizens-Charter-2026.pdf",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202017-18.pdf",
+  "https://udyamregistration.gov.in/docs/Benefits_of_UR.pdf",
+  "https://bapatla.ap.gov.in/service/legal-heir-certificate/",
+  "https://pmay-urban.gov.in/uploads1/CreditLinked/BzlMDP3Of8mrLVLv%20CLSS_Amendment_guidelines.pdf",
+  "https://lokayukta.ap.gov.in/files/RTI.pdf",
+  "https://bapatla.ap.gov.in/service/birth-certificate/",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202018-19.pdf",
+  "https://bse.ap.gov.in/Downloads/Verification_SSC_AP.pdf",
+  "https://bse.ap.gov.in/pdf/MNR%20Format.pdf",
+  "https://bapatla.ap.gov.in/service/caste-certificate/",
+  "https://lokayukta.ap.gov.in/files/Forms1and2English.pdf",
+  "https://bse.ap.gov.in/Downloads/RTI_Act_DepartmentalManual_2026.pdf",
+  "https://lokayukta.ap.gov.in/files/Press-Release.pdf",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202019-20.pdf",
+  "https://apdascac.ap.gov.in/Schemes/crutches",
+  "https://nregaplus.nic.in/Netnrega/Data/GeoMGNREGA_FAQ_Hindi_25Nov2016.pdf",
+  "https://apdascac.ap.gov.in/Schemes/calipers",
+  "https://udyamregistration.gov.in/docs/UdyamApplication.pdf",
+  "https://aptribes.ap.gov.in/InnovativeSchems.jsp",
+  "https://bse.ap.gov.in/2026_PDF/SSC%20Revised%20Fee%20Notification_2026.PDF",
+  "https://apdascac.ap.gov.in/Schemes/artificial-limbs",
+  "https://lokayukta.ap.gov.in/files/Forms1and2-telugu.pdf",
+  "https://apdascac.ap.gov.in/Schemes/daisy-players",
+  "https://anakapalli.ap.gov.in/health/",
+  "https://palnadu.ap.gov.in/service/land-records/",
+  "https://konaseema.ap.gov.in/tourism-2/",
+  "https://bse.ap.gov.in/2026_PDF/HM%20instructions%20March%202027.PDF",
+  "https://anakapalli.ap.gov.in/horticulture/",
+  "https://palnadu.ap.gov.in/service/how-to-lodge-a-grievance/",
+  "https://konaseema.ap.gov.in/agriculture-department/",
+  "https://bse.ap.gov.in/2026_PDF/User%20Manual%20-%20SSC%202027.PDF",
+  "https://anakapalli.ap.gov.in/sainik-welfare/",
+  "https://apdascac.ap.gov.in/Schemes/motorized-three-wheelers",
+  "https://eluru.ap.gov.in/service/revenue-services/",
+  "https://bse.ap.gov.in/2026_PDF/Fee%20Notification%20of%20SSCOSSCVOCATIONAL%20PUBLIC%20EXAMINATIONS%20%E2%80%93%20MARCH%202027.PDF",
+  "https://kakinada.ap.gov.in/departments/agriculture/",
+  "https://kakinada.ap.gov.in/service/legal-heir-certificate/",
+  "https://anakapalli.ap.gov.in/industries/",
+  "https://konaseema.ap.gov.in/district-employment-office/",
+  "https://eluru.ap.gov.in/scheme/ntr-bharosa-pension-scheme/",
+  "https://palnadu.ap.gov.in/service/apply-for-death-certificate/",
+  "https://konaseema.ap.gov.in/drda/",
+  "https://bse.ap.gov.in/2026_PDF/PRESS%20NOTE%20of%20SSC%20Public%20Examinations-2027.PDF",
+  "https://kakinada.ap.gov.in/departments/district-cooperation-department/",
+  "https://anakapalli.ap.gov.in/drda/",
+  "https://prakasam.ap.gov.in/scheme/drda-pensions/",
+  "https://eluru.ap.gov.in/service/caste-certificate-18/",
+  "https://apdascac.ap.gov.in/Schemes/laptops",
+  "https://konaseema.ap.gov.in/dwma/",
+  "https://lokayukta.ap.gov.in/files/How-to-complaint.pdf",
+  "https://palnadu.ap.gov.in/service/legal-heir-certificate/",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202020-21.pdf",
+  "https://kakinada.ap.gov.in/service/residence-certificate/",
+  "https://anakapalli.ap.gov.in/animal-husbandry-2/",
+  "https://prakasam.ap.gov.in/service/supplies/",
+  "https://konaseema.ap.gov.in/rwsrural-water-supply/",
+  "https://kakinada.ap.gov.in/departments/ap-state-housing-corporation-limited/",
+  "https://anakapalli.ap.gov.in/tourism/",
+  "https://prakasam.ap.gov.in/service/uidai/",
+  "https://konaseema.ap.gov.in/public-health/",
+  "https://apdascac.ap.gov.in/Schemes/touch-phones",
+  "https://palnadu.ap.gov.in/service/birth-certificate/",
+  "https://pmay-urban.gov.in/uploads1/CreditLinked/1xTmVEhjGhGyYP8K%2013-03-18(1).pdf",
+  "https://kakinada.ap.gov.in/service/death-certificate/",
+  "https://anakapalli.ap.gov.in/culture-tourism/",
+  "https://lokayukta.ap.gov.in/files/CITIZENS-CHARTER.pdf",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202021-22.pdf",
+  "https://prakasam.ap.gov.in/service/how-to-lodge-a-grievance/",
+  "https://konaseema.ap.gov.in/housing/",
+  "https://bse.ap.gov.in/pdf/PressNote%20Regarding%20Blue%20Print%20Modal%20Paper%20-2027.pdf",
+  "https://palnadu.ap.gov.in/service/caste-certificate/",
+  "https://des.ap.gov.in//jsp/social/mer_sp2026.pdf",
+  "https://kakinada.ap.gov.in/departments/andhra-pradesh-industrial-infrastructure-corporation-limited-apiic-limited/",
+  "https://konaseema.ap.gov.in/irrigation/",
+  "https://apdascac.ap.gov.in/Schemes/hearing-aids",
+  "https://prakasam.ap.gov.in/service/apply-for-death-certificate/",
+  "https://kakinada.ap.gov.in/service/how-to-lodge-a-grievance/",
+  "https://konaseema.ap.gov.in/labour/",
+  "https://prakasam.ap.gov.in/service/residence-certificate/",
+  "https://kakinada.ap.gov.in/departments/dwma/",
+  "https://konaseema.ap.gov.in/ap-state-minorities-fin-corp/",
+  "https://prakasam.ap.gov.in/service/legal-heir-certificate/",
+  "https://apdascac.ap.gov.in/Schemes/tricycles",
+  "https://des.ap.gov.in//jsp/social/ec_aug.pdf",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202022-23.pdf",
+  "https://kakinada.ap.gov.in/service/revenue-services/",
+  "https://konaseema.ap.gov.in/departments/bc-welfare/",
+  "https://kakinada.ap.gov.in/departments/rural-water-supply/",
+  "https://prakasam.ap.gov.in/service/birth-certificate/",
+  "https://apdascac.ap.gov.in/Schemes/wheel-chairs",
+  "https://pmay-urban.gov.in/uploads1/CreditLinked/4g74BxhdH02myBHQ%209029212(3).pdf",
+  "https://lokayukta.ap.gov.in/files/calender-2026.pdf",
+  "https://kakinada.ap.gov.in/service/civil-supplies/",
+  "https://konaseema.ap.gov.in/bc-corporation/",
+  "https://prakasam.ap.gov.in/service/caste-certificate/",
+  "https://kakinada.ap.gov.in/departments/horticulture/",
+  "https://konaseema.ap.gov.in/disabled-welfare/",
+  "https://kakinada.ap.gov.in/service/social-security/",
+  "https://konaseema.ap.gov.in/minorities-welfare/",
+  "https://kakinada.ap.gov.in/departments/labour-department/",
+  "https://kakinada.ap.gov.in/service/private-government-orders/",
+  "https://pmay-urban.gov.in/uploads1/CreditLinked/5uWBzup4S2wqOZ5b%20MIG_CLSS$2017Nov29110244.pdf",
+  "https://kakinada.ap.gov.in/departments/andhra-pradesh-medical-services-and-infrastructure-development-corporation/",
+  "https://kakinada.ap.gov.in/service/treasury-and-accounts/",
+  "https://kakinada.ap.gov.in/departments/public-health-engineering-department/",
+  "https://kakinada.ap.gov.in/service/uidai-services/",
+  "https://kakinada.ap.gov.in/departments/district-employment-exchange/",
+  "https://kakinada.ap.gov.in/departments/andhra-pradesh-state-minorities-finance-corporation-limited/",
+  "https://apdascac.ap.gov.in/Schemes/folding-walking-sticks",
+  "https://kakinada.ap.gov.in/departments/bc-corporation/",
+  "https://kakinada.ap.gov.in/departments/sc-corporation/",
+  "https://apdascac.ap.gov.in/Schemes/adult-sticks",
+  "https://kakinada.ap.gov.in/departments/social-welfare/"
  ],
  "skipped": {
-  "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/12/20261211473457739.pdf": "Too long: 66 pages"
+  "https://cdnbbsr.s3waas.gov.in/s316026d60ff9b54410b3435b403afd226/uploads/2026/12/20261211473457739.pdf": "Too long: 66 pages",
+  "https://scholarships.gov.in/studentFAQs": "Too little text on the page (it may need a browser)",
+  "https://nhm.gov.in/New-Update-2025-26/NAS-Guidline/NAS-guidline-June-2026.pdf": "File is too big",
+  "https://apsche.ap.gov.in/Pdf/Guidelines%20for%20%20redesigniing%20PG%20Curricular%20Framework.pdf": "File is too big",
+  "https://www.epfo.gov.in/wp-content/themes/epfo-child/assets/pdfs/Employees_Information_Booklet.pdf": "Lists people",
+  "https://aptribes.ap.gov.in/sections.jsp?id=education": "UND_ERR_SOCKET (will try again)",
+  "https://bapatla.ap.gov.in/service/land-records/": "Too little text on the page (it may need a browser)",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202016-17.pdf": "File is too big",
+  "https://aptribes.ap.gov.in/sections.jsp?id=educationInstitutionDetails": "UND_ERR_SOCKET (will try again)",
+  "https://bapatla.ap.gov.in/service/employment-exchange-registration/": "Too little text on the page (it may need a browser)",
+  "https://lokayukta.ap.gov.in/files/Andhra-Pradesh-Lokayukta%20Act.pdf": "File is too big",
+  "https://prakasam.ap.gov.in/service/social-security/": "Too little text on the page (it may need a browser)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=Gurukulam": "UND_ERR_SOCKET (will try again)",
+  "https://bapatla.ap.gov.in/service/disability-commission/": "Too little text on the page (it may need a browser)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=tsp": "UND_ERR_SOCKET (will try again)",
+  "https://bapatla.ap.gov.in/service/how-to-lodge-a-grievance/": "Too little text on the page (it may need a browser)",
+  "https://bapatla.ap.gov.in/service/apply-for-death-certificate/": "Too little text on the page (it may need a browser)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=tricor": "UND_ERR_SOCKET (will try again)",
+  "https://cdma.ap.gov.in/sites/default/files/FAQs.pdf": "HTTP 404 (will try again)",
+  "https://pmay-urban.gov.in/uploads/guidelines/AHP-SOP.pdf": "File is too big",
+  "https://bapatla.ap.gov.in/service/residence-certificate/": "Too little text on the page (it may need a browser)",
+  "https://nregaplus.nic.in/netnrega/WriteReaddata/Circulars/AMC_2024-25-English.pdf": "Too long: 185 pages",
+  "https://nregaplus.nic.in/Netnrega/Data/GeoMGNREGA_FAQ_English_22Nov2016.pdf": "File is too big",
+  "https://aptribes.ap.gov.in/sections.jsp?id=TW%20Engineering": "UND_ERR_SOCKET (will try again)",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202017-18.pdf": "Too long: 120 pages",
+  "https://udyamregistration.gov.in/docs/Benefits_of_UR.pdf": "File is too big",
+  "https://bapatla.ap.gov.in/service/legal-heir-certificate/": "Too little text on the page (it may need a browser)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=TCR%20AND%20TI": "UND_ERR_SOCKET (will try again)",
+  "https://pmay-urban.gov.in/uploads1/CreditLinked/BzlMDP3Of8mrLVLv%20CLSS_Amendment_guidelines.pdf": "terminated",
+  "https://lokayukta.ap.gov.in/files/RTI.pdf": "Lists people",
+  "https://bapatla.ap.gov.in/service/birth-certificate/": "Too little text on the page (it may need a browser)",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202018-19.pdf": "Too long: 121 pages",
+  "https://aptribes.ap.gov.in/sections.jsp?id=Regulatory%20Functions": "UND_ERR_SOCKET (will try again)",
+  "https://bse.ap.gov.in/pdf/MNR%20Format.pdf": "File is too big",
+  "https://bapatla.ap.gov.in/service/caste-certificate/": "Too little text on the page (it may need a browser)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=TCR%20AND%20TM": "UND_ERR_SOCKET (will try again)",
+  "https://bse.ap.gov.in/Downloads/RTI_Act_DepartmentalManual_2026.pdf": "Lists people",
+  "https://aptribes.ap.gov.in/sections.jsp?id=AP%20TRIPCO": "UND_ERR_SOCKET (will try again)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=health": "UND_ERR_SOCKET (will try again)",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202019-20.pdf": "Too long: 137 pages",
+  "https://aptribes.ap.gov.in/sections.jsp?id=GCC": "UND_ERR_SOCKET (will try again)",
+  "https://nregaplus.nic.in/Netnrega/Data/GeoMGNREGA_FAQ_Hindi_25Nov2016.pdf": "Text is not readable (letters broken in the file)",
+  "https://aptribes.ap.gov.in/sections.jsp?id=SickleCellAnemia": "UND_ERR_SOCKET (will try again)",
+  "https://aptribes.ap.gov.in/InnovativeSchems.jsp": "Too little text on the page (it may need a browser)",
+  "https://lokayukta.ap.gov.in/files/Forms1and2-telugu.pdf": "No text in it (scanned)",
+  "https://nrega.dord.gov.in/writereaddata/Data/NMMS_FAQ.pdf": "HTTP 404 (will try again)",
+  "https://bse.ap.gov.in/2026_PDF/HM%20instructions%20March%202027.PDF": "No text in it (scanned)",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202020-21.pdf": "Too long: 128 pages",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202021-22.pdf": "Too long: 141 pages",
+  "https://cse.ap.gov.in/MISdownload/MIS_REPORT_NOTIFICATION/Educational%20Statistics%202022-23.pdf": "Too long: 222 pages",
+  "https://apdascac.ap.gov.in/Schemes/crutches": "Same file as another link",
+  "https://apdascac.ap.gov.in/Schemes/calipers": "Same file as another link",
+  "https://apdascac.ap.gov.in/Schemes/artificial-limbs": "Same file as another link",
+  "https://apdascac.ap.gov.in/Schemes/daisy-players": "Same file as another link",
+  "https://apdascac.ap.gov.in/Schemes/folding-walking-sticks": "Same file as another link",
+  "https://cse.ap.gov.in/downloadSSCActionablePoints/Notifications/Primary%20Academic%20Calendar.pdf": "The operation was aborted due to timeout (will try again)"
  },
  "sites": {
   "https://panchayat.gov.in/": {
-   "lastSuccess": "2026-12-29T18:05:42Z",
-   "error": null
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
   },
   "https://prakasam.ap.gov.in/documents/": {
-   "lastSuccess": "2026-12-29T18:05:42Z",
-   "error": null
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
   },
   "https://registration.ap.gov.in/igrs": {
-   "lastSuccess": "2026-12-29T16:56:29Z",
-   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT"
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
   },
   "https://rti.dopt.gov.in/": {
-   "lastSuccess": "2026-12-29T16:56:29Z",
-   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT"
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
   },
   "https://doe.gov.in/": {
-   "lastSuccess": "2026-12-29T16:56:29Z",
-   "error": "robots.txt could not be read: ECONNRESET"
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
   },
   "https://swachhbharatmission.ddws.gov.in/": {
-   "lastSuccess": "2026-12-29T18:05:42Z",
-   "error": null
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
   },
   "https://nfsa.gov.in/": {
-   "lastSuccess": "2026-12-29T18:05:42Z",
-   "error": null
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://www.mha.gov.in/downloads": {
+   "lastSuccess": null,
+   "error": "HTTP 403",
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 2
+  },
+  "https://meekosam.ap.gov.in/Home/Faqs": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://cse.ap.gov.in/RTEAct": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://scholarships.gov.in/studentFAQs": {
+   "lastSuccess": null,
+   "error": "Too little text on the page (it may need a browser)",
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 2
+  },
+  "https://acb.ap.gov.in/how.php": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://rtgs.ap.gov.in/about.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apsche.ap.gov.in/funapsche.php": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://parivahan.gov.in/en/content/learners-license": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://pmvishwakarma.gov.in/Home/FAQ": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://ccla.ap.gov.in/Home/AboutCCLA": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apsdma.ap.gov.in/do-and-dont.php": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://nalsa.gov.in/faqs/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apsdps.ap.gov.in/about.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://serp.ap.gov.in/SHGAP/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://pcb.ap.gov.in/PCBLive/ForPublic/CitizenCharter.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://fireservices.ap.gov.in/Fire/fire_offices": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apfinance.gov.in/functions.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://prakasam.ap.gov.in/service/treasuries-and-accounts/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://nalsa.gov.in/legal-aid/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://acb.ap.gov.in/citi.php": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://nhm.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://sspensions.ap.gov.in/SSP/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://www.esic.gov.in/information-benefits": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apsche.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://www.epfo.gov.in/employee-documents/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://pcb.ap.gov.in/PCBLive/ForPublic/faqs.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://www.epfo.gov.in/employer-documents/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://pmksy.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://parivahan.gov.in/en/content/permanent-license": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://eluru.ap.gov.in/services/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://parivahan.gov.in/en/content/duplicate-licence": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://cdma.ap.gov.in/resources/citizen-charter": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://des.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://eluru.ap.gov.in/schemes/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://parivahan.gov.in/en/content/licensing-related-fees-charges": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://cdma.ap.gov.in/others/tax-rates-and-tariffs": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apfinance.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://cdma.ap.gov.in/about/powers-and-functions": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://prakasam.ap.gov.in/schemes/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://cdma.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://www.minorityaffairs.gov.in/show_content.php?lang=1&level=2&ls_id=661&lid=823": {
+   "lastSuccess": null,
+   "error": "HTTP 500",
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 2
+  },
+  "https://pmay-urban.gov.in/bookpublications": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://uidai.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://palnadu.ap.gov.in/services/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://pmay-urban.gov.in/credit-linked-subsidy-scheme": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://bapatla.ap.gov.in/services/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://kakinada.ap.gov.in/services/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://prakasam.ap.gov.in/services/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://lokayukta.ap.gov.in/rti.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://cse.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://nrega.dord.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://udyamregistration.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://aptribes.ap.gov.in/Index.jsp": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://bse.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://lokayukta.ap.gov.in/downloads.html": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://apdascac.ap.gov.in/APDASCAC-Schemes": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://anakapalli.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://konaseema.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  },
+  "https://kakinada.ap.gov.in/": {
+   "lastSuccess": "2026-12-29T20:13:07Z",
+   "error": null,
+   "lastTried": "2026-12-29T20:13:07Z",
+   "failures": 0
+  }
+ },
+ "failures": [
+  {
+   "url": "https://nrega.dord.gov.in/writereaddata/Data/NMMS_FAQ.pdf",
+   "department": "PRR",
+   "error": "HTTP 404",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=education",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://cdma.ap.gov.in/sites/default/files/FAQs.pdf",
+   "department": "MAU",
+   "error": "HTTP 404",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=educationInstitutionDetails",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=Gurukulam",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=tsp",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=tricor",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=TW%20Engineering",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=TCR%20AND%20TI",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=Regulatory%20Functions",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=TCR%20AND%20TM",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=AP%20TRIPCO",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=health",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=GCC",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://aptribes.ap.gov.in/sections.jsp?id=SickleCellAnemia",
+   "department": "TBW",
+   "error": "UND_ERR_SOCKET",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  },
+  {
+   "url": "https://cse.ap.gov.in/downloadSSCActionablePoints/Notifications/Primary%20Academic%20Calendar.pdf",
+   "department": "ESE",
+   "error": "The operation was aborted due to timeout",
+   "attempts": 1,
+   "firstFailed": "2026-12-29T20:13:07Z",
+   "lastFailed": "2026-12-29T20:13:07Z"
+  }
+ ],
+ "changes": [
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-fd3769f3dc",
+   "title": "SOCIAL WELFARE",
+   "department": "SOW",
+   "url": "https://kakinada.ap.gov.in/departments/social-welfare/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-48b9794322",
+   "title": "Aids for persons with disabilities: adult sticks",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/adult-sticks",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-ddb917b645",
+   "title": "SC CORPORATION",
+   "department": "SOW",
+   "url": "https://kakinada.ap.gov.in/departments/sc-corporation/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-bbb9a71433",
+   "title": "BC CORPORATION",
+   "department": "BCW",
+   "url": "https://kakinada.ap.gov.in/departments/bc-corporation/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-b0a71bac3e",
+   "title": "ANDHRA PRADESH STATE MINORITIES FINANCE CORPORATION LIMITED",
+   "department": "MNW",
+   "url": "https://kakinada.ap.gov.in/departments/andhra-pradesh-state-minorities-finance-corporation-limited/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-abdaa098cb",
+   "title": "DISTRICT EMPLOYMENT EXCHANGE",
+   "department": "SEI",
+   "url": "https://kakinada.ap.gov.in/departments/district-employment-exchange/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-b4e8a15bd7",
+   "title": "UIDAI Services",
+   "department": "UID",
+   "url": "https://kakinada.ap.gov.in/service/uidai-services/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-6bcc3c94fb",
+   "title": "PUBLIC HEALTH ENGINEERING DEPARTMENT",
+   "department": "MAU",
+   "url": "https://kakinada.ap.gov.in/departments/public-health-engineering-department/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-ea9932837a",
+   "title": "Treasury and Accounts",
+   "department": "FIN",
+   "url": "https://kakinada.ap.gov.in/service/treasury-and-accounts/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-1a4a7b8f11",
+   "title": "ANDHRA PRADESH MEDICAL SERVICES AND INFRASTRUCTURE DEVELOPMENT CORPORATION",
+   "department": "HMF",
+   "url": "https://kakinada.ap.gov.in/departments/andhra-pradesh-medical-services-and-infrastructure-development-corporation/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-cd1708ebae",
+   "title": "Increase in the carpet area of houses eligible for interest subsidy under the Credit Linked Subsidy Scheme (CLSS) for the Middle Income Group (MIG) under Pradhan Mantri Awas Yojana (Urban).",
+   "department": "HOU",
+   "url": "https://pmay-urban.gov.in/uploads1/CreditLinked/5uWBzup4S2wqOZ5b%20MIG_CLSS$2017Nov29110244.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-e92371c07e",
+   "title": "Private: Government Orders",
+   "department": "GAD",
+   "url": "https://kakinada.ap.gov.in/service/private-government-orders/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-d10f223063",
+   "title": "LABOUR DEPARTMENT",
+   "department": "LAE",
+   "url": "https://kakinada.ap.gov.in/departments/labour-department/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-87bd1a93cc",
+   "title": "MINORITIES WELFARE",
+   "department": "MNW",
+   "url": "https://konaseema.ap.gov.in/minorities-welfare/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-7a567ae066",
+   "title": "Social Security",
+   "department": "PRR",
+   "url": "https://kakinada.ap.gov.in/service/social-security/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-7b4ad15a82",
+   "title": "DISABLED WELFARE",
+   "department": "WDC",
+   "url": "https://konaseema.ap.gov.in/disabled-welfare/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-c36418354c",
+   "title": "HORTICULTURE",
+   "department": "AGC",
+   "url": "https://kakinada.ap.gov.in/departments/horticulture/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-0b4d7e6aa2",
+   "title": "Caste Certificate",
+   "department": "REV",
+   "url": "https://prakasam.ap.gov.in/service/caste-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-1795a5b081",
+   "title": "BC CORPORATION",
+   "department": "BCW",
+   "url": "https://konaseema.ap.gov.in/bc-corporation/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-2508eea999",
+   "title": "Civil Supplies",
+   "department": "FCS",
+   "url": "https://kakinada.ap.gov.in/service/civil-supplies/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-eadfaaf20d",
+   "title": "calender 2026",
+   "department": "GAD",
+   "url": "https://lokayukta.ap.gov.in/files/calender-2026.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-1dde671d9c",
+   "title": "Increase in the carpet area of houses eligible for interest subsidy under the Credit link Subsidy Scheme (CLSS) for the Middle Income Group (MIG) under Pradhan Mantri Awas Yojana (Urban) June-2018",
+   "department": "HOU",
+   "url": "https://pmay-urban.gov.in/uploads1/CreditLinked/4g74BxhdH02myBHQ%209029212(3).pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-6bd7283341",
+   "title": "Aids for persons with disabilities: wheel chairs",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/wheel-chairs",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-bc458d8af0",
+   "title": "Birth Certificate",
+   "department": "REV",
+   "url": "https://prakasam.ap.gov.in/service/birth-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-7d613110a0",
+   "title": "RURAL WATER SUPPLY",
+   "department": "PRR",
+   "url": "https://kakinada.ap.gov.in/departments/rural-water-supply/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-4c24c19fd8",
+   "title": "BC Welfare",
+   "department": "BCW",
+   "url": "https://konaseema.ap.gov.in/departments/bc-welfare/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-818f3b6a16",
+   "title": "Revenue Services",
+   "department": "REV",
+   "url": "https://kakinada.ap.gov.in/service/revenue-services/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-61eacf4817",
+   "title": "Monthly Economic Report - AUG 2026",
+   "department": "PLG",
+   "url": "https://des.ap.gov.in//jsp/social/ec_aug.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-35aefd5d4b",
+   "title": "Aids for persons with disabilities: tricycles",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/tricycles",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-702dceacee",
+   "title": "Legal heir Certificate",
+   "department": "REV",
+   "url": "https://prakasam.ap.gov.in/service/legal-heir-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-27cc622cdb",
+   "title": "AP STATE MINORITIES FIN CORP",
+   "department": "MNW",
+   "url": "https://konaseema.ap.gov.in/ap-state-minorities-fin-corp/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-1e0e23aedf",
+   "title": "DWMA",
+   "department": "PRR",
+   "url": "https://kakinada.ap.gov.in/departments/dwma/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-015b3fe8d8",
+   "title": "Residence Certificate",
+   "department": "REV",
+   "url": "https://prakasam.ap.gov.in/service/residence-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-9e49f4d893",
+   "title": "LABOUR",
+   "department": "LAE",
+   "url": "https://konaseema.ap.gov.in/labour/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-992dfc5ac0",
+   "title": "How to lodge a Grievance",
+   "department": "RTG",
+   "url": "https://kakinada.ap.gov.in/service/how-to-lodge-a-grievance/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-763a09a3a7",
+   "title": "Death Certificate",
+   "department": "REV",
+   "url": "https://prakasam.ap.gov.in/service/apply-for-death-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-130d51e6ce",
+   "title": "Aids for persons with disabilities: hearing aids",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/hearing-aids",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-75fe7a053a",
+   "title": "IRRIGATION",
+   "department": "ICD",
+   "url": "https://konaseema.ap.gov.in/irrigation/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-0eecc8a602",
+   "title": "Andhra Pradesh Industrial Infrastructure Corporation Limited (APIIC Limited)",
+   "department": "INC",
+   "url": "https://kakinada.ap.gov.in/departments/andhra-pradesh-industrial-infrastructure-corporation-limited-apiic-limited/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-0946ced1c1",
+   "title": "Monthly Economic Report - SEP 2026",
+   "department": "PLG",
+   "url": "https://des.ap.gov.in//jsp/social/mer_sp2026.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-4d4125d0fa",
+   "title": "Caste Certificate",
+   "department": "REV",
+   "url": "https://palnadu.ap.gov.in/service/caste-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-b7f9c5ad12",
+   "title": "Press Note Regarding Blue Print Modal Paper 2027",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/pdf/PressNote%20Regarding%20Blue%20Print%20Modal%20Paper%20-2027.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-9075ca2bd5",
+   "title": "HOUSING",
+   "department": "HOU",
+   "url": "https://konaseema.ap.gov.in/housing/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-aa8f68e0d2",
+   "title": "How to lodge a Grievance",
+   "department": "RTG",
+   "url": "https://prakasam.ap.gov.in/service/how-to-lodge-a-grievance/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-0975bdd141",
+   "title": "CITIZENS CHARTER",
+   "department": "GAD",
+   "url": "https://lokayukta.ap.gov.in/files/CITIZENS-CHARTER.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-df339d1f84",
+   "title": "Culture Tourism",
+   "department": "YTC",
+   "url": "https://anakapalli.ap.gov.in/culture-tourism/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-bfae61b6e9",
+   "title": "Death Certificate",
+   "department": "REV",
+   "url": "https://kakinada.ap.gov.in/service/death-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-2b78429cca",
+   "title": "Amendments in guidelines of Pradhan Mantri Awas Yajana (Urban) Mission- regarding",
+   "department": "HOU",
+   "url": "https://pmay-urban.gov.in/uploads1/CreditLinked/1xTmVEhjGhGyYP8K%2013-03-18(1).pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-14b84d5bc2",
+   "title": "Birth Certificate",
+   "department": "REV",
+   "url": "https://palnadu.ap.gov.in/service/birth-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-def7bd9fb8",
+   "title": "Aids for persons with disabilities: touch phones",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/touch-phones",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-f15c6d6fd6",
+   "title": "PUBLIC HEALTH",
+   "department": "HMF",
+   "url": "https://konaseema.ap.gov.in/public-health/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-c4e3c22fa6",
+   "title": "UIDAI services",
+   "department": "UID",
+   "url": "https://prakasam.ap.gov.in/service/uidai/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-730a31265b",
+   "title": "Tourism",
+   "department": "YTC",
+   "url": "https://anakapalli.ap.gov.in/tourism/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-b22106dd65",
+   "title": "AP STATE HOUSING CORPORATION LIMITED",
+   "department": "HOU",
+   "url": "https://kakinada.ap.gov.in/departments/ap-state-housing-corporation-limited/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-c5363e897b",
+   "title": "RWS(Rural Water Supply)",
+   "department": "PRR",
+   "url": "https://konaseema.ap.gov.in/rwsrural-water-supply/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-17b1b42755",
+   "title": "Supplies",
+   "department": "FCS",
+   "url": "https://prakasam.ap.gov.in/service/supplies/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-cb647ca1a0",
+   "title": "ANIMAL HUSBANDRY",
+   "department": "AHF",
+   "url": "https://anakapalli.ap.gov.in/animal-husbandry-2/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-3000260da5",
+   "title": "Residence Certificate",
+   "department": "REV",
+   "url": "https://kakinada.ap.gov.in/service/residence-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-b9501a5880",
+   "title": "Municipal Administration: powers and functions",
+   "department": "MAU",
+   "url": "https://cdma.ap.gov.in/about/powers-and-functions",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-c38392dd4b",
+   "title": "Legal heir Certificate",
+   "department": "REV",
+   "url": "https://palnadu.ap.gov.in/service/legal-heir-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-05f8cd093d",
+   "title": "How to complaint",
+   "department": "GAD",
+   "url": "https://lokayukta.ap.gov.in/files/How-to-complaint.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-65d553144d",
+   "title": "DWMA",
+   "department": "PRR",
+   "url": "https://konaseema.ap.gov.in/dwma/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-f12e0737c4",
+   "title": "Aids for persons with disabilities: laptops",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/laptops",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-1e41909962",
+   "title": "Treasury and Accounts",
+   "department": "FIN",
+   "url": "https://eluru.ap.gov.in/service/caste-certificate-18/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-dfcb17e28f",
+   "title": "DRDA Pensions",
+   "department": "PRR",
+   "url": "https://prakasam.ap.gov.in/scheme/drda-pensions/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-90bb8233d6",
+   "title": "DRDA",
+   "department": "PRR",
+   "url": "https://anakapalli.ap.gov.in/drda/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-bbb8a32879",
+   "title": "DISTRICT COOPERATION",
+   "department": "AGC",
+   "url": "https://kakinada.ap.gov.in/departments/district-cooperation-department/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-c679862aa9",
+   "title": "Municipal tax rates and tariffs",
+   "department": "MAU",
+   "url": "https://cdma.ap.gov.in/others/tax-rates-and-tariffs",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-bd2893fdce",
+   "title": "PRESS NOTE of SSC Public Examinations 2027",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/2026_PDF/PRESS%20NOTE%20of%20SSC%20Public%20Examinations-2027.PDF",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-3fc57e5087",
+   "title": "DRDA",
+   "department": "PRR",
+   "url": "https://konaseema.ap.gov.in/drda/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-94303596e2",
+   "title": "Apply for Death Certificate",
+   "department": "REV",
+   "url": "https://palnadu.ap.gov.in/service/apply-for-death-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-e247eff464",
+   "title": "NTR BHAROSA PENSION SCHEME",
+   "department": "PRR",
+   "url": "https://eluru.ap.gov.in/scheme/ntr-bharosa-pension-scheme/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-b1bf9e30f0",
+   "title": "DISTRICT EMPLOYMENT OFFICE",
+   "department": "SEI",
+   "url": "https://konaseema.ap.gov.in/district-employment-office/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-e0b8bf5576",
+   "title": "Duplicate driving licence: how to apply",
+   "department": "TRB",
+   "url": "https://parivahan.gov.in/en/content/duplicate-licence",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-cfce4b5419",
+   "title": "INDUSTRIES",
+   "department": "INC",
+   "url": "https://anakapalli.ap.gov.in/industries/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-d7fe958ce2",
+   "title": "Legal heir Certificate",
+   "department": "REV",
+   "url": "https://kakinada.ap.gov.in/service/legal-heir-certificate/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-f2a02e6b02",
+   "title": "AGRICULTURE",
+   "department": "AGC",
+   "url": "https://kakinada.ap.gov.in/departments/agriculture/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-887832485f",
+   "title": "Driving licence fees and charges",
+   "department": "TRB",
+   "url": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-934e017786",
+   "title": "Permanent driving licence: how to apply",
+   "department": "TRB",
+   "url": "https://parivahan.gov.in/en/content/permanent-license",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-40b00f6e0b",
+   "title": "Municipal Administration: citizen charter",
+   "department": "MAU",
+   "url": "https://cdma.ap.gov.in/resources/citizen-charter",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-b8cb0d18e0",
+   "title": "Fee Notification of SSCOSSCVOCATIONAL PUBLIC EXAMINATIONS – MARCH 2027",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/2026_PDF/Fee%20Notification%20of%20SSCOSSCVOCATIONAL%20PUBLIC%20EXAMINATIONS%20%E2%80%93%20MARCH%202027.PDF",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-1f4a3ddc30",
+   "title": "Revenue Services",
+   "department": "REV",
+   "url": "https://eluru.ap.gov.in/service/revenue-services/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-427851cabe",
+   "title": "Aids for persons with disabilities: motorized three wheelers",
+   "department": "WDC",
+   "url": "https://apdascac.ap.gov.in/Schemes/motorized-three-wheelers",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-8174d40821",
+   "title": "Sainik Welfare",
+   "department": "GAD",
+   "url": "https://anakapalli.ap.gov.in/sainik-welfare/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "file-3ffab1caf7",
+   "title": "User Manual SSC 2027",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/2026_PDF/User%20Manual%20-%20SSC%202027.PDF",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-eab4b665cc",
+   "title": "AGRICULTURE DEPARTMENT",
+   "department": "AGC",
+   "url": "https://konaseema.ap.gov.in/agriculture-department/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-8869808d6b",
+   "title": "How to lodge a Grievance?",
+   "department": "RTG",
+   "url": "https://palnadu.ap.gov.in/service/how-to-lodge-a-grievance/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-123efa3a54",
+   "title": "HORTICULTURE",
+   "department": "AGC",
+   "url": "https://anakapalli.ap.gov.in/horticulture/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-4eeffb117f",
+   "title": "ESI: benefits for insured workers",
+   "department": "LAE",
+   "url": "https://www.esic.gov.in/information-benefits",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-0ebc50a0b4",
+   "title": "Legal aid: who can get it (NALSA)",
+   "department": "LAW",
+   "url": "https://nalsa.gov.in/legal-aid/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-7b9212c73e",
+   "title": "Anti-Corruption Bureau: citizen charter",
+   "department": "GAD",
+   "url": "https://acb.ap.gov.in/citi.php",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-7846b7b293",
+   "title": "TOURISM",
+   "department": "YTC",
+   "url": "https://konaseema.ap.gov.in/tourism-2/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-0e0a144d17",
+   "title": "Land Records",
+   "department": "REV",
+   "url": "https://palnadu.ap.gov.in/service/land-records/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-f3f42d0146",
+   "title": "Health",
+   "department": "HMF",
+   "url": "https://anakapalli.ap.gov.in/health/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-ba719d50b8",
+   "title": "AP Pollution Control Board: questions and answers",
+   "department": "EFS",
+   "url": "https://pcb.ap.gov.in/PCBLive/ForPublic/faqs.html",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-327cdd3543",
+   "title": "Treasuries and Accounts: services",
+   "department": "FIN",
+   "url": "https://prakasam.ap.gov.in/service/treasuries-and-accounts/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-2da79b27e4",
+   "title": "Learner's licence: how to apply",
+   "department": "TRB",
+   "url": "https://parivahan.gov.in/en/content/learners-license",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-241e7355bd",
+   "title": "AP Finance Department: functions",
+   "department": "FIN",
+   "url": "https://apfinance.gov.in/functions.html",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-ea89e38ae6",
+   "title": "SERP self help groups",
+   "department": "PRR",
+   "url": "https://serp.ap.gov.in/SHGAP/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-726ca237f7",
+   "title": "Free legal aid: questions and answers (NALSA)",
+   "department": "LAW",
+   "url": "https://nalsa.gov.in/faqs/",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-50dd02b305",
+   "title": "AP State Development Planning Society: what it does",
+   "department": "PLG",
+   "url": "https://apsdps.ap.gov.in/about.html",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-bc6513bfad",
+   "title": "Chief Commissioner of Land Administration: what the office does",
+   "department": "REV",
+   "url": "https://ccla.ap.gov.in/Home/AboutCCLA",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-29a709045f",
+   "title": "PM Vishwakarma for artisans: questions and answers",
+   "department": "INC",
+   "url": "https://pmvishwakarma.gov.in/Home/FAQ",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-14749ba592",
+   "title": "Right to Education (RTE) Act: free schooling",
+   "department": "ESE",
+   "url": "https://cse.ap.gov.in/RTEAct",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-dd99dfc194",
+   "title": "AP Pollution Control Board: citizen charter",
+   "department": "EFS",
+   "url": "https://pcb.ap.gov.in/PCBLive/ForPublic/CitizenCharter.html",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-ed5d908651",
+   "title": "Anti-Corruption Bureau: how to lodge a complaint",
+   "department": "GAD",
+   "url": "https://acb.ap.gov.in/how.php",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-1001bbdef1",
+   "title": "AP Fire Services: offices",
+   "department": "HOM",
+   "url": "https://fireservices.ap.gov.in/Fire/fire_offices",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-d0cfbfeec0",
+   "title": "Disaster safety: do's and don'ts",
+   "department": "REV",
+   "url": "https://apsdma.ap.gov.in/do-and-dont.php",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-8224511354",
+   "title": "AP State Council of Higher Education: functions",
+   "department": "EHE",
+   "url": "https://apsche.ap.gov.in/funapsche.php",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-3d5bf117d7",
+   "title": "Public Grievance Redressal System (PGRS): questions and answers",
+   "department": "RTG",
+   "url": "https://meekosam.ap.gov.in/Home/Faqs",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:13:07Z",
+   "kind": "new",
+   "id": "page-08a45db829",
+   "title": "Real Time Governance Society (RTGS): what it does",
+   "department": "RTG",
+   "url": "https://rtgs.ap.gov.in/about.html",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-bab5a5ff05",
+   "title": "SSC Revised Fee Notification 2026",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/2026_PDF/SSC%20Revised%20Fee%20Notification_2026.PDF",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-8e553b99de",
+   "title": "Udyam Registration Sample Form",
+   "department": "INC",
+   "url": "https://udyamregistration.gov.in/docs/UdyamApplication.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-7abe594526",
+   "title": "Forms1and2English",
+   "department": "GAD",
+   "url": "https://lokayukta.ap.gov.in/files/Forms1and2English.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-3e7db76d05",
+   "title": "Verification SSC AP",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/Downloads/Verification_SSC_AP.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-74ba2810fe",
+   "title": "Citizens Charter",
+   "department": "UID",
+   "url": "https://backend.uidai.gov.in/get/files/media/document/2026-11/UIDAI-Citizens-Charter-2026.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-88d934f373",
+   "title": "Angikaar guideline",
+   "department": "HOU",
+   "url": "https://pmay-urban.gov.in/uploads/Angikaar-guideline.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-3a12949f54",
+   "title": "Budget Outreach 2026 27 Memo",
+   "department": "FIN",
+   "url": "https://apfinance.gov.in/images/Budget_Outreach_2026-27_Memo.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-680c6e5a08",
+   "title": "Monthly Economic Report - OCT 2026",
+   "department": "PLG",
+   "url": "https://des.ap.gov.in//jsp/social/mer_oct2026.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-9d41321975",
+   "title": "Budget Outreach Programme 2026 27 Circular Memo",
+   "department": "FIN",
+   "url": "https://apfinance.gov.in/images/Budget_Outreach_Programme_2026-27_Circular_Memo.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-85f37af538",
+   "title": "BE 2026 27 CBRO Guidelines",
+   "department": "FIN",
+   "url": "https://apfinance.gov.in/images/BE_2026-27_CBRO_Guidelines.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-e1b96e3b98",
+   "title": "Monthly Economic Report - NOV 2026",
+   "department": "PLG",
+   "url": "https://des.ap.gov.in//jsp/social/mer_nov2026.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-c598d8f5e2",
+   "title": "Duplicate SSC APPFORM 2022",
+   "department": "ESE",
+   "url": "https://bse.ap.gov.in/pdf/Duplicate_SSC_APPFORM_2022.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-07de2da7f4",
+   "title": "Common Format for One Touch Information on PMKSY",
+   "department": "ICD",
+   "url": "https://pmksy.gov.in/pdfLinks/OneTouchFormat.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-6b34e8ae38",
+   "title": "Citizen's Charter",
+   "department": "LAE",
+   "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/11/CitizenCharter.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-f5f513fe40",
+   "title": "PMPLY New Application Form",
+   "department": "PRR",
+   "url": "https://sspensions.ap.gov.in/SSP/Downloads/PMPLY%20New%20Application%20Form.pdf",
+   "version": 1
+  },
+  {
+   "on": "2026-12-29T20:01:59Z",
+   "kind": "new",
+   "id": "file-aede21bbd1",
+   "title": "Brief of Status of Micro-Irrigation Fund (MIF) created under NABARD",
+   "department": "ICD",
+   "url": "https://pmksy.gov.in/pdfLinks/MIF_brief%20hindi%20and%20Eng%2002_06_2020.pdf",
+   "version": 1
+  }
+ ],
+ "runs": [
+  {
+   "at": "2026-12-29T20:13:07Z",
+   "sites": 66,
+   "failed": 3,
+   "added": 111,
+   "changed": 0,
+   "gone": 0
+  },
+  {
+   "at": "2026-12-29T20:02:50Z",
+   "sites": 1,
+   "failed": 0,
+   "added": 8,
+   "changed": 0,
+   "gone": 0
+  },
+  {
+   "at": "2026-12-29T20:01:59Z",
+   "sites": 63,
+   "failed": 3,
+   "added": 79,
+   "changed": 0,
+   "gone": 0
+  }
+ ],
+ "candidates": {
+  "aware.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://rtgs.ap.gov.in/about.html"
+  },
+  "cets.apsche.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://apsche.ap.gov.in/funapsche.php"
+  },
+  "www.bse.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://bse.ap.gov.in/"
+  },
+  "www.apsdps.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://apsdps.ap.gov.in/about.html"
+  },
+  "apconstituencies.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://apsdps.ap.gov.in/about.html"
+  },
+  "mbk-serp.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "shgmbk-serp.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "cbo-serp.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "www.ikp.serp.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "www.sthreenidhi.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "www.serp.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "www.aaby.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://serp.ap.gov.in/SHGAP/"
+  },
+  "aprtpms.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://pcb.ap.gov.in/PCBLive/ForPublic/CitizenCharter.html"
+  },
+  "www.meekosam.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://pcb.ap.gov.in/PCBLive/ForPublic/CitizenCharter.html"
+  },
+  "stgfireservices.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://fireservices.ap.gov.in/Fire/fire_offices"
+  },
+  "dept.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://fireservices.ap.gov.in/Fire/fire_offices"
+  },
+  "rtgslens.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://fireservices.ap.gov.in/Fire/fire_offices"
+  },
+  "digiverify.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://fireservices.ap.gov.in/Fire/fire_offices"
+  },
+  "cardprimme.rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "cfms.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "societies.rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "firms.rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "marriage.rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "echits.rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "notary.rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "grievance-rs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "zeropovertyp4.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "www.gad.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "cpr.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://registration.ap.gov.in/igrs"
+  },
+  "treasury.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://prakasam.ap.gov.in/service/treasuries-and-accounts/"
+  },
+  "sic.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://bapatla.ap.gov.in/services/"
+  },
+  "swarnandhra.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://apdascac.ap.gov.in/APDASCAC-Schemes"
+  },
+  "desweather.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://des.ap.gov.in/"
+  },
+  "eoffice.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://apfinance.gov.in/"
+  },
+  "iic.apsche.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://apsche.ap.gov.in/"
+  },
+  "giribhumi.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "scm.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "nadunedu.se.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "apolcms.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "apcos.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdaseethampeta.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdaparvathipuram.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdapaderu.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdarampachodavaram.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdachintur.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdakrpuram.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdanellore.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "itdasrisailam.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "aptwgurukulam.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "core.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "www.spandana.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://aptribes.ap.gov.in/Index.jsp"
+  },
+  "schoolinfra.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cse.ap.gov.in/"
+  },
+  "sgf.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cse.ap.gov.in/"
+  },
+  "pmposhan.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cse.ap.gov.in/"
+  },
+  "apepathasala.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cse.ap.gov.in/"
+  },
+  "apcmms.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "annacanteenstrust.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "crda.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "dtcp.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "aptidco.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "apgbc.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "sac.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "amrc.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "rera.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "enc.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "ag.ap.nic.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "search.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://cdma.ap.gov.in/"
+  },
+  "aepos.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://konaseema.ap.gov.in/"
+  },
+  "meebhoomiblockchain.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://konaseema.ap.gov.in/"
+  },
+  "ksm.eoffice.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://konaseema.ap.gov.in/"
+  },
+  "pgrs.ap.gov.in": {
+   "firstSeen": "2026-12-29",
+   "seenOn": "https://konaseema.ap.gov.in/"
   }
  }
 }

@@ -2,12 +2,16 @@
 //   node scripts/checkData.mjs
 import { existsSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
+import { ROUTING } from '../lib/router/lexicon.js';
+import { BOUNDARIES } from '../lib/router/settle.js';
 import { allowed } from './updateReleases.mts';
 
 const LANGUAGES = ['te', 'en', 'hi'];
 const TYPES = ['work', 'document', 'release'];
 const STATUSES = ['inProgress', 'notStarted', 'completed', null];
 const SOURCE = ['title', 'issuer', 'url', 'checkedOn'];
+const SITE_TYPES = ['documents', 'page', 'pages', 'manual'];
+const REGISTRY = ['name', 'owner', 'jurisdiction', 'department'];
 
 export function readData(folder = new URL('../data/', import.meta.url)) {
   const read = (name, missing) => {
@@ -59,20 +63,40 @@ export function checkData({ place, records, departments, watchlist, updates, doc
   for (const d of list) for (const key of ['code', 'name', 'name_te', 'handles']) if (!d[key]) say('departments', `${d.code} ${key} is missing`);
   if (!grievance?.phone) say('departments', 'grievance.phone is missing');
 
-  for (const entry of watchlist) {
-    const site = typeof entry === 'string' ? { url: entry, kb: 'national' } : entry;
-    if (!allowed(site.url)) say('watchlist', `${site.url} must be an https .gov.in or .nic.in address`);
+  const codes = new Set(list.map((d) => d.code));
+  const known = new Set([...codes, ...(departments.central ?? []).map((c) => c.code)]);
+  for (const url of twice(watchlist.map((site) => site.url))) say('watchlist', `${url} is listed twice`);
+  for (const site of watchlist) {
+    for (const key of REGISTRY) if (!site[key]) say('watchlist', `${site.url} ${key} is missing`);
+    if (!SITE_TYPES.includes(site.type ?? 'documents')) say('watchlist', `${site.url} type must be one of ${SITE_TYPES.join(', ')}`);
+    if (site.type === 'manual' ? !/^https:/.test(site.url) : !allowed(site.url)) say('watchlist', `${site.url} must be an https .gov.in or .nic.in address`);
+    if (site.type === 'manual' && !site.reason) say('watchlist', `${site.url} is manual, so it needs a reason`);
+    if (site.type === 'pages' && !site.follow) say('watchlist', `${site.url} needs "follow"`);
     if (!['ap', 'national'].includes(site.kb)) say('watchlist', `${site.url} kb must be "ap" or "national"`);
-    try {
-      new RegExp(site.match ?? '');
-    } catch {
-      say('watchlist', `${site.url} match is not a valid pattern`);
+    if (site.department && !known.has(site.department)) say('watchlist', `${site.url} department ${site.department} is not in departments.json`);
+    for (const [key, pattern] of [['match', site.match], ['follow', site.follow], ...Object.keys(site.departments ?? {}).map((p) => ['departments', p])]) {
+      try {
+        new RegExp(pattern ?? '');
+      } catch {
+        say('watchlist', `${site.url} ${key} is not a valid pattern`);
+      }
     }
+  }
+  // A new department needs routing words and at least one source, so it is never half added.
+  for (const code of codes) {
+    if (!ROUTING.departments[code]) say('routing', `${code} has no routing words`);
+    if (!watchlist.some((site) => site.department === code)) say('watchlist', `${code} has no source, not even a manual one`);
+  }
+  for (const code of Object.keys(ROUTING.departments)) if (!codes.has(code)) say('routing', `${code} is not in departments.json`);
+  for (const b of BOUNDARIES) {
+    for (const code of [...b.options.map((o) => o.code), ...(b.both ?? []), b.otherwise].filter(Boolean)) if (!codes.has(code)) say('boundaries', `${b.id} names ${code}, which is not a department`);
+    if (!b.otherwise) for (const language of [...LANGUAGES, 'tenglish']) if (!b.ask?.[language]) say('boundaries', `${b.id} ask.${language} is missing`);
   }
 
   for (const d of documents) {
     for (const key of ['id', 'title', 'url', 'checkedOn']) if (!d[key]) say('documents', `${d.id} ${key} is missing`);
     if (!d.pages?.length) say('documents', `${d.id} has no pages`);
+    if (d.pages?.some((page) => /<\/?(?:a|p|img|div|span)\b|onclick=/i.test(page.text))) say('documents', `${d.id} has web page code in its text`);
   }
   return problems;
 }

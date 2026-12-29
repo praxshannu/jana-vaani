@@ -68,10 +68,13 @@ GitHub runs the same checks on every push (`.github/workflows/ci.yml`) and build
 |---|---|---|
 | Emergency, secret numbers, sick animal, politics, unclear | `lib/answer/safety.js` | no |
 | "Connect me", about the question before | `lib/answer/connect.js` | no |
+| Ask one missing detail, or route when the words settle the office | `lib/answer/settled.js`, `lib/router/` | no |
 | Village money, works, another village | `lib/answer/village.js` | no |
 | Pick records or a department, read official documents, write a reply, check every number | `lib/answer/ai.js` | yes |
 
-The API is `GET /api/health` and `POST /api/ask`, `/api/transcribe`, `/api/speak` (`JANA_VAANI_PRD.md` section 6).
+Each reply also says whether it answered, routed or asked, with its evidence and what is missing (`lib/answer/decision.js`). How collection, search and routing work: [docs/KNOWLEDGE_BASE.md](docs/KNOWLEDGE_BASE.md).
+
+The API is `GET /api/health`, `GET /api/sources` and `POST /api/ask`, `/api/transcribe`, `/api/speak` (`JANA_VAANI_PRD.md` section 6).
 
 | Folder | What is in it |
 |---|---|
@@ -86,8 +89,7 @@ The API is `GET /api/health` and `POST /api/ask`, `/api/transcribe`, `/api/speak
 
 Run `npm run check` after any of these. It names mistakes in data files.
 
-- **A website to read:** one entry in `data/watchlist.json` (`url`, `kb` of `ap` or `national`, `department`, and optionally `match` and `max`). Only `.gov.in` and `.nic.in`.
-- **A department or a routing hint:** `data/departments.json`.
+- **A website to read, a department or a routing hint:** see [docs/KNOWLEDGE_BASE.md](docs/KNOWLEDGE_BASE.md). No code changes.
 - **Records:** `data/records.json`. Never invent a figure; unverified ones stay `"isDemo": true`.
 - **Another village:** `data/place.json` (names, plan year, which spending was checked) and its records in `data/records.json`. Still tied to Andhra Pradesh and to one village at a time: the village-name endings in `lib/village/places.js`, the department list and the fixed sentences. `scripts/fetch_village.py` downloads road works only.
 - **A language:** `shared/languages.json` and `shared/sentences.json`, then the sentences in `lib/constants.js`, the page wording in `src/lib/copy.ts` and the word lists in `lib/`. `test/data.test.js` lists sentences that are still missing.
@@ -106,9 +108,10 @@ More: choices in `DECISIONS.md`, what was checked and how in `STATUS.md`, demo s
 - **Knowledge base upload:** GitHub needs a Voice Agents key (`NEEDS_ME.md`). Two test files are in; the other documents are not.
 - **The 6-hour timer:** every run so far was started by hand.
 - **Three sources** (registration.ap.gov.in, rti.dopt.gov.in, doe.gov.in) open from India only. Run `npm run update` on a laptop.
-- **Eight newer watch list pages** have been checked by hand, but no saved updater run has read them yet.
-- **Many AP department sites** could not be used: expired certificates, no reply, or pages with no readable documents. See `DECISIONS.md`.
-- **Document text:** English PDFs with real text only. Scans, long files and Telugu or Hindi PDFs are skipped.
+- **Seven departments have no official text yet:** Energy, EWS, Infrastructure, IT, Legislature, Public Enterprises and Tribal Welfare. They are routed, not answered.
+- **41 of 107 sources are manual:** expired certificates, no reply, pages drawn by a script, or an address outside `.gov.in` and `.nic.in`. Each has its reason in `data/watchlist.json`.
+- **Scans** need Tesseract with Telugu and Hindi, and then a person's approval. Long files and PDFs with broken letters are skipped.
+- **The real AI has been asked only 18 questions** with the new routing (`STATUS.md`). Few of them needed an answer from a document.
 - **Old documents:** many state no date. The reply says so and asks the citizen to confirm.
 - **Phone line:** answers from the same backend, but does not send `"channel": "phone"` yet, so callers get the longer website reply.
 - **Android app:** not tested on a phone or emulator.

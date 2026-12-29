@@ -1,44 +1,1544 @@
 [
-  {
-    "url": "https://registration.ap.gov.in/igrs",
-    "kb": "ap",
-    "department": "REV",
-    "match": "(FAQ|Fees?|TransferDuty|HowToRegister\\w+|StampDutyProcedure|SpecialMarriageProcedure)\\.pdf$",
-    "max": 10
-  },
-  {
-    "url": "https://prakasam.ap.gov.in/documents/",
-    "kb": "ap",
-    "department": "GWS",
-    "match": "Citizen Charter"
-  },
-  { "url": "https://panchayat.gov.in/", "kb": "national", "department": "PRR" },
-  {
-    "url": "https://rti.dopt.gov.in/",
-    "kb": "national",
-    "department": "GAD",
-    "match": "Amended\\)-English"
-  },
-  { "url": "https://nfsa.gov.in/", "kb": "national", "department": "FCS", "match": "FAQ" },
-  { "url": "https://doe.gov.in/", "kb": "national", "department": "FIN", "match": "8thcpc" },
-  {
-    "url": "https://swachhbharatmission.ddws.gov.in/",
-    "kb": "national",
-    "department": "PRR",
-    "match": "Guide_Line_Sanitation"
-  },
-  {
-    "url": "https://uidai.gov.in/",
-    "kb": "national",
-    "department": "UID",
-    "match": "Charter|FAQ",
-    "max": 3
-  },
-  { "url": "https://www.epfo.gov.in/employee-documents/", "kb": "national", "department": "LAB", "max": 3 },
-  { "url": "https://www.epfo.gov.in/employer-documents/", "kb": "national", "department": "LAB", "max": 3 },
-  { "url": "https://lokayukta.ap.gov.in/downloads.html", "kb": "ap", "department": "LOK", "max": 3 },
-  { "url": "https://lokayukta.ap.gov.in/rti.html", "kb": "ap", "department": "LOK", "max": 3 },
-  { "url": "https://pmay-urban.gov.in/bookpublications", "kb": "national", "department": "HOU", "max": 3 },
-  { "url": "https://pmay-urban.gov.in/credit-linked-subsidy-scheme", "kb": "national", "department": "HOU", "max": 3 },
-  { "url": "https://www.mha.gov.in/downloads", "kb": "national", "department": "MHA", "max": 3 }
+ {
+  "name": "Registration and Stamps: fees, FAQ and procedures",
+  "url": "https://registration.ap.gov.in/igrs",
+  "type": "documents",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "AP Registration and Stamps Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "faq",
+   "guideline"
+  ],
+  "match": "(FAQ|Fees?|TransferDuty|HowToRegister\\w+|StampDutyProcedure|SpecialMarriageProcedure)\\.pdf$",
+  "max": 10
+ },
+ {
+  "name": "MeeSeva citizen charter (Prakasam)",
+  "url": "https://prakasam.ap.gov.in/documents/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "GWS",
+  "owner": "Prakasam district administration",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "charter"
+  ],
+  "match": "Citizen Charter"
+ },
+ {
+  "name": "Panchayati Raj notices",
+  "url": "https://panchayat.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "PRR",
+  "owner": "Ministry of Panchayati Raj",
+  "jurisdiction": "India",
+  "kinds": [
+   "notice",
+   "order"
+  ]
+ },
+ {
+  "name": "RTI Act text",
+  "url": "https://rti.dopt.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "GAD",
+  "owner": "Department of Personnel and Training",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "match": "Amended\\)-English"
+ },
+ {
+  "name": "Mera Ration FAQ",
+  "url": "https://nfsa.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "FCS",
+  "owner": "Department of Food and Public Distribution",
+  "jurisdiction": "India",
+  "kinds": [
+   "faq"
+  ],
+  "match": "FAQ"
+ },
+ {
+  "name": "Pay commission orders",
+  "url": "https://doe.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "FIN",
+  "owner": "Department of Expenditure",
+  "jurisdiction": "India",
+  "kinds": [
+   "order"
+  ],
+  "match": "8thcpc"
+ },
+ {
+  "name": "Swachh Bharat guidelines",
+  "url": "https://swachhbharatmission.ddws.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "PRR",
+  "owner": "Department of Drinking Water and Sanitation",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "match": "Guide_Line_Sanitation"
+ },
+ {
+  "name": "Aadhaar charter and FAQ",
+  "url": "https://uidai.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "UID",
+  "owner": "UIDAI",
+  "jurisdiction": "India",
+  "kinds": [
+   "charter",
+   "faq"
+  ],
+  "match": "Charter|FAQ",
+  "max": 3
+ },
+ {
+  "name": "EPF papers for employees",
+  "url": "https://www.epfo.gov.in/employee-documents/",
+  "type": "documents",
+  "kb": "national",
+  "department": "LAE",
+  "owner": "EPFO",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3,
+  "match": "FAQ|Charter|Scheme|Form"
+ },
+ {
+  "name": "EPF papers for employers",
+  "url": "https://www.epfo.gov.in/employer-documents/",
+  "type": "documents",
+  "kb": "national",
+  "department": "LAE",
+  "owner": "EPFO",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3,
+  "match": "FAQ|Charter|Scheme|Circular"
+ },
+ {
+  "name": "Lokayukta forms and rules",
+  "url": "https://lokayukta.ap.gov.in/downloads.html",
+  "type": "documents",
+  "kb": "ap",
+  "department": "GAD",
+  "owner": "AP Lokayukta",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3,
+  "match": "Form|\\bAct\\b|Rules?\\b|RTI Act"
+ },
+ {
+  "name": "Lokayukta RTI papers",
+  "url": "https://lokayukta.ap.gov.in/rti.html",
+  "type": "documents",
+  "kb": "ap",
+  "department": "GAD",
+  "owner": "AP Lokayukta",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3,
+  "match": "Form|\\bAct\\b|Rules?\\b|RTI Act"
+ },
+ {
+  "name": "PMAY Urban publications",
+  "url": "https://pmay-urban.gov.in/bookpublications",
+  "type": "documents",
+  "kb": "national",
+  "department": "HOU",
+  "owner": "Ministry of Housing and Urban Affairs",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3,
+  "match": "FAQ|guideline|eligib|brochure"
+ },
+ {
+  "name": "PMAY Urban interest subsidy",
+  "url": "https://pmay-urban.gov.in/credit-linked-subsidy-scheme",
+  "type": "documents",
+  "kb": "national",
+  "department": "HOU",
+  "owner": "Ministry of Housing and Urban Affairs",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3,
+  "match": "FAQ|guideline|eligib|brochure"
+ },
+ {
+  "name": "Home Ministry downloads",
+  "url": "https://www.mha.gov.in/downloads",
+  "type": "documents",
+  "kb": "national",
+  "department": "MHA",
+  "owner": "Ministry of Home Affairs",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "max": 3
+ },
+ {
+  "name": "PGRS (Meekosam) questions and answers",
+  "url": "https://meekosam.ap.gov.in/Home/Faqs",
+  "type": "page",
+  "kb": "ap",
+  "department": "RTG",
+  "owner": "Real Time Governance Society",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "faq"
+  ],
+  "title": "Public Grievance Redressal System (PGRS): questions and answers"
+ },
+ {
+  "name": "Real Time Governance Society: what it does",
+  "url": "https://rtgs.ap.gov.in/about.html",
+  "type": "page",
+  "kb": "ap",
+  "department": "RTG",
+  "owner": "Real Time Governance Society",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "Real Time Governance Society (RTGS): what it does"
+ },
+ {
+  "name": "Anti-Corruption Bureau: how to complain",
+  "url": "https://acb.ap.gov.in/how.php",
+  "type": "page",
+  "kb": "ap",
+  "department": "GAD",
+  "owner": "AP Anti-Corruption Bureau",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "title": "Anti-Corruption Bureau: how to lodge a complaint"
+ },
+ {
+  "name": "Anti-Corruption Bureau: citizen charter",
+  "url": "https://acb.ap.gov.in/citi.php",
+  "type": "page",
+  "kb": "ap",
+  "department": "GAD",
+  "owner": "AP Anti-Corruption Bureau",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "charter"
+  ],
+  "title": "Anti-Corruption Bureau: citizen charter"
+ },
+ {
+  "name": "Pollution Control Board: citizen charter",
+  "url": "https://pcb.ap.gov.in/PCBLive/ForPublic/CitizenCharter.html",
+  "type": "page",
+  "kb": "ap",
+  "department": "EFS",
+  "owner": "AP Pollution Control Board",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "charter"
+  ],
+  "title": "AP Pollution Control Board: citizen charter"
+ },
+ {
+  "name": "Pollution Control Board: questions and answers",
+  "url": "https://pcb.ap.gov.in/PCBLive/ForPublic/faqs.html",
+  "type": "page",
+  "kb": "ap",
+  "department": "EFS",
+  "owner": "AP Pollution Control Board",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "faq"
+  ],
+  "title": "AP Pollution Control Board: questions and answers"
+ },
+ {
+  "name": "Municipal citizen charter",
+  "url": "https://cdma.ap.gov.in/resources/citizen-charter",
+  "type": "page",
+  "kb": "ap",
+  "department": "MAU",
+  "owner": "Commissioner and Director of Municipal Administration",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "charter"
+  ],
+  "title": "Municipal Administration: citizen charter"
+ },
+ {
+  "name": "Municipal tax rates and tariffs",
+  "url": "https://cdma.ap.gov.in/others/tax-rates-and-tariffs",
+  "type": "page",
+  "kb": "ap",
+  "department": "MAU",
+  "owner": "Commissioner and Director of Municipal Administration",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Municipal tax rates and tariffs"
+ },
+ {
+  "name": "Municipal powers and functions",
+  "url": "https://cdma.ap.gov.in/about/powers-and-functions",
+  "type": "page",
+  "kb": "ap",
+  "department": "MAU",
+  "owner": "Commissioner and Director of Municipal Administration",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "Municipal Administration: powers and functions"
+ },
+ {
+  "name": "Municipal FAQ",
+  "url": "https://cdma.ap.gov.in/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "MAU",
+  "owner": "Commissioner and Director of Municipal Administration",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "faq"
+  ],
+  "match": "FAQs"
+ },
+ {
+  "name": "Aids for persons with disabilities",
+  "url": "https://apdascac.ap.gov.in/APDASCAC-Schemes",
+  "type": "pages",
+  "kb": "ap",
+  "department": "WDC",
+  "owner": "AP Differently Abled and Senior Citizens Assistance Corporation",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "follow": "/Schemes/",
+  "max": 12
+ },
+ {
+  "name": "Right to Education Act",
+  "url": "https://cse.ap.gov.in/RTEAct",
+  "type": "page",
+  "kb": "ap",
+  "department": "ESE",
+  "owner": "Commissioner of School Education",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Right to Education (RTE) Act: free schooling"
+ },
+ {
+  "name": "School education circulars and calendars",
+  "url": "https://cse.ap.gov.in/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "ESE",
+  "owner": "Commissioner of School Education",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "notice",
+   "statistics"
+  ],
+  "match": "Academic|Notification",
+  "max": 4
+ },
+ {
+  "name": "SSC certificates and forms",
+  "url": "https://bse.ap.gov.in/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "ESE",
+  "owner": "AP Board of Secondary Education",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "form",
+   "guideline"
+  ],
+  "match": "Duplicate|Verification|Re ?Verif|MNR|Fee",
+  "max": 5
+ },
+ {
+  "name": "Council of Higher Education: functions",
+  "url": "https://apsche.ap.gov.in/funapsche.php",
+  "type": "page",
+  "kb": "ap",
+  "department": "EHE",
+  "owner": "AP State Council of Higher Education",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "AP State Council of Higher Education: functions"
+ },
+ {
+  "name": "Higher education notifications",
+  "url": "https://apsche.ap.gov.in/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "EHE",
+  "owner": "AP State Council of Higher Education",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "notice",
+   "order"
+  ],
+  "match": "(admission|guideline|scholarship|fee)[^/]*\\.pdf|scholarship|admission",
+  "max": 5
+ },
+ {
+  "name": "Finance Department: functions",
+  "url": "https://apfinance.gov.in/functions.html",
+  "type": "page",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "AP Finance Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "AP Finance Department: functions"
+ },
+ {
+  "name": "Budget orders and circulars",
+  "url": "https://apfinance.gov.in/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "AP Finance Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "budget",
+   "order"
+  ],
+  "match": "Budget|BE_",
+  "max": 5
+ },
+ {
+  "name": "Treasuries and accounts (Prakasam)",
+  "url": "https://prakasam.ap.gov.in/service/treasuries-and-accounts/",
+  "type": "page",
+  "kb": "ap",
+  "department": "FIN",
+  "owner": "Prakasam district administration",
+  "jurisdiction": "Prakasam district",
+  "kinds": [
+   "service"
+  ],
+  "title": "Treasuries and Accounts: services"
+ },
+ {
+  "name": "State Development Planning Society",
+  "url": "https://apsdps.ap.gov.in/about.html",
+  "type": "page",
+  "kb": "ap",
+  "department": "PLG",
+  "owner": "AP State Development Planning Society",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "AP State Development Planning Society: what it does"
+ },
+ {
+  "name": "Monthly economic reports",
+  "url": "https://des.ap.gov.in/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "PLG",
+  "owner": "Directorate of Economics and Statistics",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "statistics"
+  ],
+  "match": "Monthly Economic|mer_",
+  "max": 2
+ },
+ {
+  "name": "Land administration (CCLA)",
+  "url": "https://ccla.ap.gov.in/Home/AboutCCLA",
+  "type": "page",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Chief Commissioner of Land Administration",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "Chief Commissioner of Land Administration: what the office does"
+ },
+ {
+  "name": "Disaster safety advice",
+  "url": "https://apsdma.ap.gov.in/do-and-dont.php",
+  "type": "page",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "AP State Disaster Management Authority",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Disaster safety: do's and don'ts"
+ },
+ {
+  "name": "Palnadu district: citizen services",
+  "url": "https://palnadu.ap.gov.in/services/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Palnadu district administration",
+  "jurisdiction": "Palnadu district",
+  "kinds": [
+   "service"
+  ],
+  "follow": "/service/",
+  "max": 12,
+  "departments": {
+   "caste|residence|birth|death|heir|revenue|land|income": "REV",
+   "grievance": "RTG",
+   "suppl": "FCS",
+   "uidai": "UID",
+   "social-security|pension": "PRR",
+   "treasur": "FIN",
+   "employment": "SEI",
+   "disab": "WDC",
+   "private-government": "GAD"
+  }
+ },
+ {
+  "name": "Prakasam district: citizen services",
+  "url": "https://prakasam.ap.gov.in/services/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Prakasam district administration",
+  "jurisdiction": "Prakasam district",
+  "kinds": [
+   "service"
+  ],
+  "follow": "/service/",
+  "max": 12,
+  "departments": {
+   "caste|residence|birth|death|heir|revenue|land|income": "REV",
+   "grievance": "RTG",
+   "suppl": "FCS",
+   "uidai": "UID",
+   "social-security|pension": "PRR",
+   "treasur": "FIN",
+   "employment": "SEI",
+   "disab": "WDC",
+   "private-government": "GAD"
+  }
+ },
+ {
+  "name": "Kakinada district: citizen services",
+  "url": "https://kakinada.ap.gov.in/services/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Kakinada district administration",
+  "jurisdiction": "Kakinada district",
+  "kinds": [
+   "service"
+  ],
+  "follow": "/service/",
+  "max": 12,
+  "departments": {
+   "caste|residence|birth|death|heir|revenue|land|income": "REV",
+   "grievance": "RTG",
+   "suppl": "FCS",
+   "uidai": "UID",
+   "social-security|pension": "PRR",
+   "treasur": "FIN",
+   "employment": "SEI",
+   "disab": "WDC",
+   "private-government": "GAD"
+  }
+ },
+ {
+  "name": "Bapatla district: citizen services",
+  "url": "https://bapatla.ap.gov.in/services/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Bapatla district administration",
+  "jurisdiction": "Bapatla district",
+  "kinds": [
+   "service"
+  ],
+  "follow": "/service/",
+  "max": 12,
+  "departments": {
+   "caste|residence|birth|death|heir|revenue|land|income": "REV",
+   "grievance": "RTG",
+   "suppl": "FCS",
+   "uidai": "UID",
+   "social-security|pension": "PRR",
+   "treasur": "FIN",
+   "employment": "SEI",
+   "disab": "WDC",
+   "private-government": "GAD"
+  }
+ },
+ {
+  "name": "Eluru district: citizen services",
+  "url": "https://eluru.ap.gov.in/services/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Eluru district administration",
+  "jurisdiction": "Eluru district",
+  "kinds": [
+   "service"
+  ],
+  "follow": "/service/",
+  "max": 12,
+  "departments": {
+   "caste|residence|birth|death|heir|revenue|land|income": "REV",
+   "grievance": "RTG",
+   "suppl": "FCS",
+   "uidai": "UID",
+   "social-security|pension": "PRR",
+   "treasur": "FIN",
+   "employment": "SEI",
+   "disab": "WDC",
+   "private-government": "GAD"
+  }
+ },
+ {
+  "name": "Eluru district: schemes",
+  "url": "https://eluru.ap.gov.in/schemes/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "PRR",
+  "owner": "Eluru district administration",
+  "jurisdiction": "Eluru district",
+  "kinds": [
+   "guideline"
+  ],
+  "follow": "/scheme/",
+  "max": 8
+ },
+ {
+  "name": "Prakasam district: schemes",
+  "url": "https://prakasam.ap.gov.in/schemes/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "PRR",
+  "owner": "Prakasam district administration",
+  "jurisdiction": "Prakasam district",
+  "kinds": [
+   "guideline"
+  ],
+  "follow": "/scheme/",
+  "max": 8
+ },
+ {
+  "name": "Tribal Welfare: sections and schemes",
+  "url": "https://aptribes.ap.gov.in/Index.jsp",
+  "type": "pages",
+  "kb": "ap",
+  "department": "TBW",
+  "owner": "AP Tribal Welfare Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline",
+   "page"
+  ],
+  "follow": "sections\\.jsp|InnovativeSchem",
+  "max": 14
+ },
+ {
+  "name": "Self help groups (SERP)",
+  "url": "https://serp.ap.gov.in/SHGAP/",
+  "type": "page",
+  "kb": "ap",
+  "department": "PRR",
+  "owner": "Society for Elimination of Rural Poverty",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "SERP self help groups"
+ },
+ {
+  "name": "Social security pension forms",
+  "url": "https://sspensions.ap.gov.in/SSP/",
+  "type": "documents",
+  "kb": "ap",
+  "department": "PRR",
+  "owner": "AP Social Security Pensions",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "form"
+  ],
+  "match": "PMPLY|Application|guideline",
+  "max": 3
+ },
+ {
+  "name": "Urban self help groups (MEPMA)",
+  "url": "https://apmepma.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "MAU",
+  "owner": "Mission for Elimination of Poverty in Municipal Areas",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "reason": "The page names staff and groups of people, which we never keep. Save its scheme papers by hand."
+ },
+ {
+  "name": "Fire offices",
+  "url": "https://fireservices.ap.gov.in/Fire/fire_offices",
+  "type": "page",
+  "kb": "ap",
+  "department": "HOM",
+  "owner": "AP Fire Services",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "page"
+  ],
+  "title": "AP Fire Services: offices"
+ },
+ {
+  "name": "e-NAM questions and answers",
+  "url": "https://enam.gov.in/web/resources/FAQs-of-eNam",
+  "type": "manual",
+  "kb": "national",
+  "department": "AGC",
+  "owner": "Small Farmers Agribusiness Consortium",
+  "jurisdiction": "India",
+  "kinds": [
+   "faq"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "e-NAM registration",
+  "url": "https://enam.gov.in/web/resources/registration-guideline",
+  "type": "manual",
+  "kb": "national",
+  "department": "AGC",
+  "owner": "Small Farmers Agribusiness Consortium",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Free legal aid: questions and answers",
+  "url": "https://nalsa.gov.in/faqs/",
+  "type": "page",
+  "kb": "national",
+  "department": "LAW",
+  "owner": "National Legal Services Authority",
+  "jurisdiction": "India",
+  "kinds": [
+   "faq"
+  ],
+  "title": "Free legal aid: questions and answers (NALSA)"
+ },
+ {
+  "name": "Legal aid",
+  "url": "https://nalsa.gov.in/legal-aid/",
+  "type": "page",
+  "kb": "national",
+  "department": "LAW",
+  "owner": "National Legal Services Authority",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Legal aid: who can get it (NALSA)"
+ },
+ {
+  "name": "ESI benefits",
+  "url": "https://www.esic.gov.in/information-benefits",
+  "type": "page",
+  "kb": "national",
+  "department": "LAE",
+  "owner": "Employees State Insurance Corporation",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "ESI: benefits for insured workers"
+ },
+ {
+  "name": "Learner's licence",
+  "url": "https://parivahan.gov.in/en/content/learners-license",
+  "type": "page",
+  "kb": "national",
+  "department": "TRB",
+  "owner": "Ministry of Road Transport and Highways",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Learner's licence: how to apply"
+ },
+ {
+  "name": "Permanent driving licence",
+  "url": "https://parivahan.gov.in/en/content/permanent-license",
+  "type": "page",
+  "kb": "national",
+  "department": "TRB",
+  "owner": "Ministry of Road Transport and Highways",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Permanent driving licence: how to apply"
+ },
+ {
+  "name": "Duplicate driving licence",
+  "url": "https://parivahan.gov.in/en/content/duplicate-licence",
+  "type": "page",
+  "kb": "national",
+  "department": "TRB",
+  "owner": "Ministry of Road Transport and Highways",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Duplicate driving licence: how to apply"
+ },
+ {
+  "name": "Licence fees",
+  "url": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+  "type": "page",
+  "kb": "national",
+  "department": "TRB",
+  "owner": "Ministry of Road Transport and Highways",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Driving licence fees and charges"
+ },
+ {
+  "name": "National Scholarship Portal: student questions",
+  "url": "https://scholarships.gov.in/studentFAQs",
+  "type": "page",
+  "kb": "national",
+  "department": "EHE",
+  "owner": "Ministry of Electronics and IT",
+  "jurisdiction": "India",
+  "kinds": [
+   "faq"
+  ],
+  "title": "National Scholarship Portal: student questions"
+ },
+ {
+  "name": "PM Vishwakarma questions and answers",
+  "url": "https://pmvishwakarma.gov.in/Home/FAQ",
+  "type": "page",
+  "kb": "national",
+  "department": "INC",
+  "owner": "Ministry of MSME",
+  "jurisdiction": "India",
+  "kinds": [
+   "faq"
+  ],
+  "title": "PM Vishwakarma for artisans: questions and answers"
+ },
+ {
+  "name": "Udyam registration for small businesses",
+  "url": "https://udyamregistration.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "INC",
+  "owner": "Ministry of MSME",
+  "jurisdiction": "India",
+  "kinds": [
+   "form",
+   "guideline"
+  ],
+  "match": "Benefits_of_UR|UdyamApplication",
+  "max": 2
+ },
+ {
+  "name": "Minority scholarship schemes",
+  "url": "https://www.minorityaffairs.gov.in/show_content.php?lang=1&level=2&ls_id=661&lid=823",
+  "type": "page",
+  "kb": "national",
+  "department": "MNW",
+  "owner": "Ministry of Minority Affairs",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "title": "Minority scholarship schemes"
+ },
+ {
+  "name": "MGNREGA master circular",
+  "url": "https://nrega.dord.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "PRR",
+  "owner": "Ministry of Rural Development",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline",
+   "faq"
+  ],
+  "match": "NMMS_FAQ|Master Circular \\(English|GeoMGNREGA_FAQ",
+  "max": 3
+ },
+ {
+  "name": "National Health Mission guidelines",
+  "url": "https://nhm.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "HMF",
+  "owner": "Ministry of Health and Family Welfare",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "match": "NAS-guidline",
+  "max": 2
+ },
+ {
+  "name": "Water use scheme papers",
+  "url": "https://pmksy.gov.in/",
+  "type": "documents",
+  "kb": "national",
+  "department": "ICD",
+  "owner": "Ministry of Jal Shakti",
+  "jurisdiction": "India",
+  "kinds": [
+   "guideline"
+  ],
+  "match": "OneTouch|MIF_brief",
+  "max": 2
+ },
+ {
+  "name": "Government Orders register (GOIR)",
+  "url": "https://goir.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "GAD",
+  "owner": "AP General Administration Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "order"
+  ],
+  "reason": "Orders are behind a search form, one at a time. Save the orders you need by hand."
+ },
+ {
+  "name": "APPSC",
+  "url": "https://psc.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "GAD",
+  "owner": "AP Public Service Commission",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "notice"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Animal Husbandry Department",
+  "url": "https://ahd.aptonline.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "AHF",
+  "owner": "AP Animal Husbandry Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Fisheries Department",
+  "url": "https://fisheries.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "AHF",
+  "owner": "AP Fisheries Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "It did not answer from this computer on 30 December 2026. Try again from another connection."
+ },
+ {
+  "name": "Agriculture Department",
+  "url": "https://apagrisnet.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "AGC",
+  "owner": "AP Agriculture Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "It did not answer from this computer on 30 December 2026. Try again from another connection."
+ },
+ {
+  "name": "Jnanabhumi scholarships",
+  "url": "https://jnanabhumi.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "BCW",
+  "owner": "AP Backward Classes, Social and Tribal Welfare",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Jnanabhumi fee reimbursement",
+  "url": "https://jnanabhumi.ap.gov.in/#fee",
+  "type": "manual",
+  "kb": "ap",
+  "department": "EHE",
+  "owner": "AP Higher Education Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Forest Department",
+  "url": "https://forests.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "EFS",
+  "owner": "AP Forest Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Southern power company (APSPDCL)",
+  "url": "https://apspdcl.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "ENE",
+  "owner": "APSPDCL",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Central power company (APCPDCL)",
+  "url": "https://apcpdcl.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "ENE",
+  "owner": "APCPDCL",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Electricity Regulatory Commission",
+  "url": "https://aperc.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "ENE",
+  "owner": "AP Electricity Regulatory Commission",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "order"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "EWS corporations (Kapu, Brahmin and others)",
+  "url": "https://kapunestham.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "EWS",
+  "owner": "AP EWS Welfare Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The address does not exist any more. Find the new one and add it."
+ },
+ {
+  "name": "Civil Supplies Department",
+  "url": "https://civilsupplies.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "FCS",
+  "owner": "AP Food and Civil Supplies Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Its server sends an incomplete security certificate. We do not skip that check."
+ },
+ {
+  "name": "Village and Ward Secretariats",
+  "url": "https://gramawardsachivalayam.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "GWS",
+  "owner": "AP Village and Ward Secretariats Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "It did not answer from this computer on 30 December 2026. Try again from another connection."
+ },
+ {
+  "name": "Health Department",
+  "url": "https://hmfw.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "HMF",
+  "owner": "AP Health, Medical and Family Welfare Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Its security certificate has expired. We do not skip that check, so ask the office to renew it."
+ },
+ {
+  "name": "NTR Vaidya Seva",
+  "url": "https://drntrvaidyaseva.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "HMF",
+  "owner": "NTR Vaidya Seva Trust",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Its server sends an incomplete security certificate. We do not skip that check."
+ },
+ {
+  "name": "AP Police citizen portal",
+  "url": "https://citizen.appolice.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "HOM",
+  "owner": "AP Police",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Cyber crime portal",
+  "url": "https://cybercrime.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "HOM",
+  "owner": "Ministry of Home Affairs",
+  "jurisdiction": "India",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Housing Corporation",
+  "url": "https://housing.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "HOU",
+  "owner": "AP State Housing Corporation",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "It did not answer from this computer on 30 December 2026. Try again from another connection."
+ },
+ {
+  "name": "Water Resources information system",
+  "url": "https://apwrims.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "ICD",
+  "owner": "AP Water Resources Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "statistics"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Infrastructure and Investment Department",
+  "url": "https://www.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "IID",
+  "owner": "AP Infrastructure and Investment Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "No separate site was found. The state portal is drawn by a script."
+ },
+ {
+  "name": "Industries Department single desk",
+  "url": "https://www.apindustries.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "INC",
+  "owner": "AP Industries Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Industrial Infrastructure Corporation (APIIC)",
+  "url": "https://apiic.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "INC",
+  "owner": "APIIC",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "IT Department",
+  "url": "https://apit.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "ITC",
+  "owner": "AP IT, Electronics and Communications Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "AP FiberNet",
+  "url": "https://apsfl.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "ITC",
+  "owner": "AP State FiberNet Limited",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Labour Department",
+  "url": "https://labour.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "LAE",
+  "owner": "AP Labour Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "AP Legislature",
+  "url": "https://aplegislature.org/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "LEG",
+  "owner": "AP Legislature Secretariat",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "notice"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Minorities Finance Corporation",
+  "url": "https://apsmfc.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "MNW",
+  "owner": "AP State Minorities Finance Corporation",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "It did not answer from this computer on 30 December 2026. Try again from another connection."
+ },
+ {
+  "name": "Public Enterprises Department",
+  "url": "https://www.ap.gov.in/#pbe",
+  "type": "manual",
+  "kb": "ap",
+  "department": "PBE",
+  "owner": "AP Public Enterprises Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "statistics"
+  ],
+  "reason": "No separate site was found. Ask the department for its list of corporations and annual reports."
+ },
+ {
+  "name": "Rural water supply",
+  "url": "https://rwss.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "PRR",
+  "owner": "AP Rural Water Supply Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Land records (Meebhoomi)",
+  "url": "https://meebhoomi.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "AP Revenue Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Shows one person's land record after a login. We never collect personal records."
+ },
+ {
+  "name": "Naipunyam skills portal",
+  "url": "https://naipunyam.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "SEI",
+  "owner": "AP State Skill Development Corporation",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Social Welfare Department",
+  "url": "https://socialwelfare.apcfss.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "SOW",
+  "owner": "AP Social Welfare Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Transport Department",
+  "url": "https://aptransport.org/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "TRB",
+  "owner": "AP Transport Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "guideline"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "APSRTC bookings",
+  "url": "https://www.apsrtconline.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "TRB",
+  "owner": "APSRTC",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Official site, but its address does not end in .gov.in or .nic.in. The PRD allows only those, so it needs approval."
+ },
+ {
+  "name": "Women and Child Welfare Department",
+  "url": "https://wdcw.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "WDC",
+  "owner": "AP Women Development and Child Welfare Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "It did not answer from this computer on 30 December 2026. Try again from another connection."
+ },
+ {
+  "name": "Sports Authority",
+  "url": "https://sports.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "YTC",
+  "owner": "Sports Authority of Andhra Pradesh",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "The page is drawn by a script, so there is no text to read without a browser. Save its papers by hand."
+ },
+ {
+  "name": "Tourism Department",
+  "url": "https://tourism.ap.gov.in/",
+  "type": "manual",
+  "kb": "ap",
+  "department": "YTC",
+  "owner": "AP Tourism Department",
+  "jurisdiction": "Andhra Pradesh",
+  "kinds": [
+   "service"
+  ],
+  "reason": "Its server sends an incomplete security certificate. We do not skip that check."
+ },
+ {
+  "name": "Kakinada district: department pages",
+  "url": "https://kakinada.ap.gov.in/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Kakinada district administration",
+  "jurisdiction": "Kakinada district",
+  "kinds": [
+   "guideline",
+   "service"
+  ],
+  "follow": "/departments/(?:agriculture|horticulture|labour-department|social-welfare|sc-corporation|bc-corporation|district-employment-exchange|dwma|district-cooperation-department|rural-water-supply|public-health-engineering-department|ap-state-housing[^/]*|andhra-pradesh-(?:medical|state-minorities|industrial)[^/]*)/$",
+  "max": 16,
+  "departments": {
+   "public-health-engineering|public health engineering": "MAU",
+   "agricult|horticult|cooperat": "AGC",
+   "animal": "AHF",
+   "bc-|bc ": "BCW",
+   "minorit": "MNW",
+   "(^|/)sc-|sc corp|social[- ]welfare": "SOW",
+   "disabled|women|child": "WDC",
+   "employment": "SEI",
+   "housing": "HOU",
+   "industr": "INC",
+   "irrigation": "ICD",
+   "labour": "LAE",
+   "medical|health/?$|^health|public-health/": "HMF",
+   "touris": "YTC",
+   "drda|dwma|rural|rws": "PRR",
+   "sainik": "GAD"
+  }
+ },
+ {
+  "name": "Konaseema district: department pages",
+  "url": "https://konaseema.ap.gov.in/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Konaseema district administration",
+  "jurisdiction": "Konaseema district",
+  "kinds": [
+   "guideline",
+   "service"
+  ],
+  "follow": "/(?:agriculture-department|ap-state-minorities-fin-corp|bc-corporation|bc-welfare|disabled-welfare|district-employment-office|drda|dwma|housing|irrigation|labour|minorities-welfare|public-health|rwsrural-water-supply|tourism-2)/$",
+  "max": 16,
+  "departments": {
+   "public-health-engineering|public health engineering": "MAU",
+   "agricult|horticult|cooperat": "AGC",
+   "animal": "AHF",
+   "bc-|bc ": "BCW",
+   "minorit": "MNW",
+   "(^|/)sc-|sc corp|social[- ]welfare": "SOW",
+   "disabled|women|child": "WDC",
+   "employment": "SEI",
+   "housing": "HOU",
+   "industr": "INC",
+   "irrigation": "ICD",
+   "labour": "LAE",
+   "medical|health/?$|^health|public-health/": "HMF",
+   "touris": "YTC",
+   "drda|dwma|rural|rws": "PRR",
+   "sainik": "GAD"
+  }
+ },
+ {
+  "name": "Anakapalli district: department pages",
+  "url": "https://anakapalli.ap.gov.in/",
+  "type": "pages",
+  "kb": "ap",
+  "department": "REV",
+  "owner": "Anakapalli district administration",
+  "jurisdiction": "Anakapalli district",
+  "kinds": [
+   "guideline",
+   "service"
+  ],
+  "follow": "/(?:animal-husbandry-2|health|industries|horticulture|drda|sainik-welfare|tourism|culture-tourism)/$",
+  "max": 10,
+  "departments": {
+   "public-health-engineering|public health engineering": "MAU",
+   "agricult|horticult|cooperat": "AGC",
+   "animal": "AHF",
+   "bc-|bc ": "BCW",
+   "minorit": "MNW",
+   "(^|/)sc-|sc corp|social[- ]welfare": "SOW",
+   "disabled|women|child": "WDC",
+   "employment": "SEI",
+   "housing": "HOU",
+   "industr": "INC",
+   "irrigation": "ICD",
+   "labour": "LAE",
+   "medical|health/?$|^health|public-health/": "HMF",
+   "touris": "YTC",
+   "drda|dwma|rural|rws": "PRR",
+   "sainik": "GAD"
+  }
+ }
 ]

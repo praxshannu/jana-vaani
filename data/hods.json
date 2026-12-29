@@ -1,0 +1,961 @@
+{
+ "source": "https://apfinance.gov.in/hod-list.html",
+ "checkedOn": "2026-12-29",
+ "hods": [
+  {
+   "code": "AGC",
+   "name": "Agriculture Marketing and Co-Operation, Secretariat",
+   "hod": "AGC01"
+  },
+  {
+   "code": "AGC",
+   "name": "Agriculture Department",
+   "hod": "AGC02"
+  },
+  {
+   "code": "AGC",
+   "name": "Horticulture Department",
+   "hod": "AGC03"
+  },
+  {
+   "code": "AGC",
+   "name": "Sericulture Department",
+   "hod": "AGC04"
+  },
+  {
+   "code": "AGC",
+   "name": "Marketing Department",
+   "hod": "AGC05"
+  },
+  {
+   "code": "AGC",
+   "name": "Registrar of Co-Operative Societies",
+   "hod": "AGC06"
+  },
+  {
+   "code": "AHF",
+   "name": "Animal Husbandry, Dairy Development and Fisheries, Secretariat",
+   "hod": "AHF01"
+  },
+  {
+   "code": "AHF",
+   "name": "Animal Husbandry Department",
+   "hod": "AHF02"
+  },
+  {
+   "code": "AHF",
+   "name": "Fisheries Department",
+   "hod": "AHF03"
+  },
+  {
+   "code": "BCW",
+   "name": "Backward Classes Welfare, Secretariat",
+   "hod": "BCW01"
+  },
+  {
+   "code": "BCW",
+   "name": "Backward Classes Welfare Department",
+   "hod": "BCW02"
+  },
+  {
+   "code": "EFS",
+   "name": "Environment, Forest, Science and Technology, Secretariat",
+   "hod": "EFS01"
+  },
+  {
+   "code": "EFS",
+   "name": "Principal Chief Conservator of Forests",
+   "hod": "EFS02"
+  },
+  {
+   "code": "EHE",
+   "name": "Higher Education, Secretariat",
+   "hod": "EHE01"
+  },
+  {
+   "code": "EHE",
+   "name": "Collegiate Education Department",
+   "hod": "EHE03"
+  },
+  {
+   "code": "EHE",
+   "name": "State Archives",
+   "hod": "EHE04"
+  },
+  {
+   "code": "EHE",
+   "name": "Oriental Manuscripts Department",
+   "hod": "EHE06"
+  },
+  {
+   "code": "ENE",
+   "name": "Energy, Secretariat",
+   "hod": "ENE01"
+  },
+  {
+   "code": "ENE",
+   "name": "Directorate of Electrical Safety",
+   "hod": "ENE02"
+  },
+  {
+   "code": "ENE",
+   "name": "Chief Engineer, Electrical Generation",
+   "hod": "ENE03"
+  },
+  {
+   "code": "ESE",
+   "name": "Secondary Education Secretariat",
+   "hod": "ESE01"
+  },
+  {
+   "code": "ESE",
+   "name": "School Education Department",
+   "hod": "ESE02"
+  },
+  {
+   "code": "ESE",
+   "name": "Government Examinations Department",
+   "hod": "ESE03"
+  },
+  {
+   "code": "ESE",
+   "name": "Adult Education Department",
+   "hod": "ESE09"
+  },
+  {
+   "code": "ESE",
+   "name": "Public Libraries Department",
+   "hod": "ESE10"
+  },
+  {
+   "code": "ESE",
+   "name": "Government Textbook Press",
+   "hod": "ESE12"
+  },
+  {
+   "code": "ESE",
+   "name": "Intermediate Education Department",
+   "hod": "ESE14"
+  },
+  {
+   "code": "EWS",
+   "name": "Department of Economically Weaker Sections (EWS) Welfare",
+   "hod": "EWS01"
+  },
+  {
+   "code": "FCS",
+   "name": "Food and Civil Supplies, Secretariat",
+   "hod": "FCS01"
+  },
+  {
+   "code": "FCS",
+   "name": "Food and Civil Supplies Department",
+   "hod": "FCS02"
+  },
+  {
+   "code": "FCS",
+   "name": "Legal Metrology Department",
+   "hod": "FCS03"
+  },
+  {
+   "code": "FCS",
+   "name": "Andhra Pradesh State Consumer Disputes Redressal Commission",
+   "hod": "FCS04"
+  },
+  {
+   "code": "FIN",
+   "name": "Finance, Secretariat",
+   "hod": "FIN01"
+  },
+  {
+   "code": "FIN",
+   "name": "Treasuries and Accounts Department",
+   "hod": "FIN02"
+  },
+  {
+   "code": "FIN",
+   "name": "State Audit Department",
+   "hod": "FIN03"
+  },
+  {
+   "code": "FIN",
+   "name": "Life Insurance Department",
+   "hod": "FIN04"
+  },
+  {
+   "code": "FIN",
+   "name": "Pay and Accounts officer",
+   "hod": "FIN05"
+  },
+  {
+   "code": "FIN",
+   "name": "Works Accounts Directorate",
+   "hod": "FIN08"
+  },
+  {
+   "code": "FIN",
+   "name": "Andhra Pradesh State Directorate of Revenue Intelligence",
+   "hod": "FIN09"
+  },
+  {
+   "code": "GAD",
+   "name": "General Administration, Secretariat",
+   "hod": "GAD01"
+  },
+  {
+   "code": "GAD",
+   "name": "Information and Public Relations Department",
+   "hod": "GAD02"
+  },
+  {
+   "code": "GAD",
+   "name": "Andhra Pradesh Public Service Commission",
+   "hod": "GAD03"
+  },
+  {
+   "code": "GAD",
+   "name": "Tribunal for Disciplinary Proceedings",
+   "hod": "GAD04"
+  },
+  {
+   "code": "GAD",
+   "name": "Anti-Corruption Bureau",
+   "hod": "GAD05"
+  },
+  {
+   "code": "GAD",
+   "name": "Protocol Directorate",
+   "hod": "GAD06"
+  },
+  {
+   "code": "GAD",
+   "name": "Governor and Governor Secretariat",
+   "hod": "GAD07"
+  },
+  {
+   "code": "GAD",
+   "name": "Lok-Ayukta and Upa Lok-Ayukta",
+   "hod": "GAD08"
+  },
+  {
+   "code": "GAD",
+   "name": "Vigilance and Enforcement Directorate General",
+   "hod": "GAD10"
+  },
+  {
+   "code": "GAD",
+   "name": "Andhra Pradesh Bhavan, New Delhi",
+   "hod": "GAD11"
+  },
+  {
+   "code": "GAD",
+   "name": "Andhra Pradesh Vigilance Commission",
+   "hod": "GAD12"
+  },
+  {
+   "code": "GAD",
+   "name": "Andhra Pradesh Human Resources Development Institute",
+   "hod": "GAD13"
+  },
+  {
+   "code": "GAD",
+   "name": "Chief Electoral Officer",
+   "hod": "GAD16"
+  },
+  {
+   "code": "GAD",
+   "name": "Andhra Pradesh State Administrative Tribunal",
+   "hod": "GAD17"
+  },
+  {
+   "code": "GAD",
+   "name": "Translations Directorate",
+   "hod": "GAD18"
+  },
+  {
+   "code": "GAD",
+   "name": "Andhra Pradesh Information Commission",
+   "hod": "GAD19"
+  },
+  {
+   "code": "GAD",
+   "name": "Special Enforcement Bureau",
+   "hod": "GAD20"
+  },
+  {
+   "code": "GAD",
+   "name": "Special Investigation Team",
+   "hod": "GAD57"
+  },
+  {
+   "code": "GWS",
+   "name": "Village Secretariats /Ward Secretariats",
+   "hod": "GWS01"
+  },
+  {
+   "code": "GWS",
+   "name": "Village Secretariats /Ward Secretariats Commissionerate",
+   "hod": "GWS02"
+  },
+  {
+   "code": "HMF",
+   "name": "Health, Medical and Family Welfare, Secretariat",
+   "hod": "HMF01"
+  },
+  {
+   "code": "HMF",
+   "name": "Medical Education Department",
+   "hod": "HMF02"
+  },
+  {
+   "code": "HMF",
+   "name": "Public Health and Family Welfare Department",
+   "hod": "HMF03"
+  },
+  {
+   "code": "HMF",
+   "name": "Family Welfare Department",
+   "hod": "HMF04"
+  },
+  {
+   "code": "HMF",
+   "name": "Institute of Preventive Medicine",
+   "hod": "HMF05"
+  },
+  {
+   "code": "HMF",
+   "name": "Ayurveda, Yoga, Unani, Siddha and Homeopathy (AYUSH) Department",
+   "hod": "HMF06"
+  },
+  {
+   "code": "HMF",
+   "name": "Drugs Control Administration",
+   "hod": "HMF07"
+  },
+  {
+   "code": "HMF",
+   "name": "Directorate of Secondary Health",
+   "hod": "HMF08"
+  },
+  {
+   "code": "HOM",
+   "name": "Home, Secretariat",
+   "hod": "HOM01"
+  },
+  {
+   "code": "HOM",
+   "name": "Director General and Inspector General of Police",
+   "hod": "HOM02"
+  },
+  {
+   "code": "HOM",
+   "name": "Director General and Inspector General of Prisons",
+   "hod": "HOM03"
+  },
+  {
+   "code": "HOM",
+   "name": "Printing, Stationery and Stores Purchase Department",
+   "hod": "HOM04"
+  },
+  {
+   "code": "HOM",
+   "name": "Director General of State Disaster Response and Fire Services",
+   "hod": "HOM05"
+  },
+  {
+   "code": "HOM",
+   "name": "Sainik Welfare Department",
+   "hod": "HOM06"
+  },
+  {
+   "code": "HOM",
+   "name": "Police Academy",
+   "hod": "HOM07"
+  },
+  {
+   "code": "HOM",
+   "name": "Intelligence Department",
+   "hod": "HOM09"
+  },
+  {
+   "code": "HOM",
+   "name": "Home Guards",
+   "hod": "HOM11"
+  },
+  {
+   "code": "HOM",
+   "name": "Special Protection Force",
+   "hod": "HOM12"
+  },
+  {
+   "code": "HOM",
+   "name": "Grey Hounds",
+   "hod": "HOM13"
+  },
+  {
+   "code": "HOM",
+   "name": "Organisation of Counter Terrorist Operations (OCTOPUS)",
+   "hod": "HOM15"
+  },
+  {
+   "code": "HOM",
+   "name": "Commissioner of Police, Visakhapatnam",
+   "hod": "HOM16"
+  },
+  {
+   "code": "HOM",
+   "name": "Commissioner of Police, Vijayawada",
+   "hod": "HOM17"
+  },
+  {
+   "code": "HOM",
+   "name": "Prosecutions Department",
+   "hod": "HOM18"
+  },
+  {
+   "code": "HOM",
+   "name": "Andhra Pradesh Crime Investigation Department",
+   "hod": "HOM19"
+  },
+  {
+   "code": "HOM",
+   "name": "Andhra Pradesh Special Police",
+   "hod": "HOM20"
+  },
+  {
+   "code": "HOM",
+   "name": "Elite Anti-Narcotics Group for Law Enforcement(EAGLE)",
+   "hod": "HOM21"
+  },
+  {
+   "code": "HOU",
+   "name": "Housing, Secretariat",
+   "hod": "HOU01"
+  },
+  {
+   "code": "HOU",
+   "name": "Weaker Section Housing",
+   "hod": "HOU02"
+  },
+  {
+   "code": "ICD",
+   "name": "Water Resources, Secretariat",
+   "hod": "ICD01"
+  },
+  {
+   "code": "ICD",
+   "name": "Command Area Development Authority",
+   "hod": "ICD02"
+  },
+  {
+   "code": "ICD",
+   "name": "Ground Water Department",
+   "hod": "ICD03"
+  },
+  {
+   "code": "ICD",
+   "name": "Water Resources (Administration)",
+   "hod": "ICD05"
+  },
+  {
+   "code": "ICD",
+   "name": "Major Irrigation, Flood Control and Drainage",
+   "hod": "ICD06"
+  },
+  {
+   "code": "ICD",
+   "name": "Minor Irrigation Department",
+   "hod": "ICD08"
+  },
+  {
+   "code": "ICD",
+   "name": "N.T.R Telugu Ganga Project",
+   "hod": "ICD12"
+  },
+  {
+   "code": "ICD",
+   "name": "Tungabhadra Board",
+   "hod": "ICD14"
+  },
+  {
+   "code": "ICD",
+   "name": "Central Design Organisation",
+   "hod": "ICD17"
+  },
+  {
+   "code": "ICD",
+   "name": "Inter State Water Resources",
+   "hod": "ICD18"
+  },
+  {
+   "code": "ICD",
+   "name": "Commissionerate of Tenders",
+   "hod": "ICD19"
+  },
+  {
+   "code": "ICD",
+   "name": "Irrigation Projects, Kadapa",
+   "hod": "ICD20"
+  },
+  {
+   "code": "ICD",
+   "name": "Hydrology Department",
+   "hod": "ICD21"
+  },
+  {
+   "code": "ICD",
+   "name": "Krishna Basin, Commissioner",
+   "hod": "ICD23"
+  },
+  {
+   "code": "ICD",
+   "name": "Irrigation Projects, North Coastal Districts",
+   "hod": "ICD25"
+  },
+  {
+   "code": "ICD",
+   "name": "Irrigation Projects, Ongole",
+   "hod": "ICD26"
+  },
+  {
+   "code": "ICD",
+   "name": "Irrigation Projects, Anantapur",
+   "hod": "ICD27"
+  },
+  {
+   "code": "ICD",
+   "name": "Polavaram Project",
+   "hod": "ICD28"
+  },
+  {
+   "code": "ICD",
+   "name": "Irrigation Projects, Kurnool",
+   "hod": "ICD32"
+  },
+  {
+   "code": "ICD",
+   "name": "Resettlement and Rehabilitation Commissionerate",
+   "hod": "ICD33"
+  },
+  {
+   "code": "ICD",
+   "name": "Quality Control Wing for Andhra Region",
+   "hod": "ICD34"
+  },
+  {
+   "code": "ICD",
+   "name": "Quality Control Wing for Rayalaseema Region",
+   "hod": "ICD36"
+  },
+  {
+   "code": "ICD",
+   "name": "Godavari Delta System, Dowlaiswaram",
+   "hod": "ICD43"
+  },
+  {
+   "code": "ICD",
+   "name": "Krishna Delta System, Vijayawada",
+   "hod": "ICD44"
+  },
+  {
+   "code": "IID",
+   "name": "Infrastructure and Investment, Secretariat",
+   "hod": "IID01"
+  },
+  {
+   "code": "IID",
+   "name": "State Ports Directorate",
+   "hod": "IID02"
+  },
+  {
+   "code": "INC",
+   "name": "Industries and Commerce, Secretariat",
+   "hod": "INC01"
+  },
+  {
+   "code": "INC",
+   "name": "Industries, Commerce and Export Promotion Department",
+   "hod": "INC02"
+  },
+  {
+   "code": "INC",
+   "name": "Handlooms and Textiles Department",
+   "hod": "INC03"
+  },
+  {
+   "code": "INC",
+   "name": "Mines and Geology Department",
+   "hod": "INC04"
+  },
+  {
+   "code": "INC",
+   "name": "Sugar Cane Commissioner",
+   "hod": "INC05"
+  },
+  {
+   "code": "ITC",
+   "name": "Information Technology, Electronics and Communications, Secretariat",
+   "hod": "ITC01"
+  },
+  {
+   "code": "ITC",
+   "name": "Electronically Deliverable Services Directorate",
+   "hod": "ITC02"
+  },
+  {
+   "code": "LAE",
+   "name": "Labour, Factories, Boilers and Insurance Medical Services, Secretariat",
+   "hod": "LAE01"
+  },
+  {
+   "code": "LAE",
+   "name": "Labour Department",
+   "hod": "LAE03"
+  },
+  {
+   "code": "LAE",
+   "name": "Factories Department",
+   "hod": "LAE05"
+  },
+  {
+   "code": "LAE",
+   "name": "Labour Court, Guntur",
+   "hod": "LAE10"
+  },
+  {
+   "code": "LAE",
+   "name": "Labour Court-cum-Industrial Tribunal, Visakhapatnam",
+   "hod": "LAE11"
+  },
+  {
+   "code": "LAE",
+   "name": "Labour Court, Anantapur",
+   "hod": "LAE12"
+  },
+  {
+   "code": "LAE",
+   "name": "Insurance Medical Services Department",
+   "hod": "LAE18"
+  },
+  {
+   "code": "LAE",
+   "name": "Boilers Department",
+   "hod": "LAE19"
+  },
+  {
+   "code": "LAW",
+   "name": "Law, Secretariat",
+   "hod": "LAW01"
+  },
+  {
+   "code": "LAW",
+   "name": "Registrar General of High Court",
+   "hod": "LAW02"
+  },
+  {
+   "code": "LAW",
+   "name": "Advocate General of Andhra Pradesh",
+   "hod": "LAW04"
+  },
+  {
+   "code": "LAW",
+   "name": "Andhra Pradesh State Legal Services Authority",
+   "hod": "LAW05"
+  },
+  {
+   "code": "LAW",
+   "name": "Andhra Pradesh Judicial Academy",
+   "hod": "LAW06"
+  },
+  {
+   "code": "LEG",
+   "name": "Legislature Secretariat",
+   "hod": "LEG01"
+  },
+  {
+   "code": "MAU",
+   "name": "Municipal Administration and Urban Development, Secretariat",
+   "hod": "MAU01"
+  },
+  {
+   "code": "MAU",
+   "name": "Municipal Administration Department",
+   "hod": "MAU02"
+  },
+  {
+   "code": "MAU",
+   "name": "Town and Country Planning Department",
+   "hod": "MAU03"
+  },
+  {
+   "code": "MAU",
+   "name": "Public Health Engineering Department",
+   "hod": "MAU04"
+  },
+  {
+   "code": "MNW",
+   "name": "Minorities Welfare, Secretariat",
+   "hod": "MNW01"
+  },
+  {
+   "code": "MNW",
+   "name": "Minorities Commission",
+   "hod": "MNW02"
+  },
+  {
+   "code": "MNW",
+   "name": "Minorities Welfare Department",
+   "hod": "MNW03"
+  },
+  {
+   "code": "PBE",
+   "name": "Public Enterprises Secretariat",
+   "hod": "PBE01"
+  },
+  {
+   "code": "PLG",
+   "name": "Planning, Secretariat",
+   "hod": "PLG01"
+  },
+  {
+   "code": "PLG",
+   "name": "Economics and Statistics Department",
+   "hod": "PLG02"
+  },
+  {
+   "code": "PRR",
+   "name": "Panchayat Raj and Rural Development, Secretariat",
+   "hod": "PRR01"
+  },
+  {
+   "code": "PRR",
+   "name": "Panchayat Raj Department",
+   "hod": "PRR02"
+  },
+  {
+   "code": "PRR",
+   "name": "Panchayat Raj Engineering Department",
+   "hod": "PRR03"
+  },
+  {
+   "code": "PRR",
+   "name": "State Election Commission",
+   "hod": "PRR04"
+  },
+  {
+   "code": "PRR",
+   "name": "Rural Development Department",
+   "hod": "PRR05"
+  },
+  {
+   "code": "PRR",
+   "name": "Rural Water Supply Department",
+   "hod": "PRR06"
+  },
+  {
+   "code": "PRR",
+   "name": "Andhra Pradesh State Institute of Rural Development and Panchyat Raj (APSIRD & PR)",
+   "hod": "PRR07"
+  },
+  {
+   "code": "REV",
+   "name": "Revenue, Secretariat",
+   "hod": "REV01"
+  },
+  {
+   "code": "REV",
+   "name": "Land Administration Department",
+   "hod": "REV02"
+  },
+  {
+   "code": "REV",
+   "name": "Commercial Taxes Department",
+   "hod": "REV03"
+  },
+  {
+   "code": "REV",
+   "name": "Excise Department",
+   "hod": "REV04"
+  },
+  {
+   "code": "REV",
+   "name": "Survey, Settlement and Land Records Department",
+   "hod": "REV05"
+  },
+  {
+   "code": "REV",
+   "name": "Endowments Department",
+   "hod": "REV07"
+  },
+  {
+   "code": "REV",
+   "name": "Registration and Stamps Department",
+   "hod": "REV08"
+  },
+  {
+   "code": "REV",
+   "name": "Relief and Disaster Management Commissionerate",
+   "hod": "REV10"
+  },
+  {
+   "code": "REV",
+   "name": "Andhra Pradesh Value Added Tax Appellate Tribunal, Visakhapatnam",
+   "hod": "REV11"
+  },
+  {
+   "code": "RTG",
+   "name": "Department of Real Time Governance",
+   "hod": "RTG01"
+  },
+  {
+   "code": "SEI",
+   "name": "Department of Skills Development and Training, Secretariat",
+   "hod": "SEI01"
+  },
+  {
+   "code": "SEI",
+   "name": "Employment and Training Department",
+   "hod": "SEI02"
+  },
+  {
+   "code": "SEI",
+   "name": "Technical Education Department",
+   "hod": "SEI03"
+  },
+  {
+   "code": "SOW",
+   "name": "Social Welfare, Secretariat",
+   "hod": "SOW01"
+  },
+  {
+   "code": "SOW",
+   "name": "Social Welfare Department",
+   "hod": "SOW02"
+  },
+  {
+   "code": "SOW",
+   "name": "Social Welfare Residential Educational Institutions Society",
+   "hod": "SOW05"
+  },
+  {
+   "code": "TBW",
+   "name": "Tribal Welfare, Secretariat",
+   "hod": "TBW01"
+  },
+  {
+   "code": "TBW",
+   "name": "Tribal Welfare Department",
+   "hod": "TBW02"
+  },
+  {
+   "code": "TBW",
+   "name": "Tribal Welfare Engineering Department",
+   "hod": "TBW03"
+  },
+  {
+   "code": "TBW",
+   "name": "Tribal Welfare Residential Educational Institutions Society",
+   "hod": "TBW04"
+  },
+  {
+   "code": "TRB",
+   "name": "Transport, Roads and Buildings, Secretariat",
+   "hod": "TRB01"
+  },
+  {
+   "code": "TRB",
+   "name": "Administration, State Roads and Road Safety Works (RSW), ENC (R&B)",
+   "hod": "TRB02"
+  },
+  {
+   "code": "TRB",
+   "name": "Transport Department",
+   "hod": "TRB03"
+  },
+  {
+   "code": "TRB",
+   "name": "Buildings Department",
+   "hod": "TRB05"
+  },
+  {
+   "code": "TRB",
+   "name": "Core Network Roads (CRN), Road Development Corporation (RDC) and Public Private Partnership (PPP) Department",
+   "hod": "TRB06"
+  },
+  {
+   "code": "TRB",
+   "name": "Rural Roads, ENC (Roads and Buildings)",
+   "hod": "TRB07"
+  },
+  {
+   "code": "TRB",
+   "name": "Electrical Chief Engineer",
+   "hod": "TRB12"
+  },
+  {
+   "code": "TRB",
+   "name": "National Highways and Central Road Funds Department",
+   "hod": "TRB13"
+  },
+  {
+   "code": "TRB",
+   "name": "Public Transport Department",
+   "hod": "TRB14"
+  },
+  {
+   "code": "WDC",
+   "name": "Women, Children, Differently Abled and Senior Citizens, Secretariat",
+   "hod": "WDC01"
+  },
+  {
+   "code": "WDC",
+   "name": "Women Development and Child Welfare Department",
+   "hod": "WDC02"
+  },
+  {
+   "code": "WDC",
+   "name": "Department for Welfare of Differently Abled, Transgender and Senior Citizens",
+   "hod": "WDC03"
+  },
+  {
+   "code": "WDC",
+   "name": "Juvenile Welfare Department",
+   "hod": "WDC04"
+  },
+  {
+   "code": "YTC",
+   "name": "Youth Advancement, Tourism and Culture, Secretariat",
+   "hod": "YTC01"
+  },
+  {
+   "code": "YTC",
+   "name": "Cultural Affairs Department",
+   "hod": "YTC02"
+  },
+  {
+   "code": "YTC",
+   "name": "Tourism Department",
+   "hod": "YTC03"
+  },
+  {
+   "code": "YTC",
+   "name": "Youth Services Department",
+   "hod": "YTC04"
+  },
+  {
+   "code": "YTC",
+   "name": "National Cadet Corps (N.C.C) Department",
+   "hod": "YTC05"
+  },
+  {
+   "code": "YTC",
+   "name": "Sports Authority of Andhra Pradesh (SAAP)",
+   "hod": "YTC06"
+  },
+  {
+   "code": "YTC",
+   "name": "Archaeology and Museums Department",
+   "hod": "YTC07"
+  }
+ ]
+}

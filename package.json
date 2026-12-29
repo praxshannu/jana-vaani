@@ -12,6 +12,9 @@
     "test": "node --test test/*.test.js",
     "test:py": ".venv/bin/python -m pytest -q updater scripts",
     "check:data": "node scripts/checkData.mjs",
+    "embed": "node --env-file=.env.local scripts/embedDocuments.mjs",
+    "eval": "node scripts/evalRouting.mjs",
+    "review": "node scripts/review.mjs",
     "check": "npm run lint && npm test && npm run check:data && npm run build",
     "update": "node scripts/updateReleases.mts"
   },

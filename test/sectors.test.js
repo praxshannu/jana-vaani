@@ -111,7 +111,7 @@ test('a complaint about a known topic gets its figures, the office and share tex
     ['Road inka ayipoledu, ipudu em cheyali?', 'tenglish', /contact చేయండి: the Panchayat Secretary/],
     ['రోడ్ ఇంకా అవ్వలేదు', 'te', /సంప్రదించండి: మీ గ్రామ సచివాలయంలోని/],
     ['The road is not complete, what should I do?', 'en', /Please contact the Panchayat Secretary/],
-    ['सड़क खराब है, किससे शिकायत करें?', 'hi', /संपर्क करें: अपने ग्राम सचिवालय/],
+    ['हमारे गाँव की सड़क खराब है, किससे शिकायत करें?', 'hi', /संपर्क करें: अपने ग्राम सचिवालय/],
   ]) {
     const r = await run(question, language);
     assert.match(r.reply, /12,14,848/);

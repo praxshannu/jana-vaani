@@ -32,6 +32,7 @@ test('each mistake is reported with the file and the entry', () => {
 test('every fixed sentence exists in every language', () => {
   const sentences = Object.entries(C).filter(([, v]) => v && typeof v === 'object' && 'te' in v);
   sentences.push(['NO_NATIONAL_RECORD', NO_NATIONAL_RECORD], ['STATE_DEPARTMENT', STATE_DEPARTMENT], ['CONNECT', CONNECT], ['CONNECT_PHONE', CONNECT_PHONE], ['CONNECT_ABOUT', CONNECT_ABOUT], ['GO_TO', GO_TO]);
+  sentences.push(...Object.entries(C.BECAUSE), ...Object.entries(C.STEPS));
   for (const [name, byLanguage] of sentences) {
     for (const language of Object.keys(C.LANGUAGES)) assert.ok(byLanguage[language], `${name}.${language}`);
   }

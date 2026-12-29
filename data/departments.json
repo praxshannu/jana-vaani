@@ -219,5 +219,13 @@
    "name_te": "యువజన, పర్యాటక, సాంస్కృతిక శాఖ",
    "handles": "sports, tourism, cultural programmes"
   }
- ]
+ ],
+  "central": [
+    {"code": "UID", "name": "Unique Identification Authority of India"},
+    {"code": "MHA", "name": "Ministry of Home Affairs"},
+    {"code": "MEA", "name": "Ministry of External Affairs"},
+    {"code": "ITD", "name": "Income Tax Department"},
+    {"code": "MORTH", "name": "Ministry of Road Transport and Highways"},
+    {"code": "ECI", "name": "Election Commission of India"}
+  ]
 }

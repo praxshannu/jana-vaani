@@ -1,5 +1,22 @@
 # Status
 
+## Knowledge collection and routing, 30 December 2026 (in this folder only: not committed, not pushed, not live)
+
+| Item | State | How it was checked, or why not |
+|---|---|---|
+| Collector | Working on this Mac | Read 63 of 66 automatic sources: 44 documents became 171. 28 of 35 departments now have official text |
+| Changed pages | Working | Tests. Re-reading 40 sources gave one false change, a visitor counter, now ignored. No real rule has changed yet |
+| Versions, retries, removed pages, duplicates, conflicts | Working in tests | A fake web. Not yet seen on a real site |
+| Scans | English works | 8 real papers were read and wait for approval. Telugu and Hindi need Tesseract's language files, which are not on this Mac |
+| Scheduled job | Not run | The workflow file is changed but GitHub has not run it. Some sites open from India only |
+| Department list | Checked | All 35 codes match the Finance Department's list of 191 offices |
+| Routing by code | Measured | First try on 140 unseen questions: 77% right, 0% wrong, 1% asked needlessly, 21% left to the AI. On 70 more: 84%, 4%, 3%, 9%. After tuning: 98% and 86%. big.md: 420 of 420 after tuning, 408 at first |
+| Whole reply | Tested with a fake AI | 420 big.md questions, conversations, corrections, two matters |
+| Whole reply, real AI | Mostly working | The same 18 questions twice on 30 December. First run: 13 at the expected department. After fixes: 17. The 18th (Kapu foreign study) is unsettled: we expected EWS, an official page says BC Welfare. Second run: 3 answers from documents: ACB complaint right, state budget thin, and one wrong (Aadhaar rules for a school certificate). That one is fixed and tested, but not asked again. These 18 were used for fixing, so they are not a fair score for new questions |
+| Search by meaning | Built, off | `npm run embed` has not been run, as it spends credit |
+| Website | Working in a browser | With no Sarvam key: asks village or town, routes, changes office on a correction, next steps, admin page at desktop and phone width |
+| Checks | Pass | 253 website and backend tests, 78 Python tests, types, data, build |
+
 ## Upgrade branch, 30 December 2026 (pushed, not merged, not live)
 
 Preview (Vercel sign-in needed): https://jana-vaani-git-upgrade-praxs-server.vercel.app. On it, a village money question and an emergency were answered; no live AI or voice call was made.

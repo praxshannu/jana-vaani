@@ -19,7 +19,8 @@ test('every request to the backend gives up after a while', async () => {
   assert.ok(signals.every((s) => s instanceof AbortSignal), String(signals));
 });
 
-test('a browser without AbortSignal.timeout can still ask', async () => {
+test('a browser without AbortSignal.timeout can still ask', async (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout'] }); // or the real 60 second timer keeps the test run open
   const { timeout } = AbortSignal;
   AbortSignal.timeout = undefined;
   globalThis.fetch = async (url, init) => {

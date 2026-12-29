@@ -160,3 +160,15 @@ test('everyday words that look like an emergency or another village are left alo
   const that = await send('how much was spent in that village?', 'en', { history: [{ role: 'user', text: 'roads in Thotlapalem' }] }, pick({ recordIds: [] }));
   assert.notEqual(that.r.reply, C.WHICH_VILLAGE.en);
 });
+
+test('asking how to get the vote is a service, asking whom to vote for is politics', async () => {
+  const { isPolitics } = await import('../lib/safety.js');
+  const { findPassages } = await import('../lib/documents.js');
+  for (const q of ['Vote hakku kosam nenu em cheyali?', 'ఓటు హక్కు కోసం నేను ఏం చేయాలి?', 'वोट देने के लिए क्या करना होगा?', 'Where is my polling station for the election?']) {
+    assert.equal(isPolitics(q), false, q);
+  }
+  for (const q of ['Who should I vote for?', 'Evariki vote veyali?', 'ఎవరికి ఓటు వేయాలి?', 'किसे वोट दूँ?', 'TDP or YSRCP?']) {
+    assert.equal(isPolitics(q), true, q);
+  }
+  assert.equal(findPassages('voter registration documents needed')[0].doc.id, 'voter-registration-form6');
+});

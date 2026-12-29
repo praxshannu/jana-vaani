@@ -60,7 +60,8 @@ class FakeSarvam:
 
         self.server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
         self.url = "http://127.0.0.1:%d" % self.server.server_address[1]
-        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        # Looks for shutdown often, or every test waits half a second at its end.
+        threading.Thread(target=self.server.serve_forever, args=(0.01,), daemon=True).start()
 
     def close(self):
         self.server.shutdown()
@@ -88,6 +89,8 @@ class FakeSarvam:
         parts = urlsplit(target)
         path = parts.path
         if path.startswith("/storage/"):
+            if not headers.get("user-agent"):  # as Sarvam's storage does
+                return 403, None
             if self.put_status >= 300:
                 return self.put_status, {"error": {"message": "storage failed"}}
             self.files[path.rsplit("/", 1)[1]]["data"] = body
@@ -556,6 +559,23 @@ class ConfigTests(AgentCase):
             self.make_agent(api_key="sk_wrong_key_999").scan_once()
 
         self.assertEqual(len(self.fake.requests), 1)
+
+    def test_storage_is_told_what_is_calling_as_it_refuses_a_caller_with_no_name(self):
+        self.put("note.txt", "Village road note")
+        self.scan()
+        self.assertTrue(self.fake.calls("PUT")[0][2]["user-agent"].startswith("JanaVaani"))
+        self.assertEqual(self.saved("note.txt")["status"], "ready")
+
+    def test_when_time_is_up_the_rest_waits_for_the_next_run(self):
+        for name in ("a.txt", "b.txt", "c.txt"):
+            self.put(name, "text of " + name)
+        clock = iter([0, 5, 20])  # before a, before b, before c
+        with mock.patch.object(agent, "now", lambda: next(clock, 99)):
+            output = self.scan(stop_at=10)
+        self.assertEqual(self.fake.names(), ["a.txt", "b.txt"])
+        self.assertIn("1 file(s) left for the next run", output)
+        self.scan()
+        self.assertEqual(self.fake.names(), ["a.txt", "b.txt", "c.txt"])
 
     def test_state_of_another_knowledge_base_is_not_used(self):
         self.put("a.txt", "one")

@@ -208,15 +208,21 @@ class ApiError(Exception):
         self.status = status
 
 
+# Sarvam's storage answers 403 to a caller that does not say what it is.
+USER_AGENT = "JanaVaani-Updater/1.0"
+now = time.monotonic
+
+
 def http_call(method, url, body=None, headers=None, timeout=60):
-    """Sends exactly the given headers. Redirects are not followed."""
+    """Sends the given headers and our name. Redirects are not followed."""
     parts = urlsplit(url)
     secure = parts.scheme == "https"
     connection = (http.client.HTTPSConnection if secure else http.client.HTTPConnection)(
         parts.netloc, timeout=timeout)
     try:
         target = parts.path + (f"?{parts.query}" if parts.query else "")
-        connection.request(method, target, body=body, headers=headers or {})
+        connection.request(method, target, body=body,
+                           headers={"User-Agent": USER_AGENT, **(headers or {})})
         response = connection.getresponse()
         return response.status, response.read()
     except (OSError, http.client.HTTPException) as error:
@@ -318,7 +324,8 @@ class Agent:
 
     def __init__(self, api_key, org_id, workspace_id, kb_id,
                  inbox=ROOT / "data" / "inbox", state_path=ROOT / "updater" / "state.json",
-                 base_url=BASE_URL, poll_seconds=5, max_wait=600, min_age=5):
+                 base_url=BASE_URL, poll_seconds=5, max_wait=600, min_age=5,
+                 stop_at=None):
         if len(api_key) >= 8:
             SECRETS.add(api_key)
         self.kb = KnowledgeBase(api_key, org_id, workspace_id, kb_id, base_url)
@@ -328,6 +335,7 @@ class Agent:
         self.poll_seconds = poll_seconds
         self.max_wait = max_wait
         self.min_age = min_age
+        self.stop_at = stop_at  # no file is started after this moment
         self.ignored = set()
         self.files = {}
         if self.state_path.exists():
@@ -348,7 +356,10 @@ class Agent:
         present = sorted(p for p in self.inbox.iterdir()
                          if p.is_file() and not p.name.startswith((".", "~$")))
         log.info("checking %s: %d file(s)", self.inbox, len(present))
-        for path in present:
+        for at, path in enumerate(present):
+            if self.stop_at is not None and now() > self.stop_at:
+                log.info("time is up: %d file(s) left for the next run", len(present) - at)
+                break
             try:
                 self._handle(path)
             except KeyRefused:
@@ -557,6 +568,7 @@ class Agent:
 def main(argv=None, env_path=ROOT / ".env", base_url=BASE_URL):
     parser = argparse.ArgumentParser(description="Keep the knowledge base in step with data/inbox/.")
     parser.add_argument("--once", action="store_true", help="check the inbox once and stop")
+    parser.add_argument("--minutes", type=float, help="start no new file after this long")
     args = parser.parse_args(argv)
 
     names = (*REQUIRED, "KB_ID_NATIONAL")
@@ -571,11 +583,14 @@ def main(argv=None, env_path=ROOT / ".env", base_url=BASE_URL):
         logging.FileHandler(ROOT / "updater" / "agent.log", encoding="utf-8"),
     ])
     # A fresh checkout looks like files changed just now, and a slow file is picked up next run.
-    pace = {"min_age": 0, "max_wait": 60} if args.once else {}
+    pace = {"min_age": 0, "max_wait": 60, "poll_seconds": 2} if args.once else {}
+    if args.minutes:
+        pace["stop_at"] = now() + args.minutes * 60
     inbox, state = ROOT / "data" / "inbox", ROOT / "updater" / "state"
     places = [("KB_ID", inbox, state / "ap.json")]
     if settings.get("KB_ID_NATIONAL"):
-        places.append(("KB_ID_NATIONAL", inbox / "national", state / "national.json"))
+        # The short list goes first, so a time limit never leaves it out.
+        places.insert(0, ("KB_ID_NATIONAL", inbox / "national", state / "national.json"))
     agents = [Agent(*(settings[name] for name in REQUIRED[:3]), settings[kb],
                     inbox=folder, state_path=path, base_url=base_url, **pace)
               for kb, folder, path in places]

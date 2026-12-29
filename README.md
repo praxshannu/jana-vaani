@@ -1,20 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Jana Vaani (జనవాణి)
 
-# Run and deploy your AI Studio app
+Ask about village works, money, schemes and the right to information, by voice or text. Independent student prototype, not a government service. Scope and API: `JANA_VAANI_PRD.md`.
 
-This contains everything you need to run your app locally.
+- Backend: `api/`, `lib/`, `data/`. Routes `GET /api/health`, `POST /api/ask`, `/api/transcribe`, `/api/speak`.
+- Website: `src/`, served from the same site as the API.
+- Android app: `android/`.
 
-View your app in AI Studio: https://ai.studio/apps/ad49162c-3293-455e-aaa5-3375bd59211a
+## Run
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- Set `SARVAM_API_KEY` in `.env.local` (local), in Vercel settings, and in GitHub Actions secrets.
+- `npm install`, then `npm test` (fake Sarvam, no credits) and `npm run build`.
+- `.github/workflows/update.yml` refreshes `data/updates.json` every 6 hours.

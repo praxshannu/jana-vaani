@@ -1,0 +1,266 @@
+[
+  {
+    "id": "work-122298067",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Operation and Maintenance of drinking/piped water supply system"
+    },
+    "text": "Focus area: Drinking water. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 134855,
+    "spent": 195014,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122298067",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122275277",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Wage/ Honorarium/ Remuneration to Staff"
+    },
+    "text": "Focus area: Administrative & Technical Support. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 90030,
+    "spent": 24000,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122275277",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122297756",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Purchase of equipment (including safety equipment) for waste management"
+    },
+    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 77838,
+    "spent": 77490,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122297756",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122298769",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Maintenance of Street Lights"
+    },
+    "text": "Focus area: Maintenance of community system. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: not started.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 100000,
+    "spent": 90000,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122298769",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122394232",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Operation & maintenance of composting shed/center"
+    },
+    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 57017,
+    "spent": 31500,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122394232",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-122297274",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Payment of honorarium to swachhagrahis"
+    },
+    "text": "Focus area: Sanitation. Plan status: WORK ONGOING. Technical approval: done. Administrative approval: done. Physical progress: recorded.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 14983,
+    "spent": 25270,
+    "status": "inProgress",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122297274",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-road-122284576",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Construction of roads"
+    },
+    "text": "Focus area: Roads. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 1153000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122284576",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-road-122299059",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Construction of roads"
+    },
+    "text": "Focus area: Roads. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 31838,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122299059",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-road-122277206",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Repairing and maintenance of roads"
+    },
+    "text": "Focus area: Water Conservation. Plan status: Activity Approved. Technical approval: not done. Administrative approval: not done. Physical progress: not started.",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 30010,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122277206",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "doc-rti-request",
+    "type": "document",
+    "title": {
+      "te": null,
+      "en": "Right to Information Act, 2005: how to ask"
+    },
+    "text": "A person who wants information asks in writing or electronically, in English, Hindi or the official language of the area, to the Public Information Officer. No reason is needed. (Section 6)",
+    "place": null,
+    "year": null,
+    "planned": null,
+    "spent": null,
+    "status": null,
+    "agency": null,
+    "source": {
+      "title": "Right to Information Act, 2005: how to ask",
+      "issuer": "Government of India",
+      "url": "https://www.iitg.ac.in/rti/links/rti-act.pdf",
+      "checkedOn": "2026-12-29",
+      "isDemo": false
+    }
+  },
+  {
+    "id": "doc-rti-time",
+    "type": "document",
+    "title": {
+      "te": null,
+      "en": "Right to Information Act, 2005: time limits"
+    },
+    "text": "The officer must reply within 30 days. A first appeal can be made within 30 days to a senior officer. (Sections 7 and 19)",
+    "place": null,
+    "year": null,
+    "planned": null,
+    "spent": null,
+    "status": null,
+    "agency": null,
+    "source": {
+      "title": "Right to Information Act, 2005: time limits",
+      "issuer": "Government of India",
+      "url": "https://www.iitg.ac.in/rti/links/rti-act.pdf",
+      "checkedOn": "2026-12-29",
+      "isDemo": false
+    }
+  },
+  {
+    "id": "doc-rti-fee",
+    "type": "document",
+    "title": {
+      "te": null,
+      "en": "Andhra Pradesh RTI fee rules"
+    },
+    "text": "Andhra Pradesh RTI fee: village level none; mandal level Rs 5; other public authorities Rs 10. (G.O.Ms.No.454, Rule 3)",
+    "place": null,
+    "year": null,
+    "planned": null,
+    "spent": null,
+    "status": null,
+    "agency": null,
+    "source": {
+      "title": "Andhra Pradesh RTI fee rules",
+      "issuer": "Government of Andhra Pradesh",
+      "url": "https://tslsa.telangana.gov.in/rti_rules.pdf",
+      "checkedOn": "2026-12-29",
+      "isDemo": false
+    }
+  }
+]

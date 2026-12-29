@@ -1,140 +1,320 @@
-import { useState } from 'react';
-import { Download } from 'lucide-react';
-import { AndroidPhonePreview } from './components/AndroidPhonePreview';
-import { InspectorTab, ProjectInspector } from './components/ProjectInspector';
-import { ANDROID_PROJECT_FILES } from './lib/androidProject';
-import { buildZipBlob, triggerDownload } from './lib/zipBuilder';
+// The one page in PRD section 9. It shows what the backend returns and never answers by itself.
+import { useEffect, useRef, useState } from 'react';
+import { Mic, Square } from 'lucide-react';
+import {
+  AppLanguage,
+  ChatMessage,
+  FIXED_ERROR,
+  FIXED_GREETING,
+  LANGUAGES,
+  MAX_RECORD_SECONDS,
+  apiAsk,
+  apiHealth,
+  apiSpeak,
+  apiTranscribe,
+  buildWhatsAppUrl,
+  formatInr,
+  historyFrom,
+} from './lib/janaVaani';
+
+const greeting = (language: AppLanguage): ChatMessage => ({
+  id: 0,
+  role: 'assistant',
+  text: FIXED_GREETING[language],
+  greeting: true,
+});
+
+// A silent clip: playing it during a tap lets phones play the spoken reply later.
+const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 
 export default function App() {
-  const [apiBaseUrl, setApiBaseUrl] = useState('');
-  const [inspectorTab, setInspectorTab] = useState<InspectorTab>('source');
-  const [mobileView, setMobileView] = useState<'preview' | 'code'>('preview');
-  const [queuedPrompt, setQueuedPrompt] = useState<{
-    id: number;
-    text: string;
-  } | null>(null);
+  const [language, setLanguage] = useState<AppLanguage>('te');
+  const [messages, setMessages] = useState<ChatMessage[]>([greeting('te')]);
+  const [text, setText] = useState('');
+  const [voiceReply, setVoiceReply] = useState(true);
+  const [busy, setBusy] = useState(false);
+  const [recording, setRecording] = useState(false);
+  const [notice, setNotice] = useState('');
+  const [lastUpdated, setLastUpdated] = useState<string | null>(null);
 
-  const handleDownloadZip = () => {
-    const zipBlob = buildZipBlob(
-      ANDROID_PROJECT_FILES.map((file) => ({
-        path: `android/${file.path}`,
-        content: file.content,
-      }))
-    );
-    triggerDownload(zipBlob, 'jana-vaani-android.zip');
+  const nextId = useRef(1);
+  const chat = useRef(0); // changes when the chat is cleared, so late replies are dropped
+  const recorder = useRef<MediaRecorder | null>(null);
+  const stopTimer = useRef(0);
+  const player = useRef<HTMLAudioElement | null>(null);
+  const end = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    apiHealth()
+      .then((health) => setLastUpdated(health.lastUpdated))
+      .catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    end.current?.scrollIntoView({ block: 'end' });
+  }, [messages, busy]);
+
+  const unlockAudio = () => {
+    player.current ??= new Audio();
+    player.current.src = SILENCE;
+    void player.current.play().catch(() => {});
   };
 
-  const handleQuickAsk = (text: string) => {
-    setQueuedPrompt({ id: Date.now(), text });
-    setMobileView('preview');
+  const stopRecording = () => {
+    window.clearTimeout(stopTimer.current);
+    setRecording(false);
+    if (recorder.current?.state === 'recording') recorder.current.stop();
   };
 
-  const openInspectorTab = (tab: InspectorTab) => {
-    setInspectorTab(tab);
-    setMobileView('code');
+  const changeLanguage = (next: AppLanguage) => {
+    if (next === language) return;
+    chat.current += 1;
+    player.current?.pause();
+    stopRecording();
+    setLanguage(next);
+    setMessages([greeting(next)]);
+    setText('');
+    setNotice('');
+    setBusy(false);
+  };
+
+  const ask = async (raw: string) => {
+    const question = raw.trim();
+    if (!question) return;
+    const mine = chat.current;
+    const history = historyFrom(messages);
+    setMessages((all) => [...all, { id: nextId.current++, role: 'user', text: question }]);
+    setText('');
+    setNotice('');
+    setBusy(true);
+
+    const answer = await apiAsk(question, language, history);
+    if (mine !== chat.current) return;
+    setMessages((all) => [
+      ...all,
+      {
+        id: nextId.current++,
+        role: 'assistant',
+        text: answer.reply,
+        amounts: answer.amounts,
+        sources: answer.sources,
+        office: answer.office,
+        shareText: answer.shareText,
+      },
+    ]);
+    if (answer.lastUpdated) setLastUpdated(answer.lastUpdated);
+    setBusy(false);
+
+    if (!voiceReply || !player.current) return;
+    try {
+      const speech = await apiSpeak(answer.reply, language);
+      if (mine !== chat.current) return;
+      player.current.src = `data:${speech.mimeType};base64,${speech.audioBase64}`;
+      await player.current.play();
+    } catch {
+      // The text reply stays on screen.
+    }
+  };
+
+  const send = () => {
+    if (busy || recording || !text.trim()) return;
+    unlockAudio();
+    void ask(text);
+  };
+
+  const toggleMic = async () => {
+    if (recording) {
+      unlockAudio();
+      stopRecording();
+      return;
+    }
+    if (busy) return;
+    unlockAudio();
+    const mine = chat.current;
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const type = ['audio/webm', 'audio/mp4'].find((t) => MediaRecorder.isTypeSupported(t));
+      const rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
+      const chunks: Blob[] = [];
+      rec.ondataavailable = (event) => chunks.push(event.data);
+      rec.onstop = async () => {
+        stream.getTracks().forEach((track) => track.stop());
+        if (mine !== chat.current) return;
+        setBusy(true);
+        try {
+          const audio = new Blob(chunks, { type: rec.mimeType || type });
+          const heard = (await apiTranscribe(audio, language)).text.trim();
+          if (mine !== chat.current) return;
+          if (!heard) throw new Error('Nothing heard');
+          await ask(heard);
+        } catch {
+          if (mine !== chat.current) return;
+          setBusy(false);
+          setNotice(FIXED_ERROR[language]);
+        }
+      };
+      recorder.current = rec;
+      rec.start();
+      setRecording(true);
+      setNotice('');
+      stopTimer.current = window.setTimeout(stopRecording, MAX_RECORD_SECONDS * 1000);
+    } catch {
+      setNotice('Microphone is not available. Please type your question.');
+    }
   };
 
   return (
-    <div className="min-h-screen bg-[#F6F8F7] text-[#111916] flex flex-col">
-      {/* Clean single-row, three-zone top bar */}
-      <header className="sticky top-0 z-30 border-b border-[#D5DDD9] bg-white">
-        <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-8 px-4 sm:px-6 h-16">
-          <a
-            href="#top"
-            className="font-[var(--font-display)] text-lg font-bold tracking-tight text-[#0B5D3B] whitespace-nowrap shrink-0"
-          >
-            జనవాణి Android
-          </a>
-
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-[#47544F]">
-            <button
-              type="button"
-              onClick={() => openInspectorTab('source')}
-              className="hover:text-[#0B5D3B] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-            >
-              Kotlin Source
-            </button>
-            <button
-              type="button"
-              onClick={() => openInspectorTab('backend')}
-              className="hover:text-[#0B5D3B] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-            >
-              Mock & API
-            </button>
-            <button
-              type="button"
-              onClick={() => openInspectorTab('spec')}
-              className="hover:text-[#0B5D3B] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-            >
-              Permissions
-            </button>
-          </nav>
-
-          <button
-            type="button"
-            onClick={handleDownloadZip}
-            className="inline-flex items-center gap-2 rounded-lg bg-[#0B5D3B] px-4 py-2 text-sm font-semibold text-white hover:bg-[#08472D] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <Download className="h-4 w-4" />
-            <span>Download Android ZIP</span>
-          </button>
-        </div>
+    <div className="mx-auto flex h-dvh max-w-[480px] flex-col bg-white text-[18px]">
+      <header className="shrink-0 bg-brand px-4 py-3 text-white">
+        <h1 className="text-[22px] font-bold">జనవాణి · Jana Vaani</h1>
       </header>
 
-      {/* Mobile view switch */}
-      <div className="lg:hidden border-b border-[#D5DDD9] bg-white px-4 py-2">
-        <div className="grid grid-cols-2 gap-1 rounded-lg bg-[#E6ECE9] p-1">
+      <div className="grid shrink-0 grid-cols-4 gap-1 border-b border-line p-2" role="group" aria-label="Language">
+        {LANGUAGES.map(({ code, label }) => (
           <button
+            key={code}
             type="button"
-            onClick={() => setMobileView('preview')}
-            className={`min-h-[40px] rounded-md text-sm font-semibold transition-colors cursor-pointer ${
-              mobileView === 'preview'
-                ? 'bg-white text-[#111916] shadow-sm'
-                : 'text-[#47544F]'
+            aria-pressed={language === code}
+            onClick={() => changeLanguage(code)}
+            className={`min-h-12 rounded-lg border text-[18px] ${
+              language === code ? 'border-brand bg-brand font-bold text-white' : 'border-line bg-white'
             }`}
           >
-            App Preview
+            {label}
           </button>
-          <button
-            type="button"
-            onClick={() => setMobileView('code')}
-            className={`min-h-[40px] rounded-md text-sm font-semibold transition-colors cursor-pointer ${
-              mobileView === 'code'
-                ? 'bg-white text-[#111916] shadow-sm'
-                : 'text-[#47544F]'
-            }`}
-          >
-            Kotlin Project
-          </button>
-        </div>
+        ))}
       </div>
 
-      {/* Main two-column workspace */}
-      <main
-        id="top"
-        className="mx-auto w-full max-w-[1440px] flex-1 px-4 sm:px-6 py-6"
-      >
-        <div className="grid grid-cols-1 lg:grid-cols-[440px_1fr] gap-6 items-start">
-          <div className={mobileView === 'preview' ? 'block' : 'hidden lg:block'}>
-            <AndroidPhonePreview
-              apiBaseUrl={apiBaseUrl}
-              queuedPrompt={queuedPrompt}
-              onPromptConsumed={() => setQueuedPrompt(null)}
-            />
-          </div>
-
-          <div className={mobileView === 'code' ? 'block' : 'hidden lg:block'}>
-            <ProjectInspector
-              apiBaseUrl={apiBaseUrl}
-              onApiBaseUrlChange={setApiBaseUrl}
-              activeTab={inspectorTab}
-              onTabChange={setInspectorTab}
-              onQuickAsk={handleQuickAsk}
-              onDownloadZip={handleDownloadZip}
-            />
-          </div>
-        </div>
+      <main className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4" aria-live="polite">
+        {messages.map((message) => (
+          <Message key={message.id} message={message} />
+        ))}
+        {busy && <p aria-label="Waiting for the reply">…</p>}
+        <div ref={end} />
       </main>
+
+      <div className="shrink-0 space-y-2 border-t border-line p-3">
+        {notice && (
+          <p role="alert" className="text-demo">
+            {notice}
+          </p>
+        )}
+        <form
+          className="flex items-center gap-2"
+          onSubmit={(event) => {
+            event.preventDefault();
+            send();
+          }}
+        >
+          <button
+            type="button"
+            onClick={toggleMic}
+            disabled={busy && !recording}
+            aria-label={recording ? 'Stop recording' : 'Record a question'}
+            className={`flex size-14 shrink-0 items-center justify-center rounded-full text-white disabled:opacity-40 ${
+              recording ? 'animate-pulse bg-demo' : 'bg-brand'
+            }`}
+          >
+            {recording ? <Square size={28} /> : <Mic size={30} />}
+          </button>
+          <input
+            value={text}
+            onChange={(event) => setText(event.target.value)}
+            maxLength={500}
+            aria-label="Your question"
+            className="min-h-12 min-w-0 flex-1 rounded-lg border border-line px-3 text-[18px]"
+          />
+          <button type="submit" disabled={busy || recording} className="min-h-12 rounded-lg bg-brand px-4 font-bold text-white disabled:opacity-40">
+            Send
+          </button>
+        </form>
+        <label className="flex min-h-12 items-center justify-between">
+          Voice reply
+          <input
+            type="checkbox"
+            role="switch"
+            checked={voiceReply}
+            onChange={(event) => {
+              setVoiceReply(event.target.checked);
+              if (!event.target.checked) player.current?.pause();
+            }}
+            className="size-7 accent-brand"
+          />
+        </label>
+      </div>
+
+      <footer className="shrink-0 border-t border-line px-3 py-2 text-center text-[18px] leading-snug text-muted">
+        <p>Records last updated: {lastUpdated ?? 'not yet'}</p>
+        <p>Independent student prototype. Not a government service and not linked to any party. Do not share OTP or Aadhaar.</p>
+      </footer>
+    </div>
+  );
+}
+
+function Message({ message }: { message: ChatMessage }) {
+  const { role, text, amounts, sources, office, shareText } = message;
+  if (role === 'user') {
+    return <p className="ml-auto w-fit max-w-[85%] rounded-2xl bg-brand-soft px-4 py-2 break-words">{text}</p>;
+  }
+  return (
+    <div className="max-w-[92%] space-y-2">
+      <p className="w-fit rounded-2xl border border-line px-4 py-2 break-words">{text}</p>
+
+      {amounts && (
+        <dl className="rounded-xl border border-line p-3">
+          {(
+            [
+              ['Planned', amounts.planned],
+              ['Spent', amounts.spent],
+              ['Balance', amounts.balance],
+            ] as const
+          ).map(([label, value]) => (
+            <div key={label} className="flex justify-between gap-3">
+              <dt>{label}</dt>
+              <dd className="font-bold">{formatInr(value)}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+
+      {sources?.map((source) => (
+        <div key={source.url + source.title} className="rounded-xl border border-line p-3 break-words">
+          {source.isDemo && <p className="font-bold text-demo">DEMO DATA</p>}
+          <p className="font-bold">{source.title}</p>
+          <p>{source.issuer}</p>
+          <p className="text-muted">Last checked {source.checkedOn}</p>
+          <a href={source.url} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center text-brand underline">
+            Open source
+          </a>
+        </div>
+      ))}
+
+      {office && (
+        <div className="rounded-xl border border-brand p-3">
+          <p className="font-bold">{office.name}</p>
+          <ul className="list-disc pl-5">
+            {office.carry.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          {office.phone && (
+            <a href={`tel:${office.phone}`} className="mt-2 flex min-h-12 items-center justify-center rounded-lg bg-brand font-bold text-white">
+              Call {office.phone}
+            </a>
+          )}
+        </div>
+      )}
+
+      {shareText && (
+        <a
+          href={buildWhatsAppUrl(shareText)}
+          target="_blank"
+          rel="noreferrer"
+          className="flex min-h-12 items-center justify-center rounded-lg bg-whatsapp font-bold text-white"
+        >
+          WhatsApp
+        </a>
+      )}
     </div>
   );
 }

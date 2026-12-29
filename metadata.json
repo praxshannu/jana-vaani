@@ -1,6 +1,0 @@
-{
-  "name": "Jana Vaani Android",
-  "description": "Kotlin and Jetpack Compose Android app for Jana Vaani (జనవాణి) with live interactive preview, mock mode, and full source inspector.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

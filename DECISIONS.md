@@ -1,10 +1,32 @@
 # Decisions
 
-- `API_BASE_URL` reads `import.meta.env.VITE_API_BASE_URL` and defaults to `""` so the app starts in mock mode with no API key in the client.
-- The local greeting message is omitted from the `history` array (last 6 messages) sent to `POST /api/ask`.
-- In mock mode (`API_BASE_URL` empty), tapping the mic shows an inline notice asking the user to type instead of returning fake transcription text.
-- `lastUpdated` is shown verbatim from the API (`2026-12-29T12:00:00Z` in mock mode) in the footer to avoid timezone mismatch.
-- `metadata.json` adds `"microphone"` to `requestFramePermissions` to allow voice recording inside the preview frame.
-- On narrow mobile viewports, the 4 language buttons use a 2x2 grid (`sm:grid-cols-4` on wider screens) so every label stays single-line at `18px` with `>= 48px` height.
-- Screen element labels (`Planned`, `Spent`, `Balance`, `Last checked`, `DEMO DATA`, `Send`, `Voice reply`, footer text) use the exact wording from PRD Section 9.
-- Notice: `/src/janaVaani.ts` stays a helper module imported by the single React page in `/src/App.tsx`.
+## Data (29 December 2026)
+
+- The sample road record is gone. `data/records.json` holds nine activities of the Thotlapalem 2025-26 plan from eGramSwaraj, plus the three RTI documents.
+- All nine stay `isDemo: true` until Praveen confirms the figures were checked, so the page shows DEMO DATA on them and the AI may call them sample data.
+- `spent` is `null` when the site shows no voucher. The reply must say no spending is recorded, never that nothing was spent.
+- A work with `spent: null` gets no amounts card: the Android app cannot read a `null` inside `amounts`. The planned figure is in the reply text.
+- Two activities (122298067 and 122297274) show more spent than planned, so their balance is negative. The figures are shown as the plan file gives them.
+- Approval and progress status are written in each record's `text`. `title.te` and `agency` are `null` because the site does not give them.
+- `data/roads.json` and `scripts/fetch_village.py` are the raw road download. The backend reads `records.json` only.
+
+## Backend
+
+- Plain JavaScript in `api/` and `lib/`, so Vercel and the tests need no compile step.
+- The office `carry` list says "a photo of the work" (changed from "a photo of the road" at Praveen's request), and is English in every language.
+- The reply prompt has one extra sentence about `spent: null` (Praveen's request).
+- RTI seed text checked on 29 December 2026 against the two linked PDFs.
+- The number check also rejects "5 lakh" style words unless the evidence has them.
+- Sarvam voice APIs take `language_code` (checked in the Sarvam docs).
+- The update script remembers pages it has read (`seen`), so they are not paid for again. It leaves `publishedOn` null.
+- `lastUpdated` is `null` until the update agent has run.
+- Watch list: the Guntur District Court's two pages. The Guntur district website (`guntur.ap.gov.in`) has a certificate that expired on 8 December 2026, and TLS checks are not switched off. Scanned PDFs give no text and are skipped.
+- `updater/agent.py` (not in the PRD) mirrors `data/inbox/` into the Sarvam knowledge base. Nothing in the backend depends on it.
+
+## Website
+
+- One page in `src/`, replacing the Android preview shell. It calls `/api/...` on its own site and has no mock mode.
+- Footer shows `lastUpdated` as the API gives it, or "not yet" while it is `null`.
+- The language buttons sit in one row, and the mic sits beside the text box, so the chat has room on a phone.
+- When the microphone is refused it says "Microphone is not available. Please type your question." (the PRD gives no wording). Voice failures show the fixed error sentence.
+- The greeting is not sent in `history`.

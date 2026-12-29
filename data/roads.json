@@ -1,0 +1,68 @@
+[
+  {
+    "id": "work-road-122277206",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Repairing and maintenance of roads"
+    },
+    "text": "",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 30010,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122277206",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-road-122284576",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Construction of roads"
+    },
+    "text": "",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 1153000,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122284576",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  },
+  {
+    "id": "work-road-122299059",
+    "type": "work",
+    "title": {
+      "te": null,
+      "en": "Construction of roads"
+    },
+    "text": "",
+    "place": "Thotlapalem Gram Panchayat, Chebrole",
+    "year": "2025-26",
+    "planned": 31838,
+    "spent": null,
+    "status": "notStarted",
+    "agency": null,
+    "source": {
+      "title": "eGramSwaraj, Approved Plan Wise Activity Details, Thotlapalem 2025-2026, activity 122299059",
+      "issuer": "Ministry of Panchayati Raj, eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+      "checkedOn": "2026-12-29",
+      "isDemo": true
+    }
+  }
+]

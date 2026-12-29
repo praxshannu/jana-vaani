@@ -1,0 +1,455 @@
+{
+  "isDemo": true,
+  "fetchedAt": "2026-12-29T18:55:16+05:30",
+  "source": "https://egramswaraj.gov.in/planWiseActivitiesDetails.do",
+  "state": "Andhra Pradesh",
+  "planYear": "2025-2026",
+  "district": "Guntur",
+  "block": "Chebrole",
+  "village": "Thotlapalem",
+  "villageCode": "200076",
+  "planType": "Main Plan (5698996)",
+  "activityList": [
+    "Operation and Maintenance of drinking/piped water supply system (122298067)",
+    "Benefits to PDS beneficiaries (118790991)",
+    "Wage/ Honorarium/ Remuneration to Staff (122275277)",
+    "Repair of pipe drinking water (122275781)",
+    "Construction/Maintenenace/Upgradation of Segregation Unit (122276453)",
+    "Maintenance/ Upgradation of Gram Panchayat Bhawan (122277499)",
+    "New Orchard Development (122277885)",
+    "X-ray machine for animals in block/district level veterinary centre (122278481)",
+    "Equipment for Hospital/ Ambulance service/ Health Centres (122278825)",
+    "Organising of Gram Sabha/ Ward Sabha/ Mahila Sabha/ GPDP (122282640)",
+    "Wage/ Honorarium/ Remuneration to Staff (122282944)",
+    "VPRP Demand for work under MGNREGA (Demand for work under MGNREGA by eligible HH) (122284245)",
+    "Inclusion of name in the list for State specific scheme for rural housing/ PMAY (122285431)",
+    "Retrofitting of single pit toilets to twin pit toilets (122286448)",
+    "Repair of pipe drinking water (122291792)",
+    "Fencing of Ponds (122293133)",
+    "Grey water treatment plant (122293525)",
+    "Orientation for water user and community groups (122295420)",
+    "Purchase of water testing kit (122296432)",
+    "Water purification system that wastes less water (122296824)",
+    "Purchase of equipment (including safety equipment) for waste management (122297756)",
+    "Maintenance of Street Lights (122298769)",
+    "Benefits to PDS beneficiaries (122299887)",
+    "Enrolment drive in School Technical Educational Institute/ Tracking of the drop out children (122370050)",
+    "VPRP Public Goods - Community toilet (122370534)",
+    "Preparation of Job Card of eligible households (122371805)",
+    "Awareness creation of Menstrual Health and Hygiene (122373941)",
+    "Camp for inclusion of name in the list of health card/ health insurance (122368444)",
+    "Improved sanitation related activities in health infrastructure (122368695)",
+    "IEC materials on Nutrition; supplementary notorious food groups (122369652)",
+    "Awarness generation for use of water-efficient fixtures for taps and showerheads, and toilet flush (122371041)",
+    "Construction of Bio-Gas and Compost Unit (122371496)",
+    "VPRP: Demands for farmer welfare under State specific scheme (122372266)",
+    "Skill training of Youths / SHG/ Women/ others (122372665)",
+    "Awareness Campaign on anemia and related issues (122373080)",
+    "Access to Maternal Benefits (122373392)",
+    "Repairing and maintenance of roads (122277206)",
+    "IEC materials on Nutrition (122285903)",
+    "Platform construction at community drinking water (122296056)",
+    "Wage/ Honorarium/ Remuneration to Staff (122298525)",
+    "Skill development training (122365325)",
+    "Creation of SHGs in GPs (122366689)",
+    "Creation of SHGs in GPs (122366978)",
+    "Installation of Street Lights (122276880)",
+    "Repair of School Doors/ Windows/ Gates/ Fixtures (122281094)",
+    "Construction of roads (122284576)",
+    "VPRP- Public Services- Mid day meal provisions (122368981)",
+    "Access to Maternal Benefits (122374363)",
+    "Creation of a new source of drinking water (122286945)",
+    "Chlorinization of drinking water source (122292192)",
+    "Cleaning of over-head tank (122292728)",
+    "Extension of existing pipeline (122292894)",
+    "Infrastructure and training on solid and liquid waste management (122293903)",
+    "Maintenance of community toilet (122294215)",
+    "Maintenance of Drip irrigation system/Sprinkler/UG Pipe (122294466)",
+    "Maintenance of traditional Ponds / Tanks (122294739)",
+    "Maintenance of Water treatment plant (122295095)",
+    "VPRP- Demand for Saubhagya electricity connection (122364568)",
+    "Creation of SHGs in GPs/ Providing support to SHGs (122367582)",
+    "VPRP Demand for PMAY (122367903)",
+    "VPRP- Demand for UJJWALA Gas connection (122368230)",
+    "Construction of roads (122299059)",
+    "Payment of re-occurring electricity charges of intra-village water supply systems (122393780)",
+    "Operation & maintenance of composting shed/center (122394232)",
+    "VPRP: Demands for farmer welfare under State specific scheme (122396150)",
+    "Establishment of Agricultural produce procurement unit under MGNREGA (122397834)",
+    "Payment of honorarium to swachhagrahis (122297274)"
+  ],
+  "roadActivities": [
+    {
+      "code": "122277206",
+      "name": "Repairing and maintenance of roads",
+      "screenshot": "evidence/thotlapalem-2025-2026-122277206.png",
+      "sections": [
+        {
+          "title": "Activity Details",
+          "tables": [
+            {
+              "head": [
+                "Activity Code",
+                "Activity Name",
+                "Activity Description",
+                "Theme Name",
+                "Activity Type",
+                "State Name",
+                "Local Body Name",
+                "Financial Year"
+              ],
+              "rows": [
+                [
+                  "122277206",
+                  "Repairing and maintenance of roads",
+                  "repairing and maintenance of roads",
+                  "Theme 6 - Self-sufficient Infrastructure in Village",
+                  "Community Works",
+                  "Andhra Pradesh",
+                  "Thotlapalem (200076)",
+                  "2025"
+                ]
+              ]
+            },
+            {
+              "head": [
+                "Focus Area",
+                "Activity Status",
+                "Activity Cost",
+                "Output Type",
+                "Work Type",
+                "Costless Activity",
+                "Delegated Activity",
+                "Sharable Activity"
+              ],
+              "rows": [
+                [
+                  "Water Conservation",
+                  "Activity Approved",
+                  "30010",
+                  "Maintenance",
+                  "Maintenance",
+                  "No",
+                  "No",
+                  "No"
+                ]
+              ]
+            }
+          ],
+          "text": ""
+        },
+        {
+          "title": "Fund Allocation",
+          "tables": [
+            {
+              "head": [
+                "Scheme",
+                "Scheme/Component",
+                "Amount Allocated"
+              ],
+              "rows": [
+                [
+                  "Own Funds",
+                  "Own Funds",
+                  "30010"
+                ]
+              ]
+            }
+          ],
+          "text": ""
+        },
+        {
+          "title": "Technical Approval Details",
+          "tables": [],
+          "text": "Technical Approval not done"
+        },
+        {
+          "title": "Administrative Approval Details",
+          "tables": [],
+          "text": "Admin Approval not done"
+        },
+        {
+          "title": "Physical Progress Details",
+          "tables": [],
+          "text": "Physical Progress not started"
+        },
+        {
+          "title": "Expenditure Details",
+          "tables": [],
+          "text": "No Data Found"
+        }
+      ],
+      "serverReplies": {
+        "activitySectionData.do": "{\"activityCd\":122277206,\"assetDetails\":false,\"astTyp\":null,\"astCatNm\":null,\"astSubCatNm\":null,\"astCvrgCd\":null,\"astUntTyp\":null,\"astNumOfUnt\":null,\"astUnitCost\":null,\"location\":null,\"fundAllocation\":[{\"schemeCode\":\"Own Funds\",\"componentCode\":\"Own Funds\",\"amountTotal\":30010}],\"trngCatCd\":null,\"trngOrgByCd\":null,\"trngSubject\":null,\"totTrainees\":null,\"totDurationDays\":null,\"activityType\":\"Community Works\",\"stateName\":\"Andhra Pradesh\",\"plnUntCd\":200076,\"plnUntNm\":\"Thotlapalem\",\"dlagtdPlnUntCd\":null,\"dlagtdPlnUntNm\":null,\"fnclYr\":2025,\"activityName\":\"Repairing and maintenance of roads\",\"activityDesc\":\"repairing and maintenance of roads\",\"focusArea\":\"Water Conservation\",\"activityForCostlessFlag\":0,\"totalCost\":30010,\"outputTypCd\":105,\"outputTyp\":\"Maintenance\",\"activityStts\":\"Activity Approved\",\"workTyp\":\"Maintenance\",\"activityFor\":null,\"dlagtdFlag\":null,\"shareable\":false,\"themeName\":\"Theme 6 - Self-sufficient Infrastructure in Village\",\"operationalTyp\":null,\"operationalRemarks\":null}",
+        "technicalApprovalSectionData.do": "",
+        "admApprovalSectionData.do": "[]",
+        "physicalProgressSectionData.do": "",
+        "expenditureDetails.do": "[]"
+      }
+    },
+    {
+      "code": "122284576",
+      "name": "Construction of roads",
+      "screenshot": "evidence/thotlapalem-2025-2026-122284576.png",
+      "sections": [
+        {
+          "title": "Activity Details",
+          "tables": [
+            {
+              "head": [
+                "Activity Code",
+                "Activity Name",
+                "Activity Description",
+                "Theme Name",
+                "Activity Type",
+                "State Name",
+                "Local Body Name",
+                "Financial Year"
+              ],
+              "rows": [
+                [
+                  "122284576",
+                  "Construction of roads",
+                  "construction of roads",
+                  "Theme 6 - Self-sufficient Infrastructure in Village",
+                  "Community Works",
+                  "Andhra Pradesh",
+                  "Thotlapalem (200076)",
+                  "2025"
+                ]
+              ]
+            },
+            {
+              "head": [
+                "Focus Area",
+                "Activity Status",
+                "Activity Cost",
+                "Output Type",
+                "Work Type",
+                "Costless Activity",
+                "Delegated Activity",
+                "Sharable Activity"
+              ],
+              "rows": [
+                [
+                  "Roads",
+                  "Activity Approved",
+                  "1153000",
+                  "Asset",
+                  "New/Fresh",
+                  "No",
+                  "No",
+                  "No"
+                ]
+              ]
+            },
+            {
+              "head": [
+                "Asset Type",
+                "Asset Category",
+                "Asset Sub Category",
+                "Coverage Area",
+                "Asset Unit Type",
+                "Asset No. Of Unit",
+                "Asset Unit Cost",
+                "Asset Location"
+              ],
+              "rows": [
+                [
+                  "Immovable",
+                  "Roads, Bridges & Culverts",
+                  "Road CC",
+                  "Area",
+                  "Meter",
+                  "1",
+                  "1153000",
+                  "Chebrolu (590307)"
+                ]
+              ]
+            }
+          ],
+          "text": ""
+        },
+        {
+          "title": "Fund Allocation",
+          "tables": [
+            {
+              "head": [
+                "Scheme",
+                "Scheme/Component",
+                "Amount Allocated"
+              ],
+              "rows": [
+                [
+                  "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin)",
+                  "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin)",
+                  "1153000"
+                ]
+              ]
+            }
+          ],
+          "text": ""
+        },
+        {
+          "title": "Technical Approval Details",
+          "tables": [],
+          "text": "Technical Approval not done"
+        },
+        {
+          "title": "Administrative Approval Details",
+          "tables": [],
+          "text": "Admin Approval not done"
+        },
+        {
+          "title": "Physical Progress Details",
+          "tables": [],
+          "text": "Physical Progress not started"
+        },
+        {
+          "title": "Expenditure Details",
+          "tables": [],
+          "text": "No Data Found"
+        }
+      ],
+      "serverReplies": {
+        "activitySectionData.do": "{\"activityCd\":122284576,\"assetDetails\":true,\"astTyp\":2,\"astCatNm\":\"Roads, Bridges & Culverts\",\"astSubCatNm\":\"Road CC\",\"astCvrgCd\":\"A\",\"astUntTyp\":4,\"astNumOfUnt\":1,\"astUnitCost\":1153000,\"location\":\"Chebrolu (590307) \\n \",\"fundAllocation\":[{\"schemeCode\":\"Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin)\",\"componentCode\":\" Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin)\",\"amountTotal\":1153000}],\"trngCatCd\":null,\"trngOrgByCd\":null,\"trngSubject\":null,\"totTrainees\":null,\"totDurationDays\":null,\"activityType\":\"Community Works\",\"stateName\":\"Andhra Pradesh\",\"plnUntCd\":200076,\"plnUntNm\":\"Thotlapalem\",\"dlagtdPlnUntCd\":null,\"dlagtdPlnUntNm\":null,\"fnclYr\":2025,\"activityName\":\"Construction of roads\",\"activityDesc\":\"construction of roads\",\"focusArea\":\"Roads\",\"activityForCostlessFlag\":0,\"totalCost\":1153000,\"outputTypCd\":101,\"outputTyp\":\"Asset\",\"activityStts\":\"Activity Approved\",\"workTyp\":\"New/Fresh\",\"activityFor\":null,\"dlagtdFlag\":null,\"shareable\":false,\"themeName\":\"Theme 6 - Self-sufficient Infrastructure in Village\",\"operationalTyp\":null,\"operationalRemarks\":null}",
+        "physicalProgressSectionData.do": "",
+        "admApprovalSectionData.do": "[]",
+        "technicalApprovalSectionData.do": "",
+        "expenditureDetails.do": "[]"
+      }
+    },
+    {
+      "code": "122299059",
+      "name": "Construction of roads",
+      "screenshot": "evidence/thotlapalem-2025-2026-122299059.png",
+      "sections": [
+        {
+          "title": "Activity Details",
+          "tables": [
+            {
+              "head": [
+                "Activity Code",
+                "Activity Name",
+                "Activity Description",
+                "Theme Name",
+                "Activity Type",
+                "State Name",
+                "Local Body Name",
+                "Financial Year"
+              ],
+              "rows": [
+                [
+                  "122299059",
+                  "Construction of roads",
+                  "construction of roads",
+                  "Theme 6 - Self-sufficient Infrastructure in Village",
+                  "Community Works",
+                  "Andhra Pradesh",
+                  "Thotlapalem (200076)",
+                  "2025"
+                ]
+              ]
+            },
+            {
+              "head": [
+                "Focus Area",
+                "Activity Status",
+                "Activity Cost",
+                "Output Type",
+                "Work Type",
+                "Costless Activity",
+                "Delegated Activity",
+                "Sharable Activity"
+              ],
+              "rows": [
+                [
+                  "Roads",
+                  "Activity Approved",
+                  "31838",
+                  "Asset",
+                  "New/Fresh",
+                  "No",
+                  "No",
+                  "No"
+                ]
+              ]
+            },
+            {
+              "head": [
+                "Asset Type",
+                "Asset Category",
+                "Asset Sub Category",
+                "Coverage Area",
+                "Asset Unit Type",
+                "Asset No. Of Unit",
+                "Asset Unit Cost",
+                "Asset Location"
+              ],
+              "rows": [
+                [
+                  "Immovable",
+                  "Roads, Bridges & Culverts",
+                  "Road CC",
+                  "Area",
+                  "Meter",
+                  "1",
+                  "31838",
+                  "Chebrolu (590307)"
+                ]
+              ]
+            }
+          ],
+          "text": ""
+        },
+        {
+          "title": "Fund Allocation",
+          "tables": [
+            {
+              "head": [
+                "Scheme",
+                "Scheme/Component",
+                "Amount Allocated"
+              ],
+              "rows": [
+                [
+                  "XV Finance Commission",
+                  "Basic Grant (untied)",
+                  "31838"
+                ]
+              ]
+            }
+          ],
+          "text": ""
+        },
+        {
+          "title": "Technical Approval Details",
+          "tables": [],
+          "text": "Technical Approval not done"
+        },
+        {
+          "title": "Administrative Approval Details",
+          "tables": [],
+          "text": "Admin Approval not done"
+        },
+        {
+          "title": "Physical Progress Details",
+          "tables": [],
+          "text": "Physical Progress not started"
+        },
+        {
+          "title": "Expenditure Details",
+          "tables": [],
+          "text": "No Data Found"
+        }
+      ],
+      "serverReplies": {
+        "activitySectionData.do": "{\"activityCd\":122299059,\"assetDetails\":true,\"astTyp\":2,\"astCatNm\":\"Roads, Bridges & Culverts\",\"astSubCatNm\":\"Road CC\",\"astCvrgCd\":\"A\",\"astUntTyp\":4,\"astNumOfUnt\":1,\"astUnitCost\":31838,\"location\":\"Chebrolu (590307) \\n \",\"fundAllocation\":[{\"schemeCode\":\"XV Finance Commission\",\"componentCode\":\"Basic Grant (untied)\",\"amountTotal\":31838}],\"trngCatCd\":null,\"trngOrgByCd\":null,\"trngSubject\":null,\"totTrainees\":null,\"totDurationDays\":null,\"activityType\":\"Community Works\",\"stateName\":\"Andhra Pradesh\",\"plnUntCd\":200076,\"plnUntNm\":\"Thotlapalem\",\"dlagtdPlnUntCd\":null,\"dlagtdPlnUntNm\":null,\"fnclYr\":2025,\"activityName\":\"Construction of roads\",\"activityDesc\":\"construction of roads\",\"focusArea\":\"Roads\",\"activityForCostlessFlag\":0,\"totalCost\":31838,\"outputTypCd\":101,\"outputTyp\":\"Asset\",\"activityStts\":\"Activity Approved\",\"workTyp\":\"New/Fresh\",\"activityFor\":null,\"dlagtdFlag\":null,\"shareable\":null,\"themeName\":\"Theme 6 - Self-sufficient Infrastructure in Village\",\"operationalTyp\":null,\"operationalRemarks\":null}",
+        "admApprovalSectionData.do": "[]",
+        "technicalApprovalSectionData.do": "",
+        "physicalProgressSectionData.do": "",
+        "expenditureDetails.do": "[]"
+      }
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { ArrowUpRight, ExternalLink, MessageCircleQuestion, Search } from 'lucid
 import { AppLanguage, formatInr } from '../lib/janaVaani';
 import { SECTOR_QUESTIONS } from '../lib/examples';
 import { DEPARTMENTS, RELEASES, SECTORS, WORKS, Work, total } from '../lib/explore';
+import { spendingChecked } from '../lib/checked';
 import type { Copy } from '../lib/copy';
 
 interface Props {
@@ -69,12 +70,14 @@ export default function Explore({ language, copy, onAsk, onDraft }: Props) {
             </div>
           ))}
         </dl>
+        {spendingChecked(WORKS) && <p className="mt-2 text-[16px] leading-snug text-muted">{copy.spent}: {copy.checked}</p>}
 
         <figure className="card mt-4">
           <figcaption>
             <p className="font-bold">{copy.chartTitle}</p>
             <p className="text-[16px] text-muted">{copy.chartHint}</p>
             <p className="text-[16px] leading-snug text-muted">{copy.chartNote}</p>
+            {spendingChecked(WORKS) && <p className="text-[16px] leading-snug text-muted">{copy.spent}: {copy.checked}</p>}
             <p className="mt-2 flex flex-wrap gap-x-5 text-[16px]">
               <span className="flex items-center gap-2"><i className="size-3 rounded-sm bg-chart-planned" />{copy.planned}</span>
               <span className="flex items-center gap-2"><i className="size-3 rounded-sm bg-chart-spent" />{copy.spent}</span>
@@ -210,6 +213,7 @@ function WorkCard({ work, copy, telugu }: { work: Work; copy: Copy; telugu: bool
         <br />
         {work.spent === null ? <span className="text-muted">{copy.noSpent}</span> : `${copy.spent}: ${formatInr(work.spent)}`}
       </p>
+      {spendingChecked([work]) && <p className="text-[16px] leading-snug text-muted">{copy.checked}</p>}
       <p className="mt-auto flex flex-wrap items-center justify-between gap-2">
         <span className="rounded-full border border-line px-3 text-[16px]">{copy.status[work.status ?? 'unknown']}</span>
         <a href={work.url} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-1 text-[16px] text-brand underline">

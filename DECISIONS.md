@@ -113,3 +113,10 @@ No API field was added.
 - **AI answers:** the AI is told it is a phone call. Code adds the village and "spending not recorded", then the office, or the follow-up question when there is no office.
 - **Complaints:** the phone names the office as the one next step and leaves out 1100. A routed answer with no record still gives 1100.
 - `shareText` is always `null` on the phone.
+
+## Checked spending (29 December 2026, Praveen's instruction)
+
+- The website says "spent so far, from eGramSwaraj, checked 29 Dec 2026" for activities 122298067, 122275277, 122297756, 122298769, 122394232 and 122297274 only (`src/lib/checked.ts`). These are all the activities with recorded spending; a test fails if that changes.
+- The DEMO DATA label stays. The Explore sentence now says the planned figures are the unchecked ones.
+- The Telugu and Hindi versions of the label are drafts: have someone read them.
+- Nothing says why spending differs from the plan.

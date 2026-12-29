@@ -2,6 +2,7 @@
 import { ExternalLink, FileText, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { ChatMessage, Amounts, buildWhatsAppUrl, formatInr } from '../lib/janaVaani';
 import type { Copy } from '../lib/copy';
+import { fromEgramSwaraj } from '../lib/checked';
 
 export default function Message({ message, copy }: { message: ChatMessage; copy: Copy }) {
   const { role, text, amounts, sources, office, shareText } = message;
@@ -16,7 +17,7 @@ export default function Message({ message, copy }: { message: ChatMessage; copy:
     <div className="rise max-w-[94%] space-y-2.5">
       <p className="w-fit rounded-3xl rounded-bl-md border border-line bg-white px-4 py-2.5 break-words shadow-card">{text}</p>
 
-      {amounts && <AmountsCard amounts={amounts} copy={copy} />}
+      {amounts && <AmountsCard amounts={amounts} copy={copy} checked={fromEgramSwaraj(sources)} />}
 
       {sources?.map((source) => (
         <div key={source.url + source.title} className="card break-words">
@@ -69,7 +70,7 @@ export default function Message({ message, copy }: { message: ChatMessage; copy:
   );
 }
 
-function AmountsCard({ amounts, copy }: { amounts: Amounts; copy: Copy }) {
+function AmountsCard({ amounts, copy, checked }: { amounts: Amounts; copy: Copy; checked: boolean }) {
   const { planned, spent, balance } = amounts;
   const over = spent > planned;
   const width = planned > 0 ? Math.min(100, (spent / planned) * 100) : 0;
@@ -94,6 +95,7 @@ function AmountsCard({ amounts, copy }: { amounts: Amounts; copy: Copy }) {
         <div className={`h-full rounded-full ${over ? 'bg-demo' : 'bg-brand'}`} style={{ width: `${width}%` }} />
       </div>
       {over && <p className="mt-1 text-[16px] text-demo">{copy.overspent}</p>}
+      {checked && <p className="mt-1 text-[16px] leading-snug text-muted">{copy.checked}</p>}
     </div>
   );
 }

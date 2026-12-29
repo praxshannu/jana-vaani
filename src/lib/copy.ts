@@ -14,7 +14,8 @@ const en = {
 
   villageTitle: 'Thotlapalem village plan, 2025-26',
   villageLead: 'Every activity in the panchayat plan, as shown on eGramSwaraj.',
-  demo: 'These figures are not yet double-checked, so they are marked as demo data.',
+  demo: 'Planned figures are not yet double-checked, so these records are still marked as demo data.',
+  checked: 'spent so far, from eGramSwaraj, checked 29 Dec 2026',
   works: 'Activities',
   planned: 'Planned',
   spent: 'Spending recorded',
@@ -91,7 +92,8 @@ const te: Copy = {
 
   villageTitle: 'తోట్లపాలెం గ్రామ ప్రణాళిక, 2025-26',
   villageLead: 'eGramSwaraj లో ఉన్నట్టుగా పంచాయతీ ప్రణాళికలోని ప్రతి పని.',
-  demo: 'ఈ లెక్కలు ఇంకా రెండోసారి సరిచూడలేదు, కాబట్టి డెమో సమాచారంగా గుర్తించాం.',
+  demo: 'మంజూరు లెక్కలు ఇంకా రెండోసారి సరిచూడలేదు, కాబట్టి ఈ రికార్డులను ఇంకా డెమో సమాచారంగా గుర్తించాం.',
+  checked: 'ఇప్పటివరకు ఖర్చు, eGramSwaraj నుండి, 29 డిసెంబర్ 2026న చూసినది',
   works: 'పనులు',
   planned: 'మంజూరు',
   spent: 'నమోదైన ఖర్చు',
@@ -165,7 +167,8 @@ const hi: Copy = {
 
   villageTitle: 'थोटलापलेम ग्राम योजना, 2025-26',
   villageLead: 'eGramSwaraj के अनुसार पंचायत योजना का हर काम।',
-  demo: 'इन आँकड़ों की दोबारा जाँच अभी नहीं हुई है, इसलिए इन्हें डेमो डेटा माना गया है।',
+  demo: 'स्वीकृत राशियों की दोबारा जाँच अभी नहीं हुई है, इसलिए ये रिकॉर्ड अभी भी डेमो डेटा माने गए हैं।',
+  checked: 'अब तक का खर्च, eGramSwaraj से, 29 दिसंबर 2026 को देखा गया',
   works: 'काम',
   planned: 'स्वीकृत',
   spent: 'दर्ज खर्च',

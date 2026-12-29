@@ -105,3 +105,11 @@ No API field was added.
 - The footer shows `lastUpdated` as a date in India time, not the raw ISO text.
 - New Telugu and Hindi wording in `src/lib/copy.ts` is a draft: have someone read it.
 - The footer and secondary text are 16px, below the PRD's 18, to leave room for the chat on a phone. Chat text, buttons and inputs stay 18px and 48px.
+
+## Phone replies (29 December 2026, Praveen's instruction)
+
+- `/api/ask` takes an optional `channel`. Only `"phone"` changes anything; the website reply is unchanged.
+- **Money and sector questions:** the total, then "Please contact the Panchayat Secretary". No biggest work, approvals or RTI letter.
+- **AI answers:** the AI is told it is a phone call. Code adds the village and "spending not recorded", then the office, or the follow-up question when there is no office.
+- **Complaints:** the phone names the office as the one next step and leaves out 1100. A routed answer with no record still gives 1100.
+- `shareText` is always `null` on the phone.

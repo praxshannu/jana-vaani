@@ -115,13 +115,15 @@ All responses are JSON. All routes allow CORS from any origin (`Access-Control-A
 | Route | Send | Receive |
 |---|---|---|
 | `GET /api/health` | nothing | `{ "ok": true, "lastUpdated": string\|null, "records": number }` |
-| `POST /api/ask` | `{ "question": string, "language": "te"\|"en"\|"hi"\|"tenglish", "history": [{ "role": "user"\|"assistant", "text": string }] }` (history optional, last 6) | response below |
+| `POST /api/ask` | `{ "question": string, "language": "te"\|"en"\|"hi"\|"tenglish", "history": [{ "role": "user"\|"assistant", "text": string }], "channel": "phone" }` (history optional, last 6; `channel` optional, only the phone agent sends it) | response below |
 | `POST /api/transcribe` | multipart form: `audio` file (webm or mp4, max 4 MB, 25 s), `language` | `{ "text": string }` |
 | `POST /api/speak` | `{ "text": string, "language": string }` | `{ "audioBase64": string, "mimeType": "audio/mpeg" }` |
 
 Bad input: HTTP 400 `{ "error": "badRequest" }`. Transcribe or speak failure: HTTP 502 `{ "error": string }`. An AI failure inside `/api/ask`: HTTP 200 with `status: "error"`.
 
 `question` is the only required field besides `language`. `shareText` is built by code, never by AI.
+
+**`channel: "phone"`** gives a short spoken reply for a caller with no screen. A money question gets the total and one next step ("Please contact ..."). `shareText` is always `null`, and the reply never mentions WhatsApp, a screen, a link or a letter. Without `channel`, the reply is the website reply.
 
 **Example A, answered** (also the mock data for screens):
 
@@ -197,16 +199,16 @@ Watch list (tested 29 December): `https://panchayat.gov.in/`. Check each site's 
 
 1. **Start KYC now:** Deploy → Phone Numbers → Add Connection → Rent from Sarvam → Individual. Then buy one number.
 2. Languages: Telugu, Hindi, English. First message: the Telugu greeting.
-3. Add an API tool `ask_jana_vaani`: `POST {BACKEND}/api/ask`, body `{ "question": ..., "language": ... }`. Check in the product how the agent fills these two values. Max wait 30 seconds. On failure, say the error sentence. Save `status`, `reply`, `office`.
+3. Add an API tool `ask_jana_vaani`: `POST {BACKEND}/api/ask`, body `{ "question": ..., "language": ..., "channel": "phone" }`. The agent fills `question` and `language`; `channel` is the fixed text `phone`, not filled by the agent. Check in the product how to set this. Max wait 30 seconds. On failure, say the error sentence. Save `status`, `reply`, `office`.
 4. System prompt:
 
-> You are Jana Vaani, a warm phone helper for citizens. For every question about government works, money, schemes, rules, rights, offices or complaints, call ask_jana_vaani with the question rewritten so it makes sense on its own, and the caller's language (te, en, hi or tenglish). Speak the returned reply. Never add or change a number, name, date or office. If an office is returned, say its name and what to carry. Do not offer to send a message. Transfer the call only as the danger and connection rules below say. Give no political opinions. Never ask for OTP or Aadhaar. You may answer greetings yourself, briefly.
+> You are Jana Vaani, a warm phone helper for citizens. For every question about any Andhra Pradesh government matter, including bills, taxes, cards, certificates, loans, works, schemes, rules, rights, offices or complaints, call ask_jana_vaani with the question rewritten so it makes sense on its own, and the caller's language (te, en, hi or tenglish). Speak the returned reply and nothing more about the same matter: it is already short and ends with the next step. Never add or change a number, name, date or office. If the caller asks what to take with them, say the office's carry list. Never mention WhatsApp, a screen, a link or a message, and do not offer to send one. Transfer the call only as the danger and connection rules below say. Give no political opinions. Never ask for OTP or Aadhaar. You may answer greetings yourself, briefly.
 
 5. Danger and connection rules, added to the system prompt (needs a transfer number in the agent's settings):
 
 > Danger: say "ఇది డెమో. నిజమైన అపాయంలో ఉంటే ఈ కాల్ కట్ చేసి 112 కి డయల్ చేయండి. డెమో అయితే లైన్‌లో ఉండండి." Then use call_transfer.
 > If the caller agrees to be connected, say కలుపుతున్నాను, tell them the one question to ask, then use call_transfer.
-> Ask only one question at a time. Never mention a WhatsApp letter; say the letter is available on the website.
+> Ask only one question at a time.
 
 **If the number is not approved in time:** demo the same agent in Sarvam's test panel in the browser, and tell judges the number is awaiting KYC.
 

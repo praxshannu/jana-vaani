@@ -9,7 +9,7 @@ concurrency: update-releases
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -44,7 +44,8 @@ jobs:
           WORKSPACE_ID: ${{ vars.SARVAM_WORKSPACE_ID }}
           KB_ID: ${{ vars.SARVAM_KB_ID }}
           KB_ID_NATIONAL: ${{ vars.SARVAM_KB_ID_NATIONAL }}
-        run: python3 updater/agent.py --once
+        # Stops in time for the next step to save what was sent. The next run goes on from there.
+        run: python3 updater/agent.py --once --minutes 12
       - name: Say so when the upload failed
         if: steps.upload.outcome == 'failure'
         run: echo "::warning title=Knowledge base not updated::The website has the new text, the Sarvam knowledge bases do not. See NEEDS_ME.md."

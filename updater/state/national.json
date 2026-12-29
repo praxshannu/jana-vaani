@@ -28,11 +28,12 @@
     },
     "eighth-central-pay-commission-04f6617f14.md": {
       "sha": "724166a5f9cbae411c649abef113830220684125fe6ced4ad3e08b98cbedc3fe",
-      "status": "uploading",
+      "status": "ready",
       "file_id": "01MB1FQV8NY74VH532P73ZVXGY",
       "old": [],
       "upload_name": "eighth-central-pay-commission-04f6617f14.md",
-      "query": "Eighth Central Pay Commission"
+      "query": "Eighth Central Pay Commission",
+      "sweep": false
     },
     "handbook-pai-3-0-cf4f4c939d.md": {
       "sha": "374533af4b12cb20bd460eff26e7d4a2cb6af418573d22f5a4658563bba749f0",

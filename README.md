@@ -1,12 +1,14 @@
 # Jana Vaani (జనవాణి)
 
+<p align="center"><img src="docs/img/hero.svg" alt="A citizen asks about village road spending and gets an answer with its source" width="100%"></p>
+
 **A voice and text helper that answers Andhra Pradesh citizens' questions about government works, money, schemes and rights, from official records only, with the source shown on every fact.**
 
 An independent student prototype for AGENTRON 2K26 (Track 02, Panchayat Raj and Rural Development). **It is not a government service.**
 
 - **Live website:** https://jana-vaani-chi.vercel.app (deploys from `main`)
 - **Phone line:** +91 79658 65447 (phone agent, version 2, not yet tested by a call)
-- **How it works, animated:** [docs/how-it-works.html](docs/how-it-works.html)
+- **Interactive walkthrough:** [docs/how-it-works.html](docs/how-it-works.html) (download it and open it in a browser)
 - **Full design rules:** [JANA_VAANI_PRD.md](JANA_VAANI_PRD.md)
 
 ---
@@ -14,6 +16,8 @@ An independent student prototype for AGENTRON 2K26 (Track 02, Panchayat Raj and 
 ## 1. The problem
 
 A citizen in a village wants to know something simple: *how much was spent on our road, what fee do I pay, who do I go to?* The answers exist, but they are hard to reach.
+
+<p align="center"><img src="docs/img/problems.svg" alt="Eight citizen problems and how Jana Vaani handles each" width="100%"></p>
 
 | # | Problem | What it looks like for a citizen |
 |---|---|---|
@@ -45,6 +49,8 @@ A citizen in a village wants to know something simple: *how much was spent on ou
 
 ## 3. How an answer is made
 
+<p align="center"><img src="docs/img/pipeline.svg" alt="Each question passes seven gates in order" width="100%"></p>
+
 Every question goes through these steps **in this order**. The first step that can answer stops the chain. Steps 1 to 6 use **no AI**. Only step 7 calls the AI.
 
 ```
@@ -62,6 +68,8 @@ question
 Steps 1 to 6 are in [lib/ask.js](lib/ask.js), which calls each one in order.
 
 ### Step 6 in detail: money from code, not AI
+
+<p align="center"><img src="docs/img/money.svg" alt="Code computes the balance and checks every number the AI writes" width="100%"></p>
 
 For a village question, code reads the plan records for that village, adds up the planned and spent figures, and computes **balance = planned − spent**. The AI never does arithmetic. If no spending is recorded, the answer says "spending not recorded" and never "nothing was spent".
 
@@ -114,6 +122,8 @@ Rule: a figure that has not been checked against its source stays `isDemo: true`
 ---
 
 ## 6. Architecture
+
+<p align="center"><img src="docs/img/architecture.svg" alt="Website, Android and phone share one backend and one set of records" width="100%"></p>
 
 ```
   Website (src/)   Android (android/)   Phone agent (Sarvam Voice Agents)

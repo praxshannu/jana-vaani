@@ -23,6 +23,8 @@
 - The watch list is empty: the District Court pages were removed at Praveen's request, and `guntur.ap.gov.in` has a certificate that expired on 8 December 2026 (TLS checks are not switched off). Until a page is added, no releases are read and `lastUpdated` stays `null`.
 - `updater/agent.py` (not in the PRD) mirrors `data/inbox/` into the Sarvam knowledge base. Nothing in the backend depends on it.
 
+- `/api` allows 30 requests a minute per IP (HTTP 429 after that). It is counted in each server instance, because the Vercel connection had no permission to add a Firewall rule.
+
 ## Sector and money answers
 
 - `lib/sectors.js` answers sector and money questions with a template and no AI call. A question about complaints, rules, contacts, politics, news or something with no record goes to the AI.

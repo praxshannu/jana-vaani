@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T15:53:24Z",
+  "lastUpdated": "2026-12-29T16:42:33Z",
   "releases": [
     {
       "id": "release-450d1b98bf",
@@ -102,7 +102,7 @@
   ],
   "sites": {
     "https://panchayat.gov.in/": {
-      "lastSuccess": "2026-12-29T15:53:24Z",
+      "lastSuccess": "2026-12-29T16:42:33Z",
       "error": null
     }
   }

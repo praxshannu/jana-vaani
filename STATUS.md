@@ -1,14 +1,16 @@
 # Status
 
-## Upgrade branch, 30 December 2026 (not merged, not live)
+## Upgrade branch, 30 December 2026 (pushed, not merged, not live)
+
+Preview (Vercel sign-in needed): https://jana-vaani-git-upgrade-praxs-server.vercel.app. On it, a village money question and an emergency were answered; no live AI or voice call was made.
 
 | Item | State | How it was checked, or why not |
 |---|---|---|
 | Restructure and place data | Working | 1,424 replies, AI prompts and page strings identical before and after |
 | Safety and API fixes | Working | New tests; no live AI call was made |
 | Website changes | Working on this Mac | 180 tests, type check, build. In a browser with no Sarvam key at 360, 375 and 1280 wide: village answers, failed reply and retry, Back button, mic double tap with a fake microphone. No real phone, no voice playback, no live AI call |
-| Developer setup and CI | Partial | Checks pass on this Mac. The GitHub workflows have not run |
-| Android fixes | Not compiled | No Android SDK on this Mac. `.github/workflows/android.yml` builds it on the first push |
+| Developer setup and CI | Working | Checks pass on this Mac and on GitHub |
+| Android fixes | Builds | GitHub built the debug APK. It has not been run on a phone or emulator |
 
 The sections below describe the live site as of 29 December.
 

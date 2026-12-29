@@ -120,3 +120,41 @@ No API field was added.
 - The DEMO DATA label stays. The Explore sentence now says the planned figures are the unchecked ones.
 - The Telugu and Hindi versions of the label are drafts: have someone read them.
 - Nothing says why spending differs from the plan.
+
+## National answers, self-updating documents and "connect me" (29 December 2026, Praveen's instruction)
+
+- **The national patch was not on the laptop.** `lib/national.js` was written from the instructions instead. The select call also returns `level` (state or national) and `searchWords`.
+- **Scope:** central government matters are answered from records only. With no record the reply says so. A person is only ever sent to an AP department, and to none when none fits (a passport, for example). The out of scope sentence changed to match, in the PRD and Android too.
+
+### Sources (`data/watchlist.json`)
+
+- Kept, each opened and returning real documents: registration.ap.gov.in, prakasam.ap.gov.in, panchayat.gov.in, rti.dopt.gov.in, nfsa.gov.in, doe.gov.in, swachhbharatmission.ddws.gov.in. About 100 addresses were tried.
+- Each entry has `kb` (`ap` or `national`), `department`, and optionally `match` (which links to take) and `max` (new documents per run).
+- Left out: 16 AP district sites (expired certificates); dea.gov.in and pmkisan.gov.in (incomplete certificate chain); hmfw, gsws, apsirdpr and apagrisnet (no reply); rural.gov.in, mohfw, education and socialjustice (pages built by script, no links to read); apfinance.gov.in (its PDFs are on a non-government host); Palnadu, Bapatla and Kakinada (election papers, FIR lists).
+- `robots.txt`: wildcards and allow lines are now understood. No file (4xx) means no rules; a file that cannot be read means the site is left alone.
+- The registration, RTI and expenditure sites do not answer GitHub's servers. We do not work around that: `npm run update` from India refreshes them.
+
+### Documents
+
+- `data/documents.json` keeps title, publish date (`null` when the site states none), link, check date and the text of each page. `data/inbox/` holds the same text for Sarvam: the top folder is AP, `national/` is national.
+- Skipped, with the reason in `updates.json`: scans, files over 8 MB or 60 pages, text that is not readable English, and anything that looks like a list of people (Aadhaar or PAN numbers, several mobiles, many names, seniority lists). A single mobile number or email is removed.
+- A document is read again after 7 days. If the office replaced the file, the new text replaces the old.
+- The workflow runs the tests before it commits, so bad data cannot go live. The upload may fail without blocking the website.
+- What was uploaded is remembered in `updater/state/`, which is committed. It holds file IDs, no key.
+- Two knowledge bases were created in Sarvam: `ap-records` and `national-records`. They are **not** attached to the phone agent: it asks `/api/ask`, which checks quotes and numbers. An attached knowledge base would skip those checks.
+
+### Answering from documents
+
+- Order: village records, chosen documents, then passages. Word matching finds up to 8 passages; one AI call answers or says no.
+- Code accepts the answer only if its quote is really in a passage and every number is in that same passage. The page number comes from where the quote was found. Refused twice means "no record".
+- The page is in the source title and link (`#page=3`), so no API field was added.
+- When official documents disagree the AI is told to prefer the latest government order. Example: society registration is Rs 200 in the FAQ and Rs 500 in G.O.Ms.No.475.
+- An undated document, or one over a year old, adds "confirm with the office before you go".
+- A person's own trouble ("my pension has not come") is routed, never answered from a document.
+- A failed AI call gives the error sentence, not "no record". A 429 from Sarvam is tried once more.
+
+### Connect me
+
+- The reply says it cannot transfer or send. `shareText` holds the question before it, the office it just named and what to carry.
+- The RTI draft is added for work that has not started, or when we had no record. Not for a person's own bill, nor for a question already answered.
+- The carry list is now in Telugu and Hindi too (this replaces "English in every language" above).

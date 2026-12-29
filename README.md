@@ -6,12 +6,13 @@ Ask about any Andhra Pradesh government department, by voice or text, in Telugu,
 
 ## What it does
 
-- Answers from a small set of records and shows the source and the date it was checked.
+- Answers Andhra Pradesh and central government questions from saved official records only, and shows the source, the page and the date it was checked.
 - Answers village money questions by code, with no AI: planned, spent and missing approvals.
 - Routes a question it has no record for to the right department, and says it has no record.
-- Offers a draft RTI letter for work that has not started. The citizen signs and gives it in.
+- Names the right AP office and what to carry. Asked to connect, it prepares a WhatsApp message the citizen sends. It never transfers a call or sends anything.
+- Adds a draft RTI letter for work that has not started, or when it holds no record. The citizen signs and gives it in.
 - Gives a phone caller a short reply when `/api/ask` gets `"channel": "phone"`.
-- Refreshes notice titles and dates from a watch list every 6 hours.
+- Every 6 hours, reads new notices and PDFs from a watch list of official sites, tests the answers and updates the website.
 
 ## How to run
 
@@ -27,6 +28,18 @@ npm test
 npm run build
 ```
 
+Read the official sites now, from this computer:
+
+```bash
+npm run update
+```
+
+Ask 25 real questions on the live site (spends a few Sarvam credits):
+
+```bash
+node scripts/liveCheck.mjs https://jana-vaani-chi.vercel.app
+```
+
 - Tests use a fake Sarvam, so they spend no credits.
 - AI answers and voice need `SARVAM_API_KEY` in `.env.local` (and in Vercel settings). Never commit it.
 - `npm run dev` starts the website only. The `/api` routes need Vercel, for example `npx vercel dev`.
@@ -34,11 +47,12 @@ npm run build
 | Folder | What is in it |
 |---|---|
 | `api/`, `lib/` | Backend: `GET /api/health`, `POST /api/ask`, `/api/transcribe`, `/api/speak` |
-| `data/` | Records, departments, releases and the watch list |
+| `data/` | Records, departments, releases, `documents.json` (text of official PDFs) and the watch list |
+| `scripts/`, `updater/` | Reads the sites, and uploads new text to the Sarvam knowledge bases |
 | `src/` | Website, served from the same site as the API |
 | `android/` | Android app |
 
-Scope and API: `JANA_VAANI_PRD.md`. Choices made along the way: `DECISIONS.md`.
+Scope and API: `JANA_VAANI_PRD.md`. Choices: `DECISIONS.md`. What works and how it was checked: `STATUS.md`. Demo script: `DEMO.md`. Steps only the owner can do: `NEEDS_ME.md`.
 
 ## What is sample data
 
@@ -49,12 +63,15 @@ Scope and API: `JANA_VAANI_PRD.md`. Choices made along the way: `DECISIONS.md`.
 
 ## What is not working yet (29 December 2026)
 
-- **Phone line:** the live agent does not send `"channel": "phone"` yet, so callers get the website reply.
+- **Knowledge base upload:** GitHub needs a Voice Agents key (`NEEDS_ME.md`). Two test files are in; the other documents are not.
+- **Three of seven sources** open from India only, so GitHub cannot refresh them. Run `npm run update` on a laptop.
+- **Many AP department sites** could not be used: expired certificates, no reply, or pages with no readable documents. See `DECISIONS.md`.
+- **Document text:** English PDFs with real text only. Scans, long files and Telugu or Hindi PDFs are skipped.
+- **Old documents:** many state no date. The reply says so and asks the citizen to confirm.
+- **Phone line:** answers from the same backend, but does not send `"channel": "phone"` yet, so callers get the longer website reply.
 - **Android app:** `API_BASE_URL` is empty in the repository, so it shows mock answers.
-- **Voice and microphone:** not yet tested on a real phone.
+- **Microphone:** the voice services work, but nobody has tested the microphone on a real phone.
 - **Office phone numbers:** none, because nobody has called them yet.
 - **Village records:** Thotlapalem only.
-- **Releases:** only `panchayat.gov.in`, and only titles and dates. The district pages we tried have expired certificates or link to PDFs the updater cannot read.
-- **RTI sources:** the fee link is a copy on a Telangana government website, and the RTI Act link is a copy on `iitg.ac.in`.
 - **Telugu and Hindi wording:** some of it is a draft that needs a reader.
 - **Safety checks:** danger words and other village names are matched by word lists, so unusual phrasing can slip past.

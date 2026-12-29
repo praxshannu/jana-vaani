@@ -1,13 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { answer } from '../lib/ask.js';
+import { departmentOffice } from '../lib/departments.js';
 import * as C from '../lib/constants.js';
 import { wantsConnection } from '../lib/safety.js';
 import { buildWhatsAppUrl } from '../src/lib/janaVaani.ts';
 import { fakeSarvam, pick } from './helpers.js';
 
-const after = (text, question, language = 'en', channel) =>
-  answer({ question, language, channel, history: text ? [{ role: 'user', text }, { role: 'assistant', text: 'ok' }] : [] });
+const after = (text, question, language = 'en', reply = 'ok') =>
+  answer({ question, language, history: text ? [{ role: 'user', text }, { role: 'assistant', text: reply }] : [] });
 const none = { recordIds: [], issueType: 'other' };
 
 test('asking to be connected is spotted in each language, and ordinary questions are not', () => {
@@ -34,9 +35,20 @@ test('after a village works question: the secretary, a message to send, the RTI 
   assert.equal(url.searchParams.get('text'), r.shareText);
 });
 
-test('after any other question: its department, with a letter asking for the records', async () => {
+test('after any other question: its department, with a letter only when there was no record', async () => {
+  const question = 'Why was the transformer in our street changed?';
+  fakeSarvam(pick({ ...none, departmentCode: 'ENE' }));
+  const answered = await after(question, 'I want to talk to someone', 'en', 'The answer is in the order.');
+  assert.match(answered.shareText, /Contact: the Energy department/);
+  assert.doesNotMatch(answered.shareText, /RTI/);
+  for (const language of ['te', 'hi', 'tenglish', 'en']) {
+    fakeSarvam(pick({ ...none, departmentCode: 'ENE' }));
+    const { reply } = await answer({ question, language, history: [] });
+    fakeSarvam(pick({ ...none, departmentCode: 'ENE' }));
+    assert.match((await after(question, 'Connect me', language, reply)).shareText, /RTI/, language);
+  }
   fakeSarvam(pick({ ...none, departmentCode: 'ENE', wantsContact: true }));
-  const r = await after('Why was the transformer in our street changed?', 'I want to talk to someone');
+  const r = await after(question, 'I want to talk to someone', 'en', C.ROUTED.en);
   assert.match(r.office.name, /Energy/);
   assert.match(r.shareText, /To: The Public Information Officer, the Energy department/);
   assert.match(r.shareText, /- Why was the transformer in our street changed\?/);
@@ -44,7 +56,7 @@ test('after any other question: its department, with a letter asking for the rec
 
 test("a person's own bill gets the message but no RTI letter", async () => {
   fakeSarvam(pick({ ...none, departmentCode: 'ENE' }));
-  const r = await after('My electricity bill is too high', 'Connect me');
+  const r = await after('My electricity bill is too high', 'Connect me', 'en', C.ROUTED.en);
   assert.match(r.shareText, /Question: My electricity bill is too high/);
   assert.doesNotMatch(r.shareText, /RTI/);
 });
@@ -73,4 +85,21 @@ test('danger still comes first', async () => {
   fakeSarvam();
   const r = await after('My electricity bill is too high', 'Connect me, there is a fire');
   assert.equal(r.reply, C.DANGER.en);
+});
+
+test('it keeps to the department it named in the reply before, with no AI', async () => {
+  for (const language of ['te', 'en', 'hi', 'tenglish']) {
+    for (const code of ['REV', 'GWS', 'HOU', 'HOM', 'PRR']) {
+      fakeSarvam(pick({ ...none, departmentCode: code }));
+      const first = await answer({ question: 'zebra?', language, history: [] });
+      const calls = fakeSarvam();
+      const next = await after('zebra?', 'Connect me', language, first.reply);
+      assert.equal(calls.length, 0, `${language} ${code}`);
+      assert.equal(next.office.name, first.office.name);
+    }
+    const office = departmentOffice('GWS');
+    const name = office[language === 'tenglish' ? 'en' : language];
+    fakeSarvam();
+    assert.equal((await after('EC fee?', 'Connect me', language, `200. ${C.GO_TO[language].replace('{office}', name)}`)).office.name, name);
+  }
 });

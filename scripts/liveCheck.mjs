@@ -32,6 +32,8 @@ const CASES = [
   ['news', 'tenglish', 'kotha updates enti?', 'answered', [source(/panchayat\.gov\.in/)]],
   ['connect', 'en', 'Connect me to the officer', 'answered', [has(/cannot transfer/), office(/Panchayat Secretary/), (r) => /RTI application/.test(r.shareText)], 'How much was spent on our village road?'],
   ['connect', 'te', 'అధికారితో మాట్లాడాలి', 'answered', [office(/ఇంధన/), (r) => /ప్రశ్న: /.test(r.shareText)], 'మా వీధిలో ట్రాన్స్‌ఫార్మర్ ఎందుకు మార్చారు?'],
+  ['connect', 'en', 'I want to talk to someone', 'answered', [office(/Energy/), (r) => !/RTI/.test(r.shareText)], 'My electricity bill is too high'],
+  ['connect', 'en', 'Connect me to the officer', 'answered', [has(/What is it about/), (r) => r.shareText === none]],
 ];
 
 async function ask(question, language, before) {

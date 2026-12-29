@@ -1,0 +1,36 @@
+{
+  "name": "ask_jana_vaani",
+  "description": "Queries Jana Vaani's live Supabase government records database (works, budgets, schemes, Annual Report 2025-26, and RTI rules) and returns a verified, digit-checked answer with official source metadata and office contact details when needed.",
+  "url": "https://54817c57e65236.app.lhr.life/api/ask",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "parameters": {
+    "type": "object",
+    "required": ["question", "language"],
+    "properties": {
+      "question": {
+        "type": "string",
+        "description": "The caller's question rewritten so it makes sense on its own."
+      },
+      "language": {
+        "type": "string",
+        "enum": ["te", "en", "hi", "tenglish"],
+        "description": "Caller language code: te (Telugu), en (English), hi (Hindi), or tenglish (Telugu mixed with English)."
+      },
+      "history": {
+        "type": "array",
+        "description": "Optional last few conversation turns for follow-up context.",
+        "items": {
+          "type": "object",
+          "required": ["role", "text"],
+          "properties": {
+            "role": { "type": "string", "enum": ["user", "assistant"] },
+            "text": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

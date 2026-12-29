@@ -1,0 +1,92 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Jana Vaani Phone Tool API",
+    "version": "2.0.0",
+    "description": "Tool schema for Sarvam Voice Agent (ask_jana_vaani) calling POST /api/ask."
+  },
+  "servers": [
+    {
+      "url": "https://54817c57e65236.app.lhr.life"
+    }
+  ],
+  "paths": {
+    "/api/ask": {
+      "post": {
+        "operationId": "ask_jana_vaani",
+        "summary": "Ask Jana Vaani about government works, budgets, schemes, reports, or RTI.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["question", "language"],
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "description": "The caller's question rewritten so it makes sense on its own."
+                  },
+                  "language": {
+                    "type": "string",
+                    "enum": ["te", "en", "hi", "tenglish"],
+                    "description": "Caller language code."
+                  },
+                  "history": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["role", "text"],
+                      "properties": {
+                        "role": { "type": "string", "enum": ["user", "assistant"] },
+                        "text": { "type": "string" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Grounded government record response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "enum": ["answered", "no_evidence", "out_of_scope", "error"]
+                    },
+                    "reply": { "type": "string" },
+                    "amounts": {
+                      "type": ["object", "null"],
+                      "properties": {
+                        "planned": { "type": "number" },
+                        "spent": { "type": "number" },
+                        "balance": { "type": "number" }
+                      }
+                    },
+                    "sources": { "type": "array" },
+                    "office": {
+                      "type": ["object", "null"],
+                      "properties": {
+                        "name": { "type": "string" },
+                        "phone": { "type": ["string", "null"] },
+                        "carry": { "type": "array", "items": { "type": "string" } }
+                      }
+                    },
+                    "shareText": { "type": ["string", "null"] },
+                    "lastUpdated": { "type": ["string", "null"] }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

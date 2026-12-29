@@ -1,0 +1,32 @@
+{
+  "name": "jana-vaani-backend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Jana Vaani backend API (Next.js + Postgres/pgvector) and ingestion worker",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/pipeline.test.mts tests/phone.test.mts",
+    "db:seed": "node --experimental-strip-types scripts/seedDb.mts",
+    "ingest": "node --experimental-strip-types scripts/updateReleases.mts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "next": "^15.2.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.13.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/pg": "^8.11.11",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}

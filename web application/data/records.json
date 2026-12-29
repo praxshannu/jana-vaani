@@ -1,0 +1,81 @@
+{
+  "lastUpdated": "2026-12-29T12:00:00Z",
+  "records": [
+    {
+      "id": "work-road-1",
+      "kind": "work",
+      "department": "panchayat_raj",
+      "titleTe": "DEMO గ్రామ పంచాయతీ రోడ్డు పని",
+      "titleEn": "DEMO Gram Panchayat village road work",
+      "place": "DEMO Gram Panchayat",
+      "year": "2025-26",
+      "agency": "gramPanchayat",
+      "status": "inProgress",
+      "plannedInr": 500000,
+      "spentInr": 320000,
+      "bodyText": "DEMO Gram Panchayat village road work for 2025-26. Status: inProgress. Agency: gramPanchayat. Planned: 500000 rupees. Spent: 320000 rupees.",
+      "updatedAt": "2026-12-29T12:00:00Z",
+      "source": {
+        "title": "DEMO RECORD, replace with the e-GramSwaraj report",
+        "issuer": "Team NDG (sample)",
+        "url": "https://egramswaraj.gov.in/",
+        "checkedOn": "2026-12-29",
+        "isDemo": true
+      }
+    },
+    {
+      "id": "doc-rti-request",
+      "kind": "document",
+      "docType": "document",
+      "department": "rti",
+      "titleTe": "సమాచార హక్కు దరఖాస్తు విధానం (సెక్షన్ 6)",
+      "titleEn": "How to file an RTI request (Section 6)",
+      "bodyText": "A person who wants information asks in writing or electronically, in English, Hindi or the official language of the area, to the Public Information Officer. No reason is needed. (Section 6)",
+      "publishedOn": "2026-12-29",
+      "updatedAt": "2026-12-29T12:00:00Z",
+      "source": {
+        "title": "Right to Information Act, 2005",
+        "issuer": "Government of India (RTI Act)",
+        "url": "https://www.iitg.ac.in/rti/links/rti-act.pdf",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    },
+    {
+      "id": "doc-rti-time",
+      "kind": "document",
+      "docType": "document",
+      "department": "rti",
+      "titleTe": "సమాచార హక్కు గడువు మరియు అప్పీల్ (సెక్షన్లు 7, 19)",
+      "titleEn": "RTI reply deadline and first appeal (Sections 7 and 19)",
+      "bodyText": "The officer must reply within 30 days. A first appeal can be made within 30 days to a senior officer. (Sections 7 and 19)",
+      "publishedOn": "2026-12-29",
+      "updatedAt": "2026-12-29T12:00:00Z",
+      "source": {
+        "title": "Right to Information Act, 2005",
+        "issuer": "Government of India (RTI Act)",
+        "url": "https://www.iitg.ac.in/rti/links/rti-act.pdf",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    },
+    {
+      "id": "doc-rti-fee",
+      "kind": "document",
+      "docType": "document",
+      "department": "rti",
+      "titleTe": "ఆంధ్రప్రదేశ్ సమాచార హక్కు రుసుము (G.O.Ms.No.454, Rule 3)",
+      "titleEn": "Andhra Pradesh RTI fee (G.O.Ms.No.454, Rule 3)",
+      "bodyText": "Andhra Pradesh RTI fee: village level none; mandal level Rs 5; other public authorities Rs 10. (G.O.Ms.No.454, Rule 3)",
+      "publishedOn": "2026-12-29",
+      "updatedAt": "2026-12-29T12:00:00Z",
+      "source": {
+        "title": "Andhra Pradesh RTI Rules (G.O.Ms.No.454, Rule 3)",
+        "issuer": "Government of Andhra Pradesh",
+        "url": "https://tslsa.telangana.gov.in/rti_rules.pdf",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    }
+  ]
+}

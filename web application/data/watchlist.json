@@ -1,0 +1,18 @@
+[
+  {
+    "id": "visakhapatnam-docs",
+    "department": "panchayat_raj",
+    "issuer": "Visakhapatnam District Portal, Govt of AP",
+    "title": "Visakhapatnam District Documents",
+    "url": "https://visakhapatnam.ap.gov.in/?post_type=document",
+    "type": "html"
+  },
+  {
+    "id": "pib-releases",
+    "department": "pib",
+    "issuer": "Press Information Bureau, Govt of India",
+    "title": "PIB Press Releases",
+    "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    "type": "rss"
+  }
+]

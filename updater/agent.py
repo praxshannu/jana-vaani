@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Keeps a Sarvam knowledge base in step with data/inbox/.
+"""Keeps the Sarvam knowledge bases in step with data/inbox/.
 
     python3 updater/agent.py          # check every 60 seconds
-    python3 updater/agent.py --once   # check once, then stop
+    python3 updater/agent.py --once   # check once, then stop (GitHub Actions runs this)
 
-Needs SARVAM_API_KEY, ORG_ID, WORKSPACE_ID and KB_ID in .env at the repo root.
+data/inbox/ goes to KB_ID (Andhra Pradesh) and data/inbox/national/ to KB_ID_NATIONAL.
+Needs SARVAM_API_KEY, ORG_ID, WORKSPACE_ID and KB_ID, from the environment or from .env at
+the repo root. The key is a Voice Agents key (Settings > API Key), not the api.sarvam.ai key.
+What was uploaded is remembered in updater/state/, which is committed: no key is in it.
 API reference: https://docs.sarvam.ai/voice-agents/api/knowledge-bases/overview.md
 """
 
@@ -229,6 +232,10 @@ def _error_detail(raw):
         return ""
 
 
+class KeyRefused(ApiError):
+    """Every other call would fail the same way, so the check stops here."""
+
+
 class KnowledgeBase:
     def __init__(self, api_key, org_id, workspace_id, kb_id, base_url=BASE_URL):
         self.api_key = api_key
@@ -244,7 +251,8 @@ class KnowledgeBase:
         status, raw = http_call(method, self.root + path, body, headers)
         if status >= 300:
             route = path.split("?")[0]
-            raise ApiError(f"{method} {route}: HTTP {status} {_error_detail(raw)}", status)
+            kind = KeyRefused if status in (401, 403) else ApiError
+            raise kind(f"{method} {route}: HTTP {status} {_error_detail(raw)}", status)
         return json.loads(raw) if raw else None
 
     def start(self, filename, data, mime_type):
@@ -313,12 +321,15 @@ class Agent:
         self.ignored = set()
         self.files = {}
         if self.state_path.exists():
-            self.files = json.loads(self.state_path.read_text(encoding="utf-8"))["files"]
+            state = json.loads(self.state_path.read_text(encoding="utf-8"))
+            if state.get("kb_id", kb_id) == kb_id:  # a new knowledge base starts empty
+                self.files = state["files"]
 
     def _save(self):
         self.state_path.parent.mkdir(parents=True, exist_ok=True)
         temporary = self.state_path.with_name(self.state_path.name + ".tmp")
-        temporary.write_text(json.dumps({"files": self.files}, indent=2, ensure_ascii=False),
+        temporary.write_text(json.dumps({"kb_id": self.kb.kb_id, "files": self.files},
+                                        indent=2, ensure_ascii=False) + "\n",
                              encoding="utf-8")
         os.replace(temporary, self.state_path)
 
@@ -330,6 +341,9 @@ class Agent:
         for path in present:
             try:
                 self._handle(path)
+            except KeyRefused:
+                self._save()
+                raise
             except Exception as error:  # one bad file must not stop the others
                 log.error("%s: %s (will try again at the next check)", path.name, error)
             self._save()
@@ -530,12 +544,13 @@ class Agent:
                      number, hit.get("score"), hit.get("filename"), passage)
 
 
-def main(argv=None, env_path=ROOT / ".env"):
+def main(argv=None, env_path=ROOT / ".env", base_url=BASE_URL):
     parser = argparse.ArgumentParser(description="Keep the knowledge base in step with data/inbox/.")
     parser.add_argument("--once", action="store_true", help="check the inbox once and stop")
     args = parser.parse_args(argv)
 
-    settings = load_env(env_path)
+    names = (*REQUIRED, "KB_ID_NATIONAL")
+    settings = {**load_env(env_path), **{n: os.environ[n] for n in names if os.environ.get(n)}}
     missing = [name for name in REQUIRED if not settings.get(name)]
     if missing:
         print(f"Missing in {env_path}: {', '.join(missing)}", file=sys.stderr)
@@ -545,16 +560,32 @@ def main(argv=None, env_path=ROOT / ".env"):
         logging.StreamHandler(),
         logging.FileHandler(ROOT / "updater" / "agent.log", encoding="utf-8"),
     ])
-    agent = Agent(*(settings[name] for name in REQUIRED))
+    # A fresh checkout looks like files changed just now, and a slow file is picked up next run.
+    pace = {"min_age": 0, "max_wait": 60} if args.once else {}
+    inbox, state = ROOT / "data" / "inbox", ROOT / "updater" / "state"
+    places = [("KB_ID", inbox, state / "ap.json")]
+    if settings.get("KB_ID_NATIONAL"):
+        places.append(("KB_ID_NATIONAL", inbox / "national", state / "national.json"))
+    agents = [Agent(*(settings[name] for name in REQUIRED[:3]), settings[kb],
+                    inbox=folder, state_path=path, base_url=base_url, **pace)
+              for kb, folder, path in places]
     try:
         while True:
             began = time.monotonic()
-            try:
-                agent.scan_once()
-            except Exception as error:
-                log.error("check failed: %s", error)
+            for agent in agents:
+                try:
+                    agent.scan_once()
+                except KeyRefused as error:
+                    log.error("Sarvam refused the key: %s", error)
+                    return 3
+                except Exception as error:
+                    log.error("check failed: %s", error)
             if args.once:
-                return 0
+                waiting = [n for agent in agents for n, e in agent.files.items()
+                           if e["status"] in ("uploading", "failed")]
+                if waiting:
+                    log.error("not uploaded: %s", ", ".join(waiting))
+                return 1 if waiting else 0
             time.sleep(max(0, CHECK_EVERY - (time.monotonic() - began)))
     except KeyboardInterrupt:
         log.info("stopped")

@@ -14,6 +14,7 @@ import time
 import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from unittest import mock
 from urllib.parse import parse_qs, urlsplit
 
 import agent
@@ -546,6 +547,44 @@ class ConfigTests(AgentCase):
         self.assertIn("WORKSPACE_ID", err.getvalue())
         self.assertIn("KB_ID", err.getvalue())
         self.assertNotIn(KEY, err.getvalue())
+
+    def test_a_refused_key_stops_the_check_after_one_call(self):
+        self.put("a.txt", "one")
+        self.put("b.txt", "two")
+
+        with self.assertRaises(agent.KeyRefused):
+            self.make_agent(api_key="sk_wrong_key_999").scan_once()
+
+        self.assertEqual(len(self.fake.requests), 1)
+
+    def test_state_of_another_knowledge_base_is_not_used(self):
+        self.put("a.txt", "one")
+        self.scan()
+
+        self.assertEqual(self.make_agent().files["a.txt"]["status"], "ready")
+        self.assertEqual(self.make_agent(kb_id="kb2").files, {})
+
+    def test_once_sends_each_folder_to_its_own_kb_and_a_second_run_sends_nothing(self):
+        for folder, name in (("data/inbox", "ap.md"), ("data/inbox/national", "india.md")):
+            (self.root / folder).mkdir(parents=True, exist_ok=True)
+            (self.root / folder / name).write_text("text of " + name)
+        (self.root / "updater").mkdir()
+        settings = {"SARVAM_API_KEY": KEY, "ORG_ID": "org1", "WORKSPACE_ID": "ws1",
+                    "KB_ID": "kb1", "KB_ID_NATIONAL": "kb_missing"}
+        run = lambda: agent.main(["--once"], env_path=self.root / "none",
+                                 base_url=self.fake.url + "/api/sarvam-kb/v1")
+        with mock.patch.dict(os.environ, settings), mock.patch.object(agent, "ROOT", self.root):
+            with contextlib.redirect_stderr(io.StringIO()):
+                run()
+                self.assertEqual(self.fake.names(), ["ap.md"])  # just checked out, still sent
+                sent = [path for _, path, _, _ in self.fake.requests]
+                self.assertTrue(any("/kb_missing/files" in path for path in sent))
+                self.fake.requests.clear()
+                run()
+        self.assertFalse(any("/kb1/" in path for _, path, _, _ in self.fake.requests))
+        saved = (self.root / "updater/state/ap.json").read_text()
+        self.assertIn('"kb_id": "kb1"', saved)
+        self.assertNotIn(KEY, saved)
 
     def test_key_is_masked_even_if_the_server_sends_it_back(self):
         self.fake.init_error = (422, "bad value " + KEY)

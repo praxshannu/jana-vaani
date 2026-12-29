@@ -9,16 +9,39 @@ concurrency: update-releases
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
       - run: npm install --no-audit --no-fund
-      - run: node scripts/updateReleases.mts
-      - run: |
+      - name: Read the official sites
+        run: node scripts/updateReleases.mts
+      - name: Check that the answers still work with the new data
+        run: npm test
+      - name: Upload new text to the Sarvam knowledge bases
+        id: upload
+        continue-on-error: true
+        env:
+          # The knowledge bases need a Voice Agents key (see NEEDS_ME.md).
+          SARVAM_API_KEY: ${{ secrets.SARVAM_AGENTS_API_KEY || secrets.SARVAM_API_KEY }}
+          ORG_ID: ${{ vars.SARVAM_ORG_ID }}
+          WORKSPACE_ID: ${{ vars.SARVAM_WORKSPACE_ID }}
+          KB_ID: ${{ vars.SARVAM_KB_ID }}
+          KB_ID_NATIONAL: ${{ vars.SARVAM_KB_ID_NATIONAL }}
+        run: python3 updater/agent.py --once
+      - name: Say so when the upload failed
+        if: steps.upload.outcome == 'failure'
+        run: echo "::warning title=Knowledge base not updated::The website has the new text, the Sarvam knowledge bases do not. See NEEDS_ME.md."
+      - name: Save what was read and what was uploaded
+        run: |
           # Vercel Hobby blocks deploys of commits by anyone but the project owner.
           git config user.name "praxshannu"
           git config user.email "127713471+praxshannu@users.noreply.github.com"
-          git add data/updates.json
-          git diff --cached --quiet || (git commit -m "Update releases (automated)" && git push)
+          mkdir -p updater/state
+          git add data/updates.json data/documents.json data/inbox updater/state
+          git diff --cached --quiet && exit 0
+          git commit -m "Update releases (automated)"
+          git pull --rebase
+          git push

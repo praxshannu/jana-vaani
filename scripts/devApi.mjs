@@ -8,7 +8,8 @@ export async function apiMiddleware(req, res, next) {
   const name = req.url.match(/^\/api\/(\w+)(?:\?|$)/)?.[1];
   if (!ROUTES.has(name)) return next();
   try {
-    const { default: api } = await import(`../api/${name}.js`);
+    // A full address: Vite runs a bundled copy of this file from a temporary folder.
+    const { default: api } = await import(new URL(`../api/${name}.js`, import.meta.url).href);
     const parts = [];
     for await (const part of req) parts.push(part);
     const request = new Request(new URL(req.url, `http://${req.headers.host}`), {

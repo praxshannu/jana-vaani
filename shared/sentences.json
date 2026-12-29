@@ -1,0 +1,14 @@
+{
+  "greeting": {
+    "te": "నమస్కారం! నేను మీ జనవాణి. చెప్పండి, మీకు ఏ సహాయం కావాలి?",
+    "en": "Namaste! I am your Jana Vaani. Tell me, what help do you need?",
+    "hi": "नमस्कार! मैं आपकी जन वाणी हूँ। बताइए, आपको क्या मदद चाहिए?",
+    "tenglish": "నమస్కారం! నేను మీ Jana Vaani. చెప్పండి, మీకు ఏ help కావాలి?"
+  },
+  "error": {
+    "te": "ఏదో పొరపాటు జరిగింది. దయచేసి మళ్ళీ ప్రయత్నించండి.",
+    "en": "Something went wrong. Please try again.",
+    "hi": "कुछ गड़बड़ हो गई। कृपया फिर कोशिश करें।",
+    "tenglish": "ఏదో problem వచ్చింది. Please మళ్ళీ try చేయండి."
+  }
+}

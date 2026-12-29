@@ -1,4 +1,4 @@
-package in.janavaani.app.data
+package `in`.janavaani.app.data
 
 /**
  * Exact fixed sentences from PRD section 5 and lib/constants.js. Do not edit wording.

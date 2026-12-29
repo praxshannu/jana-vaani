@@ -1,6 +1,6 @@
-package in.janavaani.app.data
+package `in`.janavaani.app.data
 
-import in.janavaani.app.config.AppConfig
+import `in`.janavaani.app.config.AppConfig
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
@@ -26,7 +26,8 @@ class JanaVaaniApiClient {
 
     private val client = OkHttpClient.Builder()
         .connectTimeout(30, TimeUnit.SECONDS)
-        .readTimeout(30, TimeUnit.SECONDS)
+        // A document answer can take several AI calls.
+        .readTimeout(60, TimeUnit.SECONDS)
         .writeTimeout(30, TimeUnit.SECONDS)
         .build()
 

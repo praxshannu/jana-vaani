@@ -16,8 +16,10 @@ android {
         versionCode = 1
         versionName = "1.0"
 
-        // Single backend setting. Leave empty "" for mock mode (PRD section 9).
-        buildConfigField("String", "API_BASE_URL", "\"\"")
+        // The one backend setting. Build with -PapiBaseUrl= (empty) for mock mode (PRD section 9),
+        // or -PapiBaseUrl=https://... for another backend.
+        val apiBaseUrl = project.findProperty("apiBaseUrl") as String? ?: "https://jana-vaani-chi.vercel.app"
+        buildConfigField("String", "API_BASE_URL", "\"$apiBaseUrl\"")
     }
 
     buildTypes {

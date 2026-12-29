@@ -1,11 +1,19 @@
 // One chat bubble with the cards under it, in the order PRD section 9 gives.
-import { ExternalLink, FileText, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ExternalLink, FileText, MapPin, MessageCircle, Phone, RefreshCw, Square, Volume2 } from 'lucide-react';
 import { ChatMessage, Amounts, buildWhatsAppUrl, formatInr } from '../lib/janaVaani';
 import type { Copy } from '../lib/copy';
 import { fromEgramSwaraj } from '../lib/checked';
 
-export default function Message({ message, copy }: { message: ChatMessage; copy: Copy }) {
-  const { role, text, amounts, sources, office, shareText } = message;
+interface Props {
+  message: ChatMessage;
+  copy: Copy;
+  playing: boolean;
+  onListen: (message: ChatMessage) => void;
+  onRetry?: (message: ChatMessage) => void;
+}
+
+export default function Message({ message, copy, playing, onListen, onRetry }: Props) {
+  const { role, text, amounts, sources, office, shareText, retry } = message;
   if (role === 'user') {
     return (
       <p className="rise ml-auto w-fit max-w-[85%] rounded-3xl rounded-br-md bg-brand px-4 py-2.5 break-words text-white">
@@ -15,7 +23,25 @@ export default function Message({ message, copy }: { message: ChatMessage; copy:
   }
   return (
     <div className="rise max-w-[94%] space-y-2.5">
-      <p className="w-fit rounded-3xl rounded-bl-md border border-line bg-white px-4 py-2.5 break-words shadow-card">{text}</p>
+      <div className="flex items-end gap-2">
+        <p className="min-w-0 rounded-3xl rounded-bl-md border border-line bg-white px-4 py-2.5 break-words shadow-card">{text}</p>
+        <button
+          type="button"
+          onClick={() => onListen(message)}
+          aria-label={playing ? copy.stopListening : copy.listen}
+          title={playing ? copy.stopListening : copy.listen}
+          className={`flex size-12 shrink-0 items-center justify-center rounded-full border border-line text-brand hover:bg-brand-soft ${playing ? 'bg-brand-soft' : 'bg-white'}`}
+        >
+          {playing ? <Square size={20} aria-hidden /> : <Volume2 size={22} aria-hidden />}
+        </button>
+      </div>
+
+      {retry && onRetry && (
+        <button type="button" onClick={() => onRetry(message)} className="secondary bg-white">
+          <RefreshCw size={18} aria-hidden />
+          {copy.retry}
+        </button>
+      )}
 
       {amounts && <AmountsCard amounts={amounts} copy={copy} checked={fromEgramSwaraj(sources)} />}
 
@@ -27,9 +53,11 @@ export default function Message({ message, copy }: { message: ChatMessage; copy:
             {source.title}
           </p>
           <p>{source.issuer}</p>
-          <p className="text-muted">Last checked {source.checkedOn}</p>
+          <p className="text-muted">
+            {copy.lastChecked} {source.checkedOn}
+          </p>
           <a href={source.url} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-1.5 font-bold text-brand underline">
-            Open source
+            {copy.openSource}
             <ExternalLink size={18} aria-hidden />
           </a>
         </div>
@@ -49,7 +77,7 @@ export default function Message({ message, copy }: { message: ChatMessage; copy:
           {office.phone && (
             <a href={`tel:${office.phone}`} className="mt-2 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-brand font-bold text-white">
               <Phone size={20} aria-hidden />
-              Call {office.phone}
+              {copy.call} {office.phone}
             </a>
           )}
         </div>
@@ -79,9 +107,9 @@ function AmountsCard({ amounts, copy, checked }: { amounts: Amounts; copy: Copy;
       <dl>
         {(
           [
-            ['Planned', planned],
-            ['Spent', spent],
-            ['Balance', balance],
+            [copy.card.planned, planned],
+            [copy.card.spent, spent],
+            [copy.card.balance, balance],
           ] as const
         ).map(([label, value]) => (
           <div key={label} className="flex justify-between gap-3">

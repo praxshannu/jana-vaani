@@ -1,7 +1,11 @@
-package in.janavaani.app.util
+package `in`.janavaani.app.util
 
 import java.net.URLEncoder
 import java.nio.charset.StandardCharsets
+import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+import java.util.Locale
 import kotlin.math.abs
 
 object Formatters {
@@ -24,6 +28,13 @@ object Formatters {
 
         return "${sign}₹$grouped,$lastThree"
     }
+
+    private val whenFormat = DateTimeFormatter.ofPattern("d MMM yyyy, h:mm a", Locale.US)
+
+    /** The API's ISO time as India time, as the website shows it. */
+    fun formatWhen(iso: String): String =
+        runCatching { Instant.parse(iso).atZone(ZoneId.of("Asia/Kolkata")).format(whenFormat) }
+            .getOrDefault(iso)
 
     /**
      * Builds the WhatsApp share link required by PRD section 9.

@@ -2,6 +2,12 @@
 
 Nothing here stops the website from working. Never paste a key into chat or commit it.
 
+## 0. The `upgrade` branch
+
+It is not live. To try it first: `git checkout upgrade`, then `npm run dev`. To put it live, merge it into `main` and push.
+
+Have someone read the new Telugu and Hindi labels in `src/lib/copy.ts` (from `card:` to `reload:` in each language).
+
 ## 1. Voice Agents key, so GitHub can fill the Sarvam knowledge bases (about 3 minutes)
 
 The key in `.env.local` works for answers and voice. The knowledge base API refuses it ("Invalid API key format"): it needs a different key.
@@ -25,14 +31,10 @@ The org, workspace and knowledge base IDs are already set as repository variable
 npm run update && npm test && git add data && git commit -m "Update documents from India" && git push
 ```
 
-## 3. Phone agent: your decision
+## 3. Phone agent: one test call
 
-The live agent (version 1) already answers from the new documents, because it asks the same backend. The draft (version 2) is **not** committed or deployed. Before you do that:
+Version 2 is committed and deployed to +91 79658 65447 (30 December). Call it for under a minute from a phone other than +91 62814 76340, and check that the transfer reaches that number. No phone call has been placed by Claude.
 
-1. The transfer number in the draft is `+91 628147634`: that is 9 digits, so a transfer will fail. Enter the full 10 digits.
-2. In the tool `ask_jana_vaani`, add a body field `channel` with the fixed value `phone`. Callers then get the short reply.
-3. In the prompt, change "The records cover Thotlapalem Gram Panchayat and the right to information" to also name Andhra Pradesh registration fees and services, and central schemes.
-4. Commit, deploy, and make one call under a minute from your own phone. I placed no call.
 
 ## 4. Checks only a person can do
 
@@ -40,7 +42,7 @@ The live agent (version 1) already answers from the new documents, because it as
 - Confirm the planned village figures against eGramSwaraj. Until then they stay marked DEMO DATA.
 - Call the offices before adding any phone number.
 - Try the microphone on a real phone.
-- `API_BASE_URL` in the Android app is empty, so it shows mock answers until your friend sets it to `https://jana-vaani-chi.vercel.app`.
+- The Android app now points at the live site and its build is fixed, and GitHub builds it, but nobody has run it. Download the APK from GitHub (Actions → Android app → latest run → Artifacts) and try it on a phone.
 
 ## 5. The file I could not find
 

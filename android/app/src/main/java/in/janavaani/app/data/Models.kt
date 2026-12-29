@@ -1,4 +1,4 @@
-package in.janavaani.app.data
+package `in`.janavaani.app.data
 
 import kotlinx.serialization.Serializable
 
@@ -88,5 +88,6 @@ data class ChatMessage(
     val sources: List<SourceItem> = emptyList(),
     val office: OfficeItem? = null,
     val shareText: String? = null,
-    val status: String? = null
+    val status: String? = null,
+    val isGreeting: Boolean = false
 )

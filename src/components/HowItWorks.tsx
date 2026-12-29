@@ -4,6 +4,7 @@ import { ArrowRight, Check } from 'lucide-react';
 import watchlist from '../../data/watchlist.json';
 import { AI_STEPS, JOURNEYS, STEPS, Step } from '../lib/examples';
 import type { Copy } from '../lib/copy';
+import { siteCount } from '../lib/sites';
 import { formatWhen } from '../lib/when';
 
 export default function HowItWorks({ copy, lastUpdated, onStart }: { copy: Copy; lastUpdated: string | null; onStart: () => void }) {
@@ -69,7 +70,7 @@ export default function HowItWorks({ copy, lastUpdated, onStart }: { copy: Copy;
       <div className="grid gap-4 xl:grid-cols-2">
         <section className="card" aria-labelledby="fresh">
           <h2 id="fresh" className="heading">{copy.freshTitle}</h2>
-          <p>{copy.fresh(watchlist.length)}</p>
+          <p>{copy.fresh(siteCount(watchlist))}</p>
           <p className="mt-2 text-muted">
             {copy.updated}: {lastUpdated ? formatWhen(lastUpdated) : copy.notYet}
           </p>

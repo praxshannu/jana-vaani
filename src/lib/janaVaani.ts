@@ -1,3 +1,6 @@
+import languages from '../../shared/languages.json' with { type: 'json' };
+import sentences from '../../shared/sentences.json' with { type: 'json' };
+
 export type AppLanguage = 'te' | 'en' | 'hi' | 'tenglish';
 
 export interface LanguageOption {
@@ -5,12 +8,7 @@ export interface LanguageOption {
   label: string;
 }
 
-export const LANGUAGES: LanguageOption[] = [
-  { code: 'te', label: 'తెలుగు' },
-  { code: 'en', label: 'English' },
-  { code: 'hi', label: 'हिन्दी' },
-  { code: 'tenglish', label: 'Tenglish' },
-];
+export const LANGUAGES: LanguageOption[] = languages.map((l) => ({ code: l.id as AppLanguage, label: l.label }));
 
 export const MAX_RECORD_SECONDS = 25;
 export const MAX_HISTORY_MESSAGES = 6;
@@ -74,22 +72,13 @@ export interface ChatMessage {
   office?: OfficeItem | null;
   shareText?: string | null;
   greeting?: boolean;
+  // Set on a failed reply: the question to send again.
+  retry?: string;
 }
 
-// The same fixed sentences as lib/constants.js.
-export const FIXED_GREETING: Record<AppLanguage, string> = {
-  te: 'నమస్కారం! నేను మీ జనవాణి. చెప్పండి, మీకు ఏ సహాయం కావాలి?',
-  en: 'Namaste! I am your Jana Vaani. Tell me, what help do you need?',
-  hi: 'नमस्कार! मैं आपकी जन वाणी हूँ। बताइए, आपको क्या मदद चाहिए?',
-  tenglish: 'నమస్కారం! నేను మీ Jana Vaani. చెప్పండి, మీకు ఏ help కావాలి?',
-};
-
-export const FIXED_ERROR: Record<AppLanguage, string> = {
-  te: 'ఏదో పొరపాటు జరిగింది. దయచేసి మళ్ళీ ప్రయత్నించండి.',
-  en: 'Something went wrong. Please try again.',
-  hi: 'कुछ गड़बड़ हो गई। कृपया फिर कोशिश करें।',
-  tenglish: 'ఏదో problem వచ్చింది. Please మళ్ళీ try చేయండి.',
-};
+// The same fixed sentences the backend says (shared/sentences.json).
+export const FIXED_GREETING: Record<AppLanguage, string> = sentences.greeting;
+export const FIXED_ERROR: Record<AppLanguage, string> = sentences.error;
 
 /**
  * Formats an exact integer using Indian digit grouping (e.g. 500000 -> ₹5,00,000).
@@ -120,28 +109,46 @@ export function buildWhatsAppUrl(shareText: string): string {
 
 export const historyFrom = (messages: ChatMessage[]): HistoryItem[] =>
   messages
-    .filter((m) => !m.greeting)
+    // A failed reply is not something we said, so the backend does not hear it back.
+    .filter((m) => !m.greeting && !m.retry)
     .slice(-MAX_HISTORY_MESSAGES)
     .map((m) => ({ role: m.role, text: m.text }));
 
+// The messages without a failed reply and the question that led to it.
+export function withoutExchange(messages: ChatMessage[], replyId: number): ChatMessage[] {
+  const at = messages.findIndex((m) => m.id === replyId);
+  return at < 1 ? messages : [...messages.slice(0, at - 1), ...messages.slice(at + 1)];
+}
+
+// Safari before 16 has no AbortSignal.timeout.
+function giveUpAfter(ms: number): AbortSignal {
+  if (AbortSignal.timeout) return AbortSignal.timeout(ms);
+  const controller = new AbortController();
+  setTimeout(() => controller.abort(), ms);
+  return controller.signal;
+}
+
 // The API is on the same site as the page, so every path is relative.
-async function request<T>(path: string, body?: unknown): Promise<T> {
+async function request<T>(path: string, body?: unknown, timeoutMs = 40_000): Promise<T> {
   const form = body instanceof FormData;
+  // Without a limit a lost connection would leave the chat waiting for ever.
+  const signal = giveUpAfter(timeoutMs);
   const res = await fetch(
     path,
     body === undefined
-      ? undefined
+      ? { signal }
       : {
           method: 'POST',
           headers: form ? undefined : { 'Content-Type': 'application/json' },
           body: form ? body : JSON.stringify(body),
+          signal,
         }
   );
   if (!res.ok) throw new Error(`${path} failed (HTTP ${res.status})`);
   return (await res.json()) as T;
 }
 
-export const apiHealth = () => request<HealthResponse>('/api/health');
+export const apiHealth = () => request<HealthResponse>('/api/health', undefined, 10_000);
 
 export async function apiAsk(
   question: string,
@@ -149,7 +156,8 @@ export async function apiAsk(
   history: HistoryItem[]
 ): Promise<AskResponse> {
   try {
-    return await request<AskResponse>('/api/ask', { question, language, history });
+    // Longer than the others: a document answer can take several AI calls.
+    return await request<AskResponse>('/api/ask', { question, language, history }, 60_000);
   } catch {
     return {
       status: 'error',

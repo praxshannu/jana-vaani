@@ -1,9 +1,9 @@
-import { route, json, badRequest } from '../lib/http.js';
+import { route, json, badRequest, readJson } from '../lib/http.js';
 import { LANGUAGES } from '../lib/constants.js';
 import { textToSpeech } from '../lib/sarvam.js';
 
 export default route('POST', async (request) => {
-  const body = await request.json().catch(() => null);
+  const body = await readJson(request);
   const { text, language } = body ?? {};
   if (typeof text !== 'string' || !text.trim() || text.length > 2500 || !Object.hasOwn(LANGUAGES, language)) return badRequest();
   try {

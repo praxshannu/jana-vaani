@@ -1,10 +1,10 @@
-import { route, json, badRequest } from '../lib/http.js';
+import { route, json, badRequest, readJson } from '../lib/http.js';
 import { LANGUAGES, ERROR } from '../lib/constants.js';
 import { answer } from '../lib/ask.js';
 import { lastUpdated } from '../lib/records.js';
 
 export default route('POST', async (request) => {
-  const body = await request.json().catch(() => null);
+  const body = await readJson(request);
   const { question, language, history = [], channel } = body ?? {};
   if (typeof question !== 'string' || !question.trim() || !Object.hasOwn(LANGUAGES, language) || !Array.isArray(history)) {
     return badRequest();

@@ -159,3 +159,16 @@ No API field was added.
 - The reply says it cannot transfer or send. `shareText` holds the question before it, the office it just named and what to carry.
 - The RTI draft is added for work that has not started, or when we had no record. Not for a person's own bill, nor for a question already answered.
 - The carry list is now in Telugu and Hindi too (this replaces "English in every language" above).
+
+## Upgrade (30 December 2026, Praveen's instruction)
+
+API fields, fixed sentences, AI prompts and the answer order are unchanged. Restructuring was checked by comparing 1,424 replies, AI prompts and page strings before and after: identical.
+
+- **Place data:** village, mandal, plan year, the RTI fee record and the checked works are in `data/place.json`.
+- **Emergencies:** a burning house or shop, smoke and flames, being hurt and "save me" now get 112. "Save water", "save me money" and scheme questions do not.
+- **Village names:** "kaapadu", "anukunta", "Model Village" and the like are no longer read as other villages.
+- **API:** unexpected errors return HTTP 500 `{"error":"serverError"}` with CORS; JSON bodies over 200 KB are bad requests; 429 carries `Retry-After`; Sarvam 502, 503 and 504 are tried once more.
+- **Voice:** the last 30 spoken sentences are kept in memory, so repeats cost no credits.
+- **Website:** added beyond PRD section 9: a Listen button on each reply, "New chat", "Try again" on a failed reply and a recording timer. Card labels and mic messages follow the chosen language (this replaces the English labels). The footer and DEMO DATA stay in English.
+- **Android:** `API_BASE_URL` defaults to the live site. `-PapiBaseUrl=` (empty) gives mock mode.
+- The new Telugu and Hindi wording is a draft: have someone read it.

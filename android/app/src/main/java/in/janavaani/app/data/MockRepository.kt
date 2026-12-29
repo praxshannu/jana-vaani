@@ -1,4 +1,4 @@
-package in.janavaani.app.data
+package `in`.janavaani.app.data
 
 /**
  * Mock responses from PRD sections 6 and 9.

@@ -97,3 +97,11 @@ No API field was added.
 - **Not added:** `guntur`, `krishna` and `visakhapatnam` district sites (expired certificates), `bapatla` (old scanned files), Prakasam recruitment (lists applicants' names and addresses), PIB (redirects to general Hindi news).
 - **Phone agent:** the draft has the new greeting, the danger rules, one question at a time, and "the letter is available on the website" in place of WhatsApp. It is not committed or deployed, and call transfer has no number yet.
 - **Preview builds:** `vercel.json` turns off Vercel builds for the `safer-answers` branch, so pushing it deploys nothing.
+
+## Website redesign (29 December 2026, Praveen's instruction, overrides PRD section 9 where they differ)
+
+- The chat screen keeps the PRD elements and order. Added: example questions under the greeting, and two pages, Explore and How it works. A wide screen shows the chat beside them.
+- Explore reads `data/records.json`, `updates.json` and `departments.json` at build time. No API field or endpoint was added. It adds up planned and spent; `test/explore.test.js` checks these against the chat.
+- The footer shows `lastUpdated` as a date in India time, not the raw ISO text.
+- New Telugu and Hindi wording in `src/lib/copy.ts` is a draft: have someone read it.
+- The footer and secondary text are 16px, below the PRD's 18, to leave room for the chat on a phone. Chat text, buttons and inputs stay 18px and 48px.

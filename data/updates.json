@@ -1,6 +1,109 @@
 {
-  "lastUpdated": null,
-  "releases": [],
-  "seen": [],
-  "sites": {}
+  "lastUpdated": "2026-12-29T15:53:24Z",
+  "releases": [
+    {
+      "id": "release-450d1b98bf",
+      "type": "release",
+      "title": {
+        "te": null,
+        "en": "Handbook PAI (3.0)"
+      },
+      "text": "Handbook PAI (3.0). Published on 11/12/2026.",
+      "place": null,
+      "year": null,
+      "planned": null,
+      "spent": null,
+      "status": null,
+      "agency": null,
+      "publishedOn": "2026-12-11",
+      "source": {
+        "title": "Handbook PAI (3.0)",
+        "issuer": "panchayat.gov.in",
+        "url": "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    },
+    {
+      "id": "release-a3c76890c2",
+      "type": "release",
+      "title": {
+        "te": null,
+        "en": "Local Indicators Framework for PAI (3.0)"
+      },
+      "text": "Local Indicators Framework for PAI (3.0). Published on 11/12/2026.",
+      "place": null,
+      "year": null,
+      "planned": null,
+      "spent": null,
+      "status": null,
+      "agency": null,
+      "publishedOn": "2026-12-11",
+      "source": {
+        "title": "Local Indicators Framework for PAI (3.0)",
+        "issuer": "panchayat.gov.in",
+        "url": "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    },
+    {
+      "id": "release-61844bb2a5",
+      "type": "release",
+      "title": {
+        "te": null,
+        "en": "Panchayat Advancement Index PAI (3.0)_SOP"
+      },
+      "text": "Panchayat Advancement Index PAI (3.0)_SOP. Published on 11/12/2026.",
+      "place": null,
+      "year": null,
+      "planned": null,
+      "spent": null,
+      "status": null,
+      "agency": null,
+      "publishedOn": "2026-12-11",
+      "source": {
+        "title": "Panchayat Advancement Index PAI (3.0)_SOP",
+        "issuer": "panchayat.gov.in",
+        "url": "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    },
+    {
+      "id": "release-855ae56b5d",
+      "type": "release",
+      "title": {
+        "te": null,
+        "en": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31"
+      },
+      "text": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31. Published on 29/10/2026.",
+      "place": null,
+      "year": null,
+      "planned": null,
+      "spent": null,
+      "status": null,
+      "agency": null,
+      "publishedOn": "2026-10-29",
+      "source": {
+        "title": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
+        "issuer": "panchayat.gov.in",
+        "url": "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/",
+        "checkedOn": "2026-12-29",
+        "isDemo": false
+      }
+    }
+  ],
+  "seen": [
+    "https://panchayat.gov.in/document/handbook-pai-3-0-english/",
+    "https://panchayat.gov.in/document/local-indicators-framework-for-pai-3-0/",
+    "https://panchayat.gov.in/document/panchayat-advancement-index-pai-3-0_sop-english/",
+    "https://panchayat.gov.in/document/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/"
+  ],
+  "sites": {
+    "https://panchayat.gov.in/": {
+      "lastSuccess": "2026-12-29T15:53:24Z",
+      "error": null
+    }
+  }
 }

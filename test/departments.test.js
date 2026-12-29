@@ -120,7 +120,7 @@ test('with no record the reply names the department, what to carry and 1100', as
 test('no department or an unknown code keeps the village secretariat sentence', async () => {
   for (const departmentCode of ['none', 'XYZ', undefined]) {
     fakeSarvam(pick({ recordIds: [], departmentCode }));
-    const r = await run('help');
+    const r = await run('what about the temple?');
     assert.match(r.reply, /^I cannot find evidence for that/);
     assert.equal(r.office.name, 'the Panchayat Secretary at your village secretariat');
   }
@@ -133,18 +133,19 @@ test('a village complaint also gives 1100', async () => {
   assert.match(r.shareText, /1100/);
 });
 
-test('greeting and out of scope cover every department', () => {
-  assert.match(C.GREETING.en, /any Andhra Pradesh government department/);
+test('out of scope and routing cover every department', () => {
+  assert.match(C.OUT_OF_SCOPE.en, /Andhra Pradesh government departments/);
   assert.match(C.OUT_OF_SCOPE.en, /department/);
   assert.match(C.SELECT_PROMPT, /departmentCode/);
 });
 
-test('the reply is told not to guess, and a new order is explained with its date', () => {
+test('the reply is told not to guess, and a release is given as its title and date only', () => {
   assert.match(C.REPLY_PROMPT, /Never state a rule, fee, date or eligibility that is not in EVIDENCE/);
   const release = { type: 'release', text: 'x', source: { isDemo: false } };
-  assert.match(replyRules([release]), /what changed, who it affects and what to do/);
+  assert.match(replyRules([release]), /only its title and publishedOn date/);
+  assert.match(replyRules([release]), /never say what changed, who it affects or what to do/);
   assert.match(replyRules([release]), /publishedOn/);
-  assert.doesNotMatch(replyRules([{ type: 'document', source: {} }]), /what changed/);
+  assert.doesNotMatch(replyRules([{ type: 'document', source: {} }]), /publishedOn/);
 });
 
 test('every release in data/updates.json can be explained and linked', () => {

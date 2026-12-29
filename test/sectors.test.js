@@ -15,9 +15,9 @@ const run = async (question, language) => {
 
 test('the road question is answered in code, in all four languages, with no spending recorded', async () => {
   for (const [question, language, none] of [
-    ['మా ఊరి రోడ్డుకి ఎంత ఖర్చు చేశారు?', 'te', /ఖర్చు నమోదు లేదు/],
-    ['How much was spent on our village road?', 'en', /no spending recorded/],
-    ['Maa ooru road ki entha kharchu chesaru?', 'tenglish', /no spending recorded/],
+    ['మా ఊరి రోడ్డుకి ఎంత ఖర్చు చేశారు?', 'te', /ఖర్చు నమోదు కాలేదు/],
+    ['How much was spent on our village road?', 'en', /spending not recorded/],
+    ['Maa ooru road ki entha kharchu chesaru?', 'tenglish', /spending not recorded/],
     ['हमारे गाँव की सड़क पर कितना खर्च हुआ?', 'hi', /खर्च दर्ज नहीं/],
   ]) {
     const r = await run(question, language);
@@ -54,7 +54,7 @@ test('a total money question covers every activity', async () => {
 
 test('a sector with no planned amount says so', async () => {
   const r = await run('gas works', 'en');
-  assert.match(r.reply, /1 work, no planned amount recorded, no spending recorded/);
+  assert.match(r.reply, /1 work, no planned amount recorded, spending not recorded/);
   assert.equal(r.amounts, null);
 });
 
@@ -134,5 +134,5 @@ test('the no-spending instruction goes to the AI only when a work has no spendin
   };
   assert.doesNotMatch(await system(['doc-rti-fee']), /spent is null|Never say nothing was spent|DEMO|sample data/);
   assert.match(await system(['work-road-122284576']), /If a record is marked DEMO, say it is sample data\./);
-  assert.match(await system(['work-road-122284576']), /If spent is null, say no spending is recorded/);
+  assert.match(await system(['work-road-122284576']), /If spent is null, never say nothing was spent/);
 });

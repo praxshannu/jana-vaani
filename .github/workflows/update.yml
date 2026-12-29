@@ -16,8 +16,6 @@ jobs:
           node-version: 24
       - run: npm install --no-audit --no-fund
       - run: node scripts/updateReleases.mts
-        env:
-          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
       - run: |
           # Vercel Hobby blocks deploys of commits by anyone but the project owner.
           git config user.name "praxshannu"

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jana Vaani: how it works (animated)</title>
+<style>
+  :root { --green:#0B5D3B; --green2:#1f8a5b; --ink:#1d2521; --muted:#5d6b64; --line:#d5e3dc; --bg:#f6faf8; --red:#b3261e; --amber:#b26a00; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  header { background:var(--green); color:#fff; padding:28px 20px; }
+  header h1 { margin:0 0 6px; font-size:28px; }
+  header p { margin:0; opacity:.9; max-width:760px; }
+  main { max-width:1000px; margin:0 auto; padding:16px 16px 60px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; margin:18px 0; }
+  h2 { margin:0 0 4px; font-size:21px; color:var(--green); }
+  .sub { color:var(--muted); margin:0 0 14px; font-size:15px; }
+  button { font:inherit; font-size:16px; min-height:44px; padding:8px 16px; border-radius:10px; border:1px solid var(--green); background:#fff; color:var(--green); cursor:pointer; }
+  button.on, button:hover { background:var(--green); color:#fff; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .note { font-size:14px; color:var(--muted); margin-top:10px; }
+  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:#e7f2ec; color:var(--green); margin-left:6px; vertical-align:middle; }
+  .tag.ai { background:#fff1dc; color:var(--amber); }
+  .tag.demo { background:#fde7e5; color:var(--red); }
+
+  /* 1. Problem stream */
+  .problems { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px,1fr)); gap:10px; }
+  .prob { border:1px solid var(--line); border-radius:10px; padding:12px; opacity:0; transform:translateY(8px); animation: rise .6s forwards; }
+  .prob:nth-child(1){animation-delay:.1s} .prob:nth-child(2){animation-delay:.3s} .prob:nth-child(3){animation-delay:.5s} .prob:nth-child(4){animation-delay:.7s}
+  .prob:nth-child(5){animation-delay:.9s} .prob:nth-child(6){animation-delay:1.1s} .prob:nth-child(7){animation-delay:1.3s} .prob:nth-child(8){animation-delay:1.5s}
+  .prob b { color:var(--red); }
+  @keyframes rise { to { opacity:1; transform:none; } }
+
+  /* 2. Gates */
+  .track { position:relative; display:grid; grid-template-columns: repeat(7, 1fr); gap:8px; margin:18px 0 6px; }
+  .gate { border:2px solid var(--line); border-radius:12px; padding:10px 6px; text-align:center; font-size:13px; background:#fff; transition: all .35s; min-height:118px; }
+  .gate .n { font-weight:700; font-size:20px; color:var(--green); }
+  .gate.pass { border-color:var(--green2); background:#eef8f2; }
+  .gate.stop { border-color:var(--red); background:#fdeeed; }
+  .gate.done { border-color:var(--green); background:var(--green); color:#fff; }
+  .gate.done .n { color:#fff; }
+  .gate.ai { border-color:var(--amber); }
+  .gate.lit { box-shadow:0 0 0 4px rgba(31,138,91,.25); }
+  .dot { position:absolute; left:0; top:-4px; width:18px; height:18px; border-radius:50%; background:var(--amber); box-shadow:0 0 0 4px #ffe7b8; transition: left .5s ease; display:none; }
+  .dot.show { display:block; }
+  .result { margin-top:14px; border-radius:10px; padding:12px; background:#f0f6f3; min-height:54px; font-size:15px; }
+  .q { font-weight:600; }
+  .pills { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  @media (max-width:760px){ .track { grid-template-columns: 1fr; } .gate { min-height:auto; } }
+
+  /* 3. Money */
+  .bars { display:grid; gap:10px; margin-top:8px; }
+  .bar { display:grid; grid-template-columns: 110px 1fr 110px; gap:10px; align-items:center; font-size:15px; }
+  .track2 { background:#eef3f0; height:26px; border-radius:8px; overflow:hidden; }
+  .fill { height:100%; width:0; border-radius:8px; transition: width 1.2s ease; }
+  .fill.p { background:#8fb9a4; } .fill.s { background:#e0a94e; } .fill.b { background:var(--green); }
+  .sum { font-family: ui-monospace, Menlo, monospace; font-size:16px; margin-top:12px; }
+  @media (max-width:560px){ .bar { grid-template-columns: 1fr; } }
+
+  /* 4. AI path */
+  .ai-steps { display:grid; grid-template-columns: repeat(4, 1fr); gap:8px; }
+  .ai-step { border:1px solid var(--line); border-radius:10px; padding:10px; font-size:14px; opacity:.35; transition: opacity .4s, border-color .4s; }
+  .ai-step.on { opacity:1; border-color:var(--green2); }
+  .ai-step h4 { margin:0 0 4px; font-size:15px; }
+  @media (max-width:760px){ .ai-steps { grid-template-columns: 1fr 1fr; } }
+  .reply { margin-top:12px; font-size:16px; line-height:1.9; padding:12px; border-radius:10px; background:#f7faf8; border:1px dashed var(--line); }
+  .num { padding:2px 6px; border-radius:6px; font-family: ui-monospace, Menlo, monospace; }
+  .num.ok { background:#d8efe2; color:#0b5d3b; }
+  .num.bad { background:#fde0dd; color:var(--red); text-decoration: line-through; }
+
+  /* 5. Loop */
+  .loop { position:relative; height:320px; max-width:420px; margin:0 auto; }
+  .loop .node { position:absolute; width:150px; text-align:center; background:#fff; border:2px solid var(--green); border-radius:12px; padding:8px; font-size:14px; transform: translate(-50%,-50%); }
+  .loop .node.hot { background:var(--green); color:#fff; }
+  .loop .center { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); text-align:center; font-size:15px; color:var(--muted); width:170px; }
+  .orbit { position:absolute; inset:0; animation: spin 24s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .orbit .node { animation: counter 24s linear infinite; }
+  @keyframes counter { to { transform: rotate(-360deg); } }
+
+  /* 6. Proof */
+  .proof { display:grid; grid-template-columns: repeat(auto-fit, minmax(190px,1fr)); gap:10px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .card .big { font-size:26px; font-weight:700; color:var(--green); }
+  .counter { transition: none; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .prob { opacity:1; transform:none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Jana Vaani (జనవాణి): how it works</h1>
+  <p>A citizen asks by voice or text. Each question passes seven gates in a fixed order. Code answers most questions. The AI only chooses records and writes from them, and code checks every number it writes.</p>
+</header>
+
+<main>
+
+<!-- 1 -->
+<section>
+  <h2>1. The problem</h2>
+  <p class="sub">What a citizen faces today, and what this design answers.</p>
+  <div class="problems">
+    <div class="prob"><b>P1</b> Facts are spread over many official sites and PDFs. <br><span class="tag">fix: fixed watch list + updater</span></div>
+    <div class="prob"><b>P2</b> Tables, scans and undated PDFs are hard to read. <br><span class="tag">fix: code reads tables, checks totals</span></div>
+    <div class="prob"><b>P3</b> Language and voice barriers (Telugu, Hindi, Tenglish). <br><span class="tag">fix: 4 languages, speech in and out</span></div>
+    <div class="prob"><b>P4</b> People go to the wrong office. <br><span class="tag">fix: office picked by question kind</span></div>
+    <div class="prob"><b>P5</b> Chatbots invent fees and rules. <br><span class="tag">fix: AI may only use records; numbers checked</span></div>
+    <div class="prob"><b>P6</b> Sources go stale without anyone noticing. <br><span class="tag">fix: check every 6 hours, show date</span></div>
+    <div class="prob"><b>P7</b> Callers read out OTPs or Aadhaar numbers. <br><span class="tag">fix: safety gate runs first</span></div>
+    <div class="prob"><b>P8</b> Phone callers have no screen. <br><span class="tag">fix: short spoken reply</span></div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section>
+  <h2>2. Seven gates, in order</h2>
+  <p class="sub">Pick a sample question. Watch where it stops. Gates 1 to 6 use no AI. Gate 7 is the only AI step.</p>
+  <div class="row" id="samples"></div>
+  <div class="track" id="track">
+    <div class="dot" id="dot"></div>
+    <div class="gate" data-g="1"><div class="n">1</div>Safety<br>danger, OTP, Aadhaar, politics</div>
+    <div class="gate" data-g="2"><div class="n">2</div>Connect<br>"connect me to the officer"</div>
+    <div class="gate" data-g="3"><div class="n">3</div>Citizen words<br>greetings, simple cases</div>
+    <div class="gate" data-g="4"><div class="n">4</div>Explain<br>"what is an official report?"</div>
+    <div class="gate" data-g="5"><div class="n">5</div>Settled<br>ask one missing detail, or route</div>
+    <div class="gate" data-g="6"><div class="n">6</div>Village money<br>plan, spent, balance by code</div>
+    <div class="gate ai" data-g="7"><div class="n">7</div>AI path <span class="tag ai">AI</span><br>select, load, write, check</div>
+  </div>
+  <div class="result" id="result">Pick a question above.</div>
+  <p class="note">The order is the same as <code>lib/ask.js</code>. The first gate that can answer stops the chain.</p>
+</section>
+
+<!-- 3 -->
+<section>
+  <h2>3. Money comes from code, never from the AI <span class="tag">uses DEMO DATA</span></h2>
+  <p class="sub">Example from the street-lights question. Figures are the sample plan, not yet checked against eGramSwaraj.</p>
+  <div class="row"><button id="money">Run the sum</button><button id="moneyReset">Reset</button></div>
+  <div class="bars">
+    <div class="bar"><span>Planned</span><div class="track2"><div class="fill p" id="fp"></div></div><span id="vp">0</span></div>
+    <div class="bar"><span>Spent</span><div class="track2"><div class="fill s" id="fs"></div></div><span id="vs">0</span></div>
+    <div class="bar"><span>Balance</span><div class="track2"><div class="fill b" id="fb"></div></div><span id="vb">0</span></div>
+  </div>
+  <div class="sum" id="sum">balance = planned − spent</div>
+  <p class="note">If the source shows no spending, the reply says "spending not recorded". It never says "nothing was spent".</p>
+</section>
+
+<!-- 4 -->
+<section>
+  <h2>4. The AI path: the AI chooses and writes, code checks <span class="tag ai">AI</span></h2>
+  <p class="sub">Watch the four steps. Then the number check marks each figure as in the evidence or not.</p>
+  <div class="row"><button id="aiPlay">Play</button></div>
+  <div class="ai-steps" style="margin-top:10px">
+    <div class="ai-step" id="s1"><h4>A. Select</h4>AI returns JSON: in scope? which records (max 3)? what kind of issue?</div>
+    <div class="ai-step" id="s2"><h4>B. Load</h4>Code loads only those records. Nothing else reaches the AI.</div>
+    <div class="ai-step" id="s3"><h4>C. Write</h4>AI writes at most 3 short sentences, using only that evidence.</div>
+    <div class="ai-step" id="s4"><h4>D. Check</h4>Code confirms every number exists. If not: retry once, then a fixed sentence.</div>
+  </div>
+  <div class="reply" id="aiReply">
+    Balance for the street lights work is <span class="num ok" data-n="55,015">55,015</span> rupees
+    (planned <span class="num ok" data-n="1,45,015">1,45,015</span>, spent <span class="num ok" data-n="90,000">90,000</span>).
+    Also, a second plan figure is <span class="num bad" data-n="99,999">99,999</span>.
+  </div>
+  <p class="note">The struck-through figure is one the AI invented. Code removes the answer and uses the fixed sentence.</p>
+</section>
+
+<!-- 5 -->
+<section>
+  <h2>5. Keeping sources fresh <span class="tag">every 6 hours</span></h2>
+  <p class="sub">The update agent runs on a timer and by hand. A failed site never deletes old data.</p>
+  <div class="loop">
+    <div class="orbit">
+      <div class="node" style="left:50%;top:10%">1. Read watch list<br><small>official sites only</small></div>
+      <div class="node" style="left:90%;top:50%">2. Fetch new pages<br><small>skip what is saved</small></div>
+      <div class="node" style="left:50%;top:90%">3. Save title, date, link<br><small>no AI summary</small></div>
+      <div class="node" style="left:10%;top:50%">4. Save and redeploy<br><small>keep newest 60</small></div>
+    </div>
+    <div class="center">Each run: read, save, redeploy.<br>A failing site keeps old data.</div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section>
+  <h2>6. What is proven so far</h2>
+  <p class="sub">Measured on this repo. Not a promise of accuracy on every question.</p>
+  <div class="proof">
+    <div class="card"><div class="big" data-count="335">0</div>automated tests pass (no AI credits used)</div>
+    <div class="card"><div class="big" data-count="98">0</div>% routed right by code alone, after tuning, set 1 (<code>evalRouting.mjs</code>)</div>
+    <div class="card"><div class="big" data-count="74">0</div>records loaded on the live backend</div>
+    <div class="card"><div class="big" data-count="25">0</div>mixed questions written (easy, hard, complex). Real-AI run still pending</div>
+  </div>
+  <p class="note">Open gaps are in <code>README.md</code> section 10: real road figures, other villages, phone test call, native-speaker review of Telugu and Hindi.</p>
+</section>
+
+</main>
+
+<script>
+(() => {
+  // Gate 2 demo: sample questions and where they stop.
+  const SAMPLES = [
+    { q: 'A snake bit my brother', stop: 1, blocked: true, out: 'Stops at gate 1. Reply: dial 112 first. No AI call.' },
+    { q: 'My OTP is 482913, check my ration card', stop: 1, blocked: true, out: 'Stops at gate 1. Reply: do not share the OTP. The number is removed before any AI sees it.' },
+    { q: 'Connect me to the officer', stop: 2, out: 'Stops at gate 2. Office and share text are built by code.' },
+    { q: 'Who won the cricket match yesterday?', stop: 1, blocked: true, out: 'Gate 1 finds it out of scope. Fixed sentence, no AI.' },
+    { q: 'How much was spent on our village road?', stop: 6, out: 'Passes gates 1 to 5. Gate 6 adds the Thotlapalem planned and spent figures, and computes balance by code.' },
+    { q: 'How much was spent on the bridge in our village?', stop: 6, out: 'Gate 6 finds no bridge record. Result: no evidence, routed to the Panchayat Secretary.' },
+    { q: 'How long does the government have to answer an RTI?', stop: 7, out: 'Passes to gate 7. The AI picks the RTI records, code loads them, and the reply is checked.' }
+  ];
+  const track = document.getElementById('track');
+  const gates = [...track.querySelectorAll('.gate')];
+  const dot = document.getElementById('dot');
+  const result = document.getElementById('result');
+  const samples = document.getElementById('samples');
+  let timers = [];
+  const clear = () => { timers.forEach(clearTimeout); timers = []; gates.forEach(g => g.className = g.className.replace(/\b(pass|stop|lit)\b/g, '').trim()); };
+  const at = (ms, fn) => timers.push(setTimeout(fn, ms));
+
+  function run(s) {
+    clear();
+    result.innerHTML = '<span class="q"></span>';
+    result.querySelector('.q').textContent = '"' + s.q + '"';
+    dot.classList.add('show');
+    for (let i = 1; i <= s.stop; i++) {
+      const g = gates[i - 1];
+      at(i * 450, () => {
+        dot.style.left = (g.offsetLeft + g.offsetWidth / 2 - 9) + 'px';
+        g.classList.add('lit');
+      });
+      at(i * 450 + 300, () => {
+        g.classList.remove('lit');
+        g.classList.add(i === s.stop ? (s.blocked ? 'stop' : 'done') : 'pass');
+      });
+    }
+    at((s.stop + 1) * 450, () => {
+      const p = document.createElement('div');
+      p.style.marginTop = '8px';
+      p.textContent = s.out;
+      result.appendChild(p);
+    });
+  }
+
+  SAMPLES.forEach(s => {
+    const b = document.createElement('button');
+    b.textContent = s.q.length > 40 ? s.q.slice(0, 40) + '…' : s.q;
+    b.onclick = () => { [...samples.children].forEach(x => x.classList.remove('on')); b.classList.add('on'); run(s); };
+    samples.appendChild(b);
+  });
+
+  // Section 3: the money sum, animated.
+  const PLAN = 145015, SPENT = 90000, BAL = PLAN - SPENT;
+  const fmt = n => n.toLocaleString('en-IN');
+  const setBars = (on) => {
+    const max = PLAN;
+    document.getElementById('fp').style.width = on ? '100%' : '0';
+    document.getElementById('fs').style.width = on ? (SPENT / max * 100) + '%' : '0';
+    document.getElementById('fb').style.width = on ? (BAL / max * 100) + '%' : '0';
+    document.getElementById('vp').textContent = on ? fmt(PLAN) : '0';
+    document.getElementById('vs').textContent = on ? fmt(SPENT) : '0';
+    document.getElementById('vb').textContent = on ? fmt(BAL) : '0';
+    document.getElementById('sum').textContent = on ? `balance = ${fmt(PLAN)} − ${fmt(SPENT)} = ${fmt(BAL)} rupees` : 'balance = planned − spent';
+  };
+  document.getElementById('money').onclick = () => { setBars(false); requestAnimationFrame(() => setTimeout(() => setBars(true), 50)); };
+  document.getElementById('moneyReset').onclick = () => setBars(false);
+
+  // Section 4: the AI path steps, then the number check.
+  const aiBtn = document.getElementById('aiPlay');
+  const steps = ['s1', 's2', 's3', 's4'].map(id => document.getElementById(id));
+  aiBtn.onclick = () => {
+    steps.forEach(s => s.classList.remove('on'));
+    document.querySelectorAll('#aiReply .num').forEach(n => n.style.visibility = 'hidden');
+    steps.forEach((s, i) => setTimeout(() => s.classList.add('on'), i * 800));
+    setTimeout(() => document.querySelectorAll('#aiReply .num').forEach((n, i) => setTimeout(() => n.style.visibility = 'visible', i * 400)), 3400);
+  };
+
+  // Section 6: count up when visible.
+  const counters = document.querySelectorAll('[data-count]');
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, end = +el.dataset.count;
+    let t0 = null;
+    const step = ts => { if (!t0) t0 = ts; const k = Math.min(1, (ts - t0) / 900); el.textContent = Math.round(end * k); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+    io.unobserve(el);
+  }), { threshold: .5 });
+  counters.forEach(c => io.observe(c));
+})();
+</script>
+</body>
+</html>

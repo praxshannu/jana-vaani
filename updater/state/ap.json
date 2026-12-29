@@ -9,6 +9,230 @@
       "upload_name": "registration-fees-0c315d2df7.md",
       "query": "Registration Fees",
       "sweep": false
+    },
+    "chit-fund-fees-9d4016b86f.md": {
+      "sha": "b642bd4ca92491b031cdd27f59a26725ca215d0f5edf420d01096375999ca927",
+      "status": "uploading",
+      "file_id": "01MB1FPFEQ5BQTDGQ9EA25NB09",
+      "old": [],
+      "upload_name": "chit-fund-fees-9d4016b86f.md",
+      "query": "Chit Fund Fees"
+    },
+    "firm-registration-charges-58ffae8288.md": {
+      "sha": "f47b30a94d271cda925b33970db73c29830c25225456cedaaa415a4f41a7d2a3",
+      "status": "uploading",
+      "file_id": "01MB1FPGZ6WVX1DZSB06JH16FB",
+      "old": [],
+      "upload_name": "firm-registration-charges-58ffae8288.md",
+      "query": "Firm Registration Charges"
+    },
+    "firms-faq-c27a779806.md": {
+      "sha": "52a14f9a54e509eee9e98d06a9ad89bea87fa23eb0d06a5d73f27423b4433eb9",
+      "status": "uploading",
+      "file_id": "01MB1FPJD7X39T54B4N93GKBGA",
+      "old": [],
+      "upload_name": "firms-faq-c27a779806.md",
+      "query": "Firms FAQ"
+    },
+    "hindu-marriage-fees-ac0363ca16.md": {
+      "sha": "3572ac70ff7efe181e8d881f386d5c37d57367231597f5b4320839760522af15",
+      "status": "uploading",
+      "file_id": "01MB1FPKV5DP6PXABPWNHHQ7H2",
+      "old": [],
+      "upload_name": "hindu-marriage-fees-ac0363ca16.md",
+      "query": "Hindu Marriage Fees"
+    },
+    "how-to-register-afirm-ef38b1b04d.md": {
+      "sha": "dd9d5ce21d5363f1624f0c8d4b21235d8768b48683b0994985f0c04494a83282",
+      "status": "uploading",
+      "file_id": "01MB1FPN98FMQ6BS0XXQH4ECBM",
+      "old": [],
+      "upload_name": "how-to-register-afirm-ef38b1b04d.md",
+      "query": "How To Register AFirm"
+    },
+    "how-to-register-asocieity-b3dd33ab93.md": {
+      "sha": "2dd21aff19d2b2dfb85f66278c8374c941b700e28c3bad2881eae0e44f97c8a7",
+      "status": "uploading",
+      "file_id": "01MB1FPPNM1DF98A108Y8ZFDBP",
+      "old": [],
+      "upload_name": "how-to-register-asocieity-b3dd33ab93.md",
+      "query": "How To Register ASocieity"
+    },
+    "how-to-register-document-ea9696f284.md": {
+      "sha": "993a59287239dbc0a9c11bf56d99bbf02eceb6311ed41811032e6bb9ad8017fd",
+      "status": "uploading",
+      "file_id": "01MB1FPR33KDMXWZJE83CVY2XW",
+      "old": [],
+      "upload_name": "how-to-register-document-ea9696f284.md",
+      "query": "How To Register Document"
+    },
+    "how-to-register-hindu-marriage-d4ded3cec8.md": {
+      "sha": "3253832d795aba3a47eac4fb6e039ac0c209a7f112f1ab6cc0ad7e5386ad0e3c",
+      "status": "uploading",
+      "file_id": "01MB1FPSHTB2BGWAB6VTXPMNQ0",
+      "old": [],
+      "upload_name": "how-to-register-hindu-marriage-d4ded3cec8.md",
+      "query": "How To Register Hindu Marriage"
+    },
+    "marriages-faq-190b04fa1f.md": {
+      "sha": "6ed00361397dc71ca06b668adae2f16cb90badb23bbb5dc66710c12deeb3e742",
+      "status": "uploading",
+      "file_id": "01MB1FPTZ0N1HYGX5QMCVBG0CN",
+      "old": [],
+      "upload_name": "marriages-faq-190b04fa1f.md",
+      "query": "Marriages FAQ"
+    },
+    "meeseva-citizen-charter-b62bbdacf1.md": {
+      "sha": "710a99820376162a3c5776bcebad32f025bab65499481f919a91e4ac706b4666",
+      "status": "uploading",
+      "file_id": "01MB1FPWBTTBQ919G4JMGANE0Y",
+      "old": [],
+      "upload_name": "meeseva-citizen-charter-b62bbdacf1.md",
+      "query": "Meeseva Citizen Charter"
+    },
+    "notaries-fees-1cadb85afe.md": {
+      "sha": "a72b2ffbe017f3b77920e22c900ae1eb9f1ead40558249554fbe523756118cb6",
+      "status": "uploading",
+      "file_id": "01MB1FPY0C03ZFZAMZDSAZVKFM",
+      "old": [],
+      "upload_name": "notaries-fees-1cadb85afe.md",
+      "query": "Notaries Fees"
+    },
+    "nri-registration-dac24f4b83.md": {
+      "sha": "48d3e5798227d1b1d0b8ee5f3515a0cfa26db986ce7ffda9fbca6a9d74a20b3c",
+      "status": "uploading",
+      "file_id": "01MB1FPZDE6BBWM8TD0612Y2BT",
+      "old": [],
+      "upload_name": "nri-registration-dac24f4b83.md",
+      "query": "NRI Registration"
+    },
+    "partnership-fees-82853d53f8.md": {
+      "sha": "ee98241a0a29b8a12f7c99363d02b1e6a3c99fb98621be68efdff09f6a9344ad",
+      "status": "uploading",
+      "file_id": "01MB1FQ10FZ8K11XDKP8Z9SXMZ",
+      "old": [],
+      "upload_name": "partnership-fees-82853d53f8.md",
+      "query": "Partnership Fees"
+    },
+    "primme-faq-f5a9e5d826.md": {
+      "sha": "ad568f84c82dcec08972761606dbcf33326a39320c62c791387d8cb36ddc8002",
+      "status": "uploading",
+      "file_id": "01MB1FQ2CR5QANBG3NWTNBSGFD",
+      "old": [],
+      "upload_name": "primme-faq-f5a9e5d826.md",
+      "query": "PRIMME FAQ"
+    },
+    "probate-will-78d7a36670.md": {
+      "sha": "fa8be3e079d1838394d086fcf9c97c3e8b9775b47b347142d4f9de4eced945db",
+      "status": "uploading",
+      "file_id": "01MB1FQ3R4R3ZJY9W611TKD95T",
+      "old": [],
+      "upload_name": "probate-will-78d7a36670.md",
+      "query": "Probate Will"
+    },
+    "property-purchase-edb240790c.md": {
+      "sha": "7742cbf11d80a2f4f1d3cffcc57c01b56e6dec23d7c0a67e9efa9313677dc3a4",
+      "status": "uploading",
+      "file_id": "01MB1FQ53Q4AXBPHYXM53RQ93B",
+      "old": [],
+      "upload_name": "property-purchase-edb240790c.md",
+      "query": "Property Purchase"
+    },
+    "registration-9403ff48db.md": {
+      "sha": "ebd2de5ce2ce43b7de2a91bb5346d297c6a592e08a49353f19dbcdade5dec3da",
+      "status": "uploading",
+      "file_id": "01MB1FQ6PC7J7XPBFQNGF1XK2H",
+      "old": [],
+      "upload_name": "registration-9403ff48db.md",
+      "query": "Registration"
+    },
+    "societies-fees-560be4aade.md": {
+      "sha": "8c7a69206873f0d3fab6e7c56c0e49f0cc04ded9d8abc94425fa051bdcc68f42",
+      "status": "uploading",
+      "file_id": "01MB1FQ89460S08GZHFJ7RZ0PE",
+      "old": [],
+      "upload_name": "societies-fees-560be4aade.md",
+      "query": "Societies Fees"
+    },
+    "society-faq-8e51312614.md": {
+      "sha": "c81dceedee9a995b84a39ef3eb991ee84c16f9e5e77c411f0dfbf3a0bea961f1",
+      "status": "uploading",
+      "file_id": "01MB1FQ9NJYH23D3YMAA2DGQCQ",
+      "old": [],
+      "upload_name": "society-faq-8e51312614.md",
+      "query": "Society FAQ"
+    },
+    "special-marriage-fees-107c3c5b5c.md": {
+      "sha": "6f63c612571d77522695b8c6cfafb6983558bfaa0ed34a3e83be9d255060ec4a",
+      "status": "uploading",
+      "file_id": "01MB1FQB1C6PE3K22XYGMV8DXF",
+      "old": [],
+      "upload_name": "special-marriage-fees-107c3c5b5c.md",
+      "query": "Special Marriage Fees"
+    },
+    "special-marriage-procedure-8aaf197ccb.md": {
+      "sha": "008b198f255f3c0a9531bfd66e96039c2809e94c964502f6f399964734cbe040",
+      "status": "uploading",
+      "file_id": "01MB1FQCCM2MKNTJCYGFQQTRS5",
+      "old": [],
+      "upload_name": "special-marriage-procedure-8aaf197ccb.md",
+      "query": "Special Marriage Procedure"
+    },
+    "stam-duty-fee-4f457bda20.md": {
+      "sha": "84b05fe187652e617b9a40118ae79607303979aa8b1873d70ea94cc40a735b79",
+      "status": "uploading",
+      "file_id": "01MB1FQDS624WH55R5V9FTFPVQ",
+      "old": [],
+      "upload_name": "stam-duty-fee-4f457bda20.md",
+      "query": "Stam Duty Fee"
+    },
+    "stamp-duty-faq-c5ded5a52f.md": {
+      "sha": "bf7a7665a6cf226274ff1601cc853afe3a89b0930b67d5e7a492328d4cc6778f",
+      "status": "uploading",
+      "file_id": "01MB1FQFBZZJ2QT2KT8CGSQ3W2",
+      "old": [],
+      "upload_name": "stamp-duty-faq-c5ded5a52f.md",
+      "query": "Stamp Duty FAQ"
+    },
+    "stamp-duty-procedure-5d4f13e4cb.md": {
+      "sha": "13dc6fc9f909defb74d0014640b66d5ce71b94778dcd0e434b6672f3f79595fd",
+      "status": "uploading",
+      "file_id": "01MB1FQGYB4F37B9CA9CKAYNFY",
+      "old": [],
+      "upload_name": "stamp-duty-procedure-5d4f13e4cb.md",
+      "query": "Stamp Duty Procedure"
+    },
+    "stamp-fees-e8a08b3f2c.md": {
+      "sha": "1dd0da7d64c63375d8f833c7c89b1ba6beccf6d105315256723183c8b493e5eb",
+      "status": "uploading",
+      "file_id": "01MB1FQJAMPTQPN7MEF931KANF",
+      "old": [],
+      "upload_name": "stamp-fees-e8a08b3f2c.md",
+      "query": "Stamp Fees"
+    },
+    "thotlapalem-chebrole-2025-2026.json": {
+      "sha": "034f142608f78d4cd37f330058a4d88da0000b1e1137adbd350d89138ddcc00a",
+      "status": "uploading",
+      "file_id": "01MB1FQKXWRWW7TJQ3B1VVXSZG",
+      "old": [],
+      "upload_name": "thotlapalem-chebrole-2025-2026.json.md",
+      "query": "Thotlapalem Repairing and maintenance of roads"
+    },
+    "transfer-duty-rates-236c46f341.md": {
+      "sha": "54aaa0b65473a524773ec3f9344732156b825e83177f54f1c56ef8b409202fad",
+      "status": "uploading",
+      "file_id": "01MB1FQNHMV6D8X3QTPCMXMETJ",
+      "old": [],
+      "upload_name": "transfer-duty-rates-236c46f341.md",
+      "query": "Transfer Duty Rates"
+    },
+    "trust-faq-78a4aae938.md": {
+      "sha": "f017a2e7ad805a8931a4a15a318ebb7c789575e369075af593ecc92b08b67690",
+      "status": "uploading",
+      "file_id": "01MB1FQPX0TQWYBFSE9YVQSJZ7",
+      "old": [],
+      "upload_name": "trust-faq-78a4aae938.md",
+      "query": "Trust FAQ"
     }
   }
 }

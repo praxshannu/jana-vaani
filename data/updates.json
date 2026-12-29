@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-29T18:03:26Z",
+ "lastUpdated": "2026-12-29T18:05:42Z",
  "releases": [
   {
    "id": "release-450d1b98bf",
@@ -140,11 +140,11 @@
  },
  "sites": {
   "https://panchayat.gov.in/": {
-   "lastSuccess": "2026-12-29T18:03:26Z",
+   "lastSuccess": "2026-12-29T18:05:42Z",
    "error": null
   },
   "https://prakasam.ap.gov.in/documents/": {
-   "lastSuccess": "2026-12-29T18:03:26Z",
+   "lastSuccess": "2026-12-29T18:05:42Z",
    "error": null
   },
   "https://registration.ap.gov.in/igrs": {
@@ -160,11 +160,11 @@
    "error": "robots.txt could not be read: ECONNRESET"
   },
   "https://swachhbharatmission.ddws.gov.in/": {
-   "lastSuccess": "2026-12-29T18:03:26Z",
+   "lastSuccess": "2026-12-29T18:05:42Z",
    "error": null
   },
   "https://nfsa.gov.in/": {
-   "lastSuccess": "2026-12-29T18:03:26Z",
+   "lastSuccess": "2026-12-29T18:05:42Z",
    "error": null
   }
  }

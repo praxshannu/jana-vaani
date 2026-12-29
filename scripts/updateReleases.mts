@@ -93,7 +93,8 @@ function robotsFor(get: Get) {
     if (!hosts.has(u.origin)) {
       hosts.set(u.origin, open(`${u.origin}/robots.txt`, get).then(async (r) => robotsRules(await r.text()), (error) => {
         if (error instanceof HttpError && error.status >= 400 && error.status < 500) return () => true;
-        throw new Error('robots.txt could not be read');
+        const { cause, message } = error as Error & { cause?: { code?: string } };
+        throw new Error(`robots.txt could not be read: ${cause?.code ?? message}`);
       }));
     }
     return (await hosts.get(u.origin)!)(u.pathname + u.search);

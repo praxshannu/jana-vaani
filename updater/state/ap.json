@@ -1,4 +1,14 @@
 {
   "kb_id": "01a2c2bb-c378-7e1e-b1d2-55901b885b42",
-  "files": {}
+  "files": {
+    "registration-fees-0c315d2df7.md": {
+      "sha": "b5325a7b3f20b05d8460a3f0b00b8b5f416943f5a01e18dd8994ccf12b01e554",
+      "status": "ready",
+      "file_id": "01MB1CBXEAMW3GCM9PT3QVS0JC",
+      "old": [],
+      "upload_name": "registration-fees-0c315d2df7.md",
+      "query": "Registration Fees",
+      "sweep": false
+    }
+  }
 }

@@ -50,10 +50,16 @@ test("a person's own bill gets the message but no RTI letter", async () => {
 });
 
 test('with nothing to go on it asks what it is about', async () => {
-  fakeSarvam(pick(none));
-  const r = await after('', 'Connect me to an officer');
-  assert.equal(r.reply, C.CONNECT_ABOUT.en);
-  assert.equal(r.shareText, null);
+  for (const departmentCode of ['none', 'RTG']) {
+    fakeSarvam(pick({ ...none, departmentCode }));
+    const r = await after('', 'Connect me to an officer');
+    assert.equal(r.reply, C.CONNECT_ABOUT.en);
+    assert.equal(r.shareText, null);
+  }
+  fakeSarvam(pick({ ...none, departmentCode: 'ENE' }));
+  const named = await after('', 'I want to talk to the electricity office');
+  assert.match(named.office.name, /Energy/);
+  assert.doesNotMatch(named.shareText, /RTI/);
 });
 
 test('no reply claims that a message was sent or a call transferred', () => {

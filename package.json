@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
+    "update": "node scripts/updateReleases.mts",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {

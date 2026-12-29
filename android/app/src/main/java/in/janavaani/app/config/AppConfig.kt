@@ -1,6 +1,6 @@
-package in.janavaani.app.config
+package `in`.janavaani.app.config
 
-import in.janavaani.app.BuildConfig
+import `in`.janavaani.app.BuildConfig
 
 /**
  * Single backend URL setting required by PRD section 9.

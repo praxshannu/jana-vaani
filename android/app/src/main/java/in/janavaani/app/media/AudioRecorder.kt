@@ -1,9 +1,9 @@
-package in.janavaani.app.media
+package `in`.janavaani.app.media
 
 import android.content.Context
 import android.media.MediaRecorder
 import android.os.Build
-import in.janavaani.app.config.AppConfig
+import `in`.janavaani.app.config.AppConfig
 import java.io.File
 
 /**

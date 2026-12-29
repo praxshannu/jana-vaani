@@ -1,4 +1,4 @@
-package in.janavaani.app.ui.theme
+package `in`.janavaani.app.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography

@@ -1,4 +1,4 @@
-package in.janavaani.app.ui
+package `in`.janavaani.app.ui
 
 import android.Manifest
 import android.content.Intent
@@ -60,22 +60,22 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
-import in.janavaani.app.config.AppConfig
-import in.janavaani.app.data.Amounts
-import in.janavaani.app.data.AppLanguage
-import in.janavaani.app.data.ChatMessage
-import in.janavaani.app.data.OfficeItem
-import in.janavaani.app.data.SourceItem
-import in.janavaani.app.ui.theme.BorderHairline
-import in.janavaani.app.ui.theme.BrandPrimary
-import in.janavaani.app.ui.theme.BrandSurface
-import in.janavaani.app.ui.theme.CardBackground
-import in.janavaani.app.ui.theme.DemoRed
-import in.janavaani.app.ui.theme.DemoRedBackground
-import in.janavaani.app.ui.theme.TextPrimary
-import in.janavaani.app.ui.theme.TextSecondary
-import in.janavaani.app.ui.theme.WhatsAppGreen
-import in.janavaani.app.util.Formatters
+import `in`.janavaani.app.config.AppConfig
+import `in`.janavaani.app.data.Amounts
+import `in`.janavaani.app.data.AppLanguage
+import `in`.janavaani.app.data.ChatMessage
+import `in`.janavaani.app.data.OfficeItem
+import `in`.janavaani.app.data.SourceItem
+import `in`.janavaani.app.ui.theme.BorderHairline
+import `in`.janavaani.app.ui.theme.BrandPrimary
+import `in`.janavaani.app.ui.theme.BrandSurface
+import `in`.janavaani.app.ui.theme.CardBackground
+import `in`.janavaani.app.ui.theme.DemoRed
+import `in`.janavaani.app.ui.theme.DemoRedBackground
+import `in`.janavaani.app.ui.theme.TextPrimary
+import `in`.janavaani.app.ui.theme.TextSecondary
+import `in`.janavaani.app.ui.theme.WhatsAppGreen
+import `in`.janavaani.app.util.Formatters
 
 @Composable
 fun JanaVaaniScreen(viewModel: JanaVaaniViewModel) {
@@ -321,7 +321,7 @@ fun JanaVaaniScreen(viewModel: JanaVaaniViewModel) {
 
                 Button(
                     onClick = viewModel::sendCurrentInput,
-                    enabled = state.inputText.isNotBlank() && !state.isLoading,
+                    enabled = state.inputText.isNotBlank() && !state.isLoading && !state.isRecording,
                     colors = ButtonDefaults.buttonColors(
                         containerColor = BrandPrimary,
                         contentColor = Color.White
@@ -376,7 +376,7 @@ fun JanaVaaniScreen(viewModel: JanaVaaniViewModel) {
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
             Text(
-                text = "Records last updated: ${state.lastUpdated ?: "—"}",
+                text = "Records last updated: ${state.lastUpdated?.let(Formatters::formatWhen) ?: "—"}",
                 color = TextSecondary,
                 fontSize = 18.sp
             )
@@ -548,7 +548,7 @@ private fun SourceCard(source: SourceItem, onOpenUrl: (String) -> Unit) {
                 horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
                 Text(
-                    text = source.url,
+                    text = "Open source",
                     color = BrandPrimary,
                     fontSize = 18.sp,
                     textDecoration = TextDecoration.Underline,

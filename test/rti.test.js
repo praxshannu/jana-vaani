@@ -59,3 +59,19 @@ test('the AI path offers it for a not-started work only', async () => {
   assert.equal(going.r.shareText, null);
   assert.ok(!going.r.reply.includes(C.RTI_OFFER.en));
 });
+
+test('an RTI fee question gets the Andhra Pradesh fee record, even when the AI picks nothing', async () => {
+  for (const [question, language] of [
+    ['RTI ki fee entha?', 'tenglish'],
+    ['RTI కి ఫీజు ఎంత?', 'te'],
+    ['What is the RTI fee at village level?', 'en'],
+    ['RTI की फीस कितनी है?', 'hi'],
+  ]) {
+    const none = pick({ recordIds: [], issueType: 'other', searchWords: 'RTI application fee' });
+    const { r, calls } = await send(question, language, none, 'Village level: no fee.');
+    assert.equal(r.status, 'answered', question);
+    assert.equal(r.sources[0].title, 'Andhra Pradesh RTI fee rules', question);
+    assert.equal(calls.length, 2, question);
+    assert.match(calls[1].body.messages[1].content, /village level none/, question);
+  }
+});

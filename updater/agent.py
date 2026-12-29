@@ -17,6 +17,7 @@ import http.client
 import json
 import logging
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -232,6 +233,15 @@ def _error_detail(raw):
         return ""
 
 
+def _storage_detail(raw):
+    """Why storage refused: the XML code and message, else the start of the body."""
+    text = raw.decode("utf-8", "replace")[:4000]
+    found = [re.search(rf"<{tag}>([^<]{{1,120}})</{tag}>", text) for tag in ("Code", "Message")]
+    named = " ".join(match.group(1) for match in found if match)
+    # Anything after "?" is dropped, so a signed address is never logged.
+    return named or " ".join(re.sub(r"\?\S+", "?...", text).split())[:150]
+
+
 class KeyRefused(ApiError):
     """Every other call would fail the same way, so the check stops here."""
 
@@ -265,10 +275,10 @@ class KnowledgeBase:
 
     def send(self, upload, data):
         # A signed storage address: it gets the listed headers and never the API key.
-        status, _ = http_call(upload.get("method") or "PUT", upload["url"], data,
-                              dict(upload.get("headers") or {}), timeout=600)
+        status, raw = http_call(upload.get("method") or "PUT", upload["url"], data,
+                                dict(upload.get("headers") or {}), timeout=600)
         if status >= 300:
-            raise ApiError(f"sending the bytes: HTTP {status}", status)
+            raise ApiError(f"sending the bytes: HTTP {status} {_storage_detail(raw)}", status)
 
     def complete(self, file_id, upload_token):
         return self._call("POST", f"/{self.kb_id}/files/{file_id}/complete",

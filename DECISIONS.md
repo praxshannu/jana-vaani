@@ -77,3 +77,4 @@ Add one entry like this to `releases` in `data/updates.json`, then run `npm test
 - Phone first message: the new Telugu greeting in `lib/constants.js`.
 - Phone prompt: replace "For every question about government works, money, schemes, rules, rights, offices or complaints" with "For every question about any Andhra Pradesh government matter, including bills, taxes, cards, certificates, loans, works, schemes, rules, rights, offices or complaints".
 - Android: `FixedSentences.kt` still has the old greeting and out of scope text (friend B's part, not changed here).
+- **Other villages:** a village name is spotted by common Andhra endings (-palem, -pudi, -mudi, -puram and so on) or a capitalised word before "village". Such a question never gets Thotlapalem figures. A name with another ending, typed without the word "village", can still slip through. Sector replies now start with "Thotlapalem".

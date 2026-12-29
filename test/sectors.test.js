@@ -43,7 +43,7 @@ test('street light money gives the count, amounts and biggest work', async () =>
 
 test('a sector question uses the focus area', async () => {
   const r = await run('How much was spent on drinking water?', 'en');
-  assert.match(r.reply, /^Drinking water \(sample data\): 10 works, planned 14,44,709 rupees, spent 1,95,014 rupees \(recorded for 1\)\./);
+  assert.match(r.reply, /^Thotlapalem, Drinking water \(sample data\): 10 works, planned 14,44,709 rupees, spent 1,95,014 rupees \(recorded for 1\)\./);
   assert.match(r.reply, /in progress|not started/);
 });
 

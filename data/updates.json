@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-29T23:15:53Z",
+ "lastUpdated": "2026-12-30T05:32:31Z",
  "releases": [
   {
    "id": "release-450d1b98bf",
@@ -430,436 +430,436 @@
  },
  "sites": {
   "https://panchayat.gov.in/": {
-   "lastSuccess": "2026-12-29T23:15:53Z",
+   "lastSuccess": "2026-12-30T05:32:31Z",
    "error": null,
-   "lastTried": "2026-12-29T23:15:53Z",
+   "lastTried": "2026-12-30T05:32:31Z",
    "failures": 0
   },
   "https://prakasam.ap.gov.in/documents/": {
-   "lastSuccess": "2026-12-29T23:15:53Z",
+   "lastSuccess": "2026-12-30T05:32:31Z",
    "error": null,
-   "lastTried": "2026-12-29T23:15:53Z",
+   "lastTried": "2026-12-30T05:32:31Z",
    "failures": 0
   },
   "https://registration.ap.gov.in/igrs": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://rti.dopt.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://doe.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://swachhbharatmission.ddws.gov.in/": {
-   "lastSuccess": "2026-12-29T22:06:07Z",
-   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 1
+   "lastSuccess": "2026-12-30T05:32:31Z",
+   "error": null,
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 0
   },
   "https://nfsa.gov.in/": {
    "lastSuccess": "2026-12-29T22:06:07Z",
    "error": "The operation was aborted due to timeout",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 1
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 2
   },
   "https://www.mha.gov.in/downloads": {
    "lastSuccess": null,
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 5
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 6
   },
   "https://meekosam.ap.gov.in/Home/Faqs": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://cse.ap.gov.in/RTEAct": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://scholarships.gov.in/studentFAQs": {
    "lastSuccess": null,
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 5
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 6
   },
   "https://acb.ap.gov.in/how.php": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://rtgs.ap.gov.in/about.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apsche.ap.gov.in/funapsche.php": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://parivahan.gov.in/en/content/learners-license": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://pmvishwakarma.gov.in/Home/FAQ": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://ccla.ap.gov.in/Home/AboutCCLA": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apsdma.ap.gov.in/do-and-dont.php": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://nalsa.gov.in/faqs/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apsdps.ap.gov.in/about.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://serp.ap.gov.in/SHGAP/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://pcb.ap.gov.in/PCBLive/ForPublic/CitizenCharter.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://fireservices.ap.gov.in/Fire/fire_offices": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apfinance.gov.in/functions.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://prakasam.ap.gov.in/service/treasuries-and-accounts/": {
-   "lastSuccess": "2026-12-29T23:15:53Z",
+   "lastSuccess": "2026-12-30T05:32:31Z",
    "error": null,
-   "lastTried": "2026-12-29T23:15:53Z",
+   "lastTried": "2026-12-30T05:32:31Z",
    "failures": 0
   },
   "https://nalsa.gov.in/legal-aid/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://acb.ap.gov.in/citi.php": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://nhm.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://sspensions.ap.gov.in/SSP/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://www.esic.gov.in/information-benefits": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apsche.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://www.epfo.gov.in/employee-documents/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
-   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "error": "HTTP 403",
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://pcb.ap.gov.in/PCBLive/ForPublic/faqs.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://www.epfo.gov.in/employer-documents/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
-   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "error": "HTTP 403",
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://pmksy.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://parivahan.gov.in/en/content/permanent-license": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://eluru.ap.gov.in/services/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://parivahan.gov.in/en/content/duplicate-licence": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://cdma.ap.gov.in/resources/citizen-charter": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://des.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://eluru.ap.gov.in/schemes/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://parivahan.gov.in/en/content/licensing-related-fees-charges": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://cdma.ap.gov.in/others/tax-rates-and-tariffs": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apfinance.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://cdma.ap.gov.in/about/powers-and-functions": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://prakasam.ap.gov.in/schemes/": {
-   "lastSuccess": "2026-12-29T23:15:53Z",
+   "lastSuccess": "2026-12-30T05:32:31Z",
    "error": null,
-   "lastTried": "2026-12-29T23:15:53Z",
+   "lastTried": "2026-12-30T05:32:31Z",
    "failures": 0
   },
   "https://cdma.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://www.minorityaffairs.gov.in/show_content.php?lang=1&level=2&ls_id=661&lid=823": {
    "lastSuccess": null,
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 5
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 6
   },
   "https://pmay-urban.gov.in/bookpublications": {
    "lastSuccess": "2026-12-29T22:06:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 1
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 2
   },
   "https://uidai.gov.in/": {
-   "lastSuccess": "2026-12-29T22:06:07Z",
-   "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 1
+   "lastSuccess": "2026-12-30T05:32:31Z",
+   "error": null,
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 0
   },
   "https://palnadu.ap.gov.in/services/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://pmay-urban.gov.in/credit-linked-subsidy-scheme": {
    "lastSuccess": "2026-12-29T22:06:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 1
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 2
   },
   "https://bapatla.ap.gov.in/services/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://kakinada.ap.gov.in/services/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://prakasam.ap.gov.in/services/": {
-   "lastSuccess": "2026-12-29T23:15:53Z",
+   "lastSuccess": "2026-12-30T05:32:31Z",
    "error": null,
-   "lastTried": "2026-12-29T23:15:53Z",
+   "lastTried": "2026-12-30T05:32:31Z",
    "failures": 0
   },
   "https://lokayukta.ap.gov.in/rti.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://cse.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://nrega.dord.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://udyamregistration.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://aptribes.ap.gov.in/Index.jsp": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://bse.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://lokayukta.ap.gov.in/downloads.html": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apdascac.ap.gov.in/APDASCAC-Schemes": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://anakapalli.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://konaseema.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://kakinada.ap.gov.in/": {
    "lastSuccess": "2026-12-29T20:13:07Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://des.ap.gov.in/#reports": {
    "lastSuccess": "2026-12-29T21:16:05Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apsdps.ap.gov.in/reports.html": {
    "lastSuccess": "2026-12-29T21:18:44Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apfinance.gov.in/budget.html": {
    "lastSuccess": "2026-12-29T21:18:44Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://cag.gov.in/ag/andhra-pradesh/en/audit-report": {
    "lastSuccess": "2026-12-29T21:13:06Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apfinance.gov.in/budget.html#communities": {
    "lastSuccess": "2026-12-29T21:18:44Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   },
   "https://apfinance.gov.in/budget.html#departments": {
    "lastSuccess": "2026-12-29T21:18:44Z",
    "error": "robots.txt could not be read: UND_ERR_CONNECT_TIMEOUT",
-   "lastTried": "2026-12-29T23:15:53Z",
-   "failures": 3
+   "lastTried": "2026-12-30T05:32:31Z",
+   "failures": 4
   }
  },
  "failures": [
@@ -2658,6 +2658,14 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-30T05:32:31Z",
+   "sites": 72,
+   "failed": 65,
+   "added": 0,
+   "changed": 0,
+   "gone": 0
+  },
   {
    "at": "2026-12-29T23:15:53Z",
    "sites": 72,

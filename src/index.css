@@ -3,6 +3,10 @@
 @theme {
   --font-sans: "Noto Sans", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, sans-serif;
   --font-display: "Anek Latin", "Anek Telugu", "Anek Devanagari", var(--font-sans);
+  /* the home page */
+  --color-background: #f3f6f4;
+  --color-foreground: #0d2118;
+  --color-muted-foreground: #4b5d54;
   --color-brand: #0B5D3B;
   --color-brand-deep: #073f29;
   --color-brand-soft: #E9F3EE;
@@ -108,4 +112,14 @@
 @media (prefers-reduced-motion: reduce) {
   .rise, .dot, .ringing { animation: none; }
   * { scroll-behavior: auto !important; transition: none !important; }
+}
+
+/* The home page keeps the font of the design it came from. */
+.landing {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, sans-serif;
+  font-family: var(--font-sans);
+}
+
+.floating-skip-btn {
+  @apply fixed top-4 right-4 z-[60] inline-flex min-h-11 items-center rounded-full border border-white/25 bg-brand px-4 text-[15px] font-bold text-white shadow-card;
 }

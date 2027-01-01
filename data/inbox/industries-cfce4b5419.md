@@ -51,13 +51,10 @@ Investment in Rs. Cr.
 Employment
 Upto 2023-24
 44,394.97
-67,912
 2024-25
 690.48
-3,150
 Total
 45,085.45
-71,062
 S. No. | Sector | Units | Investment in Rs. Crs. | Employment | %
 1 | Chemical & Pharma | 83 | 21697.17 | 36368 | 64.04
 2 | Mineral Based | 7 | 8484.95 | 3941 | 5.56

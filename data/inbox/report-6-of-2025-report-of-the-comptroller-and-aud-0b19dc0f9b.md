@@ -28,10 +28,10 @@ Download Audit Report
 Report 6 of 2025 - Report of the Comptroller and Auditor General of India on Revenue Department for the period ended March 2023 pertaining to Government of Andhra Pradesh PDF View (0.00 MB) Download
 Preface PDF View (0.00 MB) Download
 APPENDICES AND GLOSSARY PDF View (0.00 MB) Download
+Telugu version PDF View (0.00 MB) Download
 OVERVIEW PDF View (0.00 MB) Download
 CHAPTER I-GENERAL PDF View (0.00 MB) Download
-Telugu version PDF View (0.00 MB) Download
 Table of Contents PDF View (0.00 MB) Download
 Chapter IV -REGISTRATION&ampamp STAMP PDF View (0.00 MB) Download
-CHAPTER III -CHIEF COMMISSIONER OF LAND ADMINISTRATION PDF View (0.00 MB) Download
 CHAPTER II-COMMMERCIAL TAXES PDF View (0.00 MB) Download
+CHAPTER III -CHIEF COMMISSIONER OF LAND ADMINISTRATION PDF View (0.00 MB) Download

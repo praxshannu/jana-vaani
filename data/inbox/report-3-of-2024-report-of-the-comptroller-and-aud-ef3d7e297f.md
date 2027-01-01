@@ -23,16 +23,15 @@ The Performance Audit on ‘Public Health Infrastructure and Management of Healt
 Download Audit Report
 Report 3 of 2024 – Report of the Comptroller and Auditor General of India on Public Health Infrastructure and Management of Health Services in Andhra Pradesh PDF View (0.00 MB) Download
 Report in PDF A format PDF View (0.00 MB) Download
-Chapter V - Availability and management of health infrastructure in the State PDF View (0.00 MB) Download
 Preface PDF View (0.00 MB) Download
 Table of contents PDF View (0.00 MB) Download
 Chapter IV - Availability of Drugs, Medicines, Equipment and other Consumables PDF View (0.00 MB) Download
-Chapter VIII - Adequacy and Effectiveness of the Regulatory Mechanisms PDF View (0.00 MB) Download
-Chapter IX - Sustainable Development Goal 3 (Good Health and Well Being) PDF View (0.00 MB) Download
-Appendices PDF View (0.00 MB) Download
 Chapter III - Healthcare Services PDF View (0.00 MB) Download
-Glossary of terms used PDF View (0.00 MB) Download
+Chapter IX - Sustainable Development Goal 3 (Good Health and Well Being) PDF View (0.00 MB) Download
 Chapter I - Introduction PDF View (0.00 MB) Download
+Appendices PDF View (0.00 MB) Download
+Chapter VIII - Adequacy and Effectiveness of the Regulatory Mechanisms PDF View (0.00 MB) Download
+Glossary of terms used PDF View (0.00 MB) Download
 Chapter VI - Financial Management PDF View (0.00 MB) Download
 Chapter II - Human Resources PDF View (0.00 MB) Download
 PDF/A Report PDF View (0.00 MB) Download
@@ -40,3 +39,4 @@ Executive Summary PDF View (0.00 MB) Download
 Telugu Version - Report of the Comptroller and Auditor General of India on Public Health Infrastructure and Management of Health Services in Andhra Pradesh PDF View (0.00 MB) Download
 Chapter X - Functioning of AYUSH PDF View (0.00 MB) Download
 Chapter VII - Implementation of Centrally Sponsored Schemes PDF View (0.00 MB) Download
+Chapter V - Availability and management of health infrastructure in the State PDF View (0.00 MB) Download

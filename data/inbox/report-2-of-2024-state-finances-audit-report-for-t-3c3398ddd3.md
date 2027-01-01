@@ -28,11 +28,11 @@ Report 2 of 2024 – State Finances Audit Report for the year ended 31 March 202
 Telugu Version - State Finances Audit Report for the year ended 31 March 2023 pertaining to Government of Andhra Pradesh PDF View (0.00 MB) Download
 Chapter IV - Quality of Accounts and Financial Reporting Practices PDF View (0.00 MB) Download
 Preface PDF View (0.00 MB) Download
+Executive Summary PDF View (0.00 MB) Download
 Chapter I - Overview PDF View (0.00 MB) Download
 Chapter III - Budgetary Management PDF View (0.00 MB) Download
 Chapter V - Working of State Public Sector Undertakings PDF View (0.00 MB) Download
 Table of contents PDF View (0.00 MB) Download
-Executive Summary PDF View (0.00 MB) Download
 Glossary of terms used PDF View (0.00 MB) Download
 Appendices PDF View (0.00 MB) Download
 PDF/A Report PDF View (0.00 MB) Download

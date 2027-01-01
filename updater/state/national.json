@@ -234,6 +234,33 @@
       "upload_name": "voter-registration-form-6-summary-of-election-comm-tion-form6.md",
       "query": "Voter registration (Form 6), summary of Election Commission of India pages",
       "sweep": false
+    },
+    "amendments-approved-inpradhan-mantri-awas-yojana-u-c53cdf4806.md": {
+      "sha": "33e901de73e45d57683018474ec04be60d1e4e1bbd45875902d24526d377cd3c",
+      "status": "ready",
+      "file_id": "01MB7X2CJ6SPR1T7G31VC99J7F",
+      "old": [],
+      "upload_name": "amendments-approved-inpradhan-mantri-awas-yojana-u-c53cdf4806.md",
+      "query": "AMENDMENTS APPROVED INPRADHAN MANTRI AWAS YOJANA (URBAN) – HOUSING FOR ALL MISSION GUIDELINES- June 2017",
+      "sweep": false
+    },
+    "operational-guidelines-for-credit-linked-subsidy-s-037eab9a3b.md": {
+      "sha": "5df20f864ba5f69028641275938ce4681b26af2c47ddd8ab283a51b1da3f998a",
+      "status": "ready",
+      "file_id": "01MB7X2KYNMWXDKRQX8ZDQ93DE",
+      "old": [],
+      "upload_name": "operational-guidelines-for-credit-linked-subsidy-s-037eab9a3b.md",
+      "query": "Operational Guidelines for Credit Linked Subsidy Scheme for EWS/LIG Pdf size:(",
+      "sweep": false
+    },
+    "operational-guidelines-for-the-new-scheme-of-credi-0d828dc556.md": {
+      "sha": "cf9a1f8ad89a9aaba29b269a55cd8bda031abde7842c71e38dfa2fe986f63dbb",
+      "status": "ready",
+      "file_id": "01MB7X2Y1BP7KAM5GB38KF7FQZ",
+      "old": [],
+      "upload_name": "operational-guidelines-for-the-new-scheme-of-credi-0d828dc556.md",
+      "query": "Operational guidelines for the new Scheme of Credit Linked Subsidy Scheme for Middle Income Group (MIG) {CLSS for MIG}-January 2017 Pdf size:(",
+      "sweep": false
     }
   }
 }

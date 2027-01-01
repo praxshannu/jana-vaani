@@ -21,13 +21,13 @@ Panchayat Raj Institutions (PRIs) and Urban Local Bodies (ULBs) fall under Panch
 This Report of the Comptroller and Auditor General of India (C&AG) on Local Government Institutions of Government of Andhra Pradesh contain three chapters. Chapter-I depicts an overview of the functioning and accountability framework of PRIs and ULBs. Chapter-II contains significant audit observations made during Performance Audit on ‘Solid Waste Management’. Chapter-III relates to Compliance Audit and featured two audit paragraphs on ULBs,
 Download Audit Report
 Report 4 of 2024 – Report of the Comptroller and Auditor General of India on Local Bodies for the year ended March 2022 pertaining to Government of Andhra Pradesh PDF View (0.00 MB) Download
+Preface PDF View (0.00 MB) Download
 Chapter I - Introduction PDF View (0.00 MB) Download
 Table of contents PDF View (0.00 MB) Download
 Appendices PDF View (0.00 MB) Download
-Chapter II - Performance Audit on Solid Waste Management PDF View (0.00 MB) Download
 Glossary of terms used PDF View (0.00 MB) Download
 Chapter III - Compliance Audit Observations PDF View (0.00 MB) Download
+Chapter II - Performance Audit on Solid Waste Management PDF View (0.00 MB) Download
 PDF/A Report PDF View (0.00 MB) Download
 Report in PDF A format PDF View (0.00 MB) Download
-Preface PDF View (0.00 MB) Download
 Telugu Version - Report of the Comptroller and Auditor General of India on Local Bodies for the year ended March 2022 pertaining to Government of Andhra Pradesh PDF View (0.00 MB) Download

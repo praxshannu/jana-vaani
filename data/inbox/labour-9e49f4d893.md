@@ -34,16 +34,11 @@ The un-organised workers mostly engaged as home based workers, street vendors, m
 APBOCW ACT:
 The statistical data under the said Act up to 28-02-2022 is produced below:
 No.of Workers Registered Since 2009
-2,78,108
 No.of Workers Renewed Since 2009
-2,37,565
 Establishment Registered Since 2009
 No.of ID Cards Distributed Since 2009
-2,64,632
 Total Cess Collected (Private)
-27,98,67,011
 Total Cess Collected (Govt.) (During the month)
-84,37,85,045
 E-SHRAM:
 Wherein, the East Godavari District so far Registered 4,61,362 Un Organised workers as eligible under scheme with a distinction of NO. 1 in the State. It is one of the innovative and novel schemes for providing of comprehensive social security to the most disadvantaged sections of the society.
 Contact details (mobile, e-mail ,Website):
@@ -60,26 +55,15 @@ No.of Beneficiaries (Cumulative)
 Amount (In.Rs)
 (Cumulative)
 Natural Death
-12,48,60,000
 Natural Death GO-298
-1,95,00,000
 Maternity Benefit
-14,96,70,000
 Marriage Gift
-1,00,80,000
 Accidental Death
-4,08,70,000
 Accidental Death GO-298
-76,00,000
 Permanent Disability
-13,50,000
 Temporary Disability
-13,64,300
 Un Registered Workers
-5,00,000
 Funeral Expenses
-3,46,60,000
 TOTAL
-39,04,54,300
 (b) E- SHRAM:
 Wherein, the East Godavari District so far registered 4,61,362 Un Organised workers as eligible under the scheme with a distinction of NO.1 in the State that maximum No. of Un-Organised reported registered when compared to other district in the state. It is one of the innovative and novel schemes for providing of comprehensive social security to the most disadvantaged sections of the society.

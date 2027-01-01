@@ -25,9 +25,9 @@ Download Audit Report
 Report 7 of 2025 - Compliance Audit (Commercial) Report of the Comptroller and Auditor General of India for the period ended March 2023 pertaining to Government of Andhra Pradesh PDF View (0.00 MB) Download
 Chapter- II PDF View (0.00 MB) Download
 Glossary of Terms PDF View (0.00 MB) Download
-Preface PDF View (0.00 MB) Download
-Executive Summary PDF View (0.00 MB) Download
 Table of Contents PDF View (0.00 MB) Download
+Executive Summary PDF View (0.00 MB) Download
+Preface PDF View (0.00 MB) Download
 Chapter - I PDF View (0.00 MB) Download
 Telugu version PDF View (0.00 MB) Download
 Appendices PDF View (0.00 MB) Download
